@@ -1,0 +1,60 @@
+@import "../../shared/variables";
+@import "../../shared/mixin";
+.plugin-play-parent,
+.inprogress-container {
+  .title {
+    @include font-style(
+      Bold700,
+      normal,
+      $font-size-title,
+      $font-weight-bold,
+      left,
+      $color-black
+    );
+    line-height: $line-height-leftContent;
+    width: 100%;
+    display: grid;
+    letter-spacing: -0.03em;
+    padding-bottom: 3%;
+    margin-left: -2%;
+  }
+  .desc {
+    @include font-style(
+      Medium500,
+      normal,
+      $font-size-description,
+      $font-weight-medium,
+      left,
+      $color-black-rbg
+    );
+    width: 100%;
+    line-height: $line-height-28;
+    display: flex;
+    margin-left: -2%;
+  }
+
+  .welc {
+    font-family: "Bold700";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 50px;
+    padding-top: 5px;
+    // background: linear-gradient(360deg, #000000 100%, #00c543 100%);
+    background: linear-gradient(45deg, black 1px, green 150px);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .u-name {
+    font-family: "Bold700";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 54px;
+    background: linear-gradient(200deg, #000000 0%, #00c543 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}

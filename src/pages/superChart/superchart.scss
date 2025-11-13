@@ -1,0 +1,463 @@
+@import "../../shared/variables";
+@import "../../shared/mixin";
+
+.date-picker-modal {
+  width: 100%;
+  transform-origin: -157px 772px;
+  justify-content: center;
+  display: flex;
+}
+.SChart {
+  margin-top: -3%;
+  height: 100vh;
+}
+.rdrDefinedRangesWrapper {
+  display: none;
+}
+.date-picker {
+  display: flex;
+  // border: 1px solid lightgrey;
+  // border-radius: 6px;
+}
+.date-picker-input {
+  width: 325px;
+  margin: 7% 6% 0% 9%;
+}
+.date-picker-hdr {
+  display: flex;
+}
+.date-picker-lbl {
+  font-family: "Bold700";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 29px;
+  color: #2b2b2b;
+  width: 75%;
+}
+.date-picker-input {
+  flex-wrap: wrap;
+}
+.date-picker-input label {
+  color: #2b2b2b !important;
+  flex-basis: 100%;
+  margin-bottom: -1px;
+}
+.date-picker-input input {
+  width: 120px;
+  height: 60px;
+  background: #ffffff;
+  border: 1.5px solid grey;
+  border-radius: 8px;
+  padding: 0 5px;
+  margin-right: 10px;
+  margin-top: -20px;
+  margin-bottom: 20px;
+}
+input.from-input.date-picker-input-to {
+  width: 120px;
+  height: 60px;
+  background: #ffffff;
+  border: 1.5px solid grey;
+  border-radius: 8px;
+  padding: 0 5px;
+  margin-right: 10px;
+  margin-top: -20px;
+  margin-bottom: 20px;
+}
+.input-label-datepciker {
+  font-family: "Medium500";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 29px;
+  color: #45526d;
+}
+.ant-modal-close-icon {
+  display: none;
+}
+.date-picker-checkbox {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+}
+.checkbox-active {
+  width: 2px;
+  height: 8px;
+  /* border: 0.5px solid white; */
+  border-radius: 1px;
+  background-color: #f4f5f7 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 10px;
+  margin-top: -2px;
+}
+.checkbox {
+  width: 2px;
+  height: 2px;
+  // border: 0.5px solid #606061;
+  border-radius: 1px;
+  background-color: #f4f5f7 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #606061;
+  padding: 10px;
+}
+.rdrDayToday .rdrDayNumber span:after {
+  background: none !important;
+}
+.compare {
+  font-family: "Medium500";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 29px;
+  color: #2b2b2b;
+  margin-top: -4px;
+  margin-left: -10px;
+}
+.apply-button {
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 10px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 72px;
+  height: 42px;
+  background: #1a1a1a;
+  border-radius: 8px;
+}
+.cancel-text {
+  cursor: pointer;
+  font-family: "Medium500";
+  color: black;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 43px;
+  color: #1a1a1a;
+  justify-content: center;
+  text-align: center;
+  display: flex;
+}
+.timeRangeButton.active {
+  color: #fff;
+  background: #00570e;
+  border-radius: 7.6px;
+  background: #00570e;
+  padding: 0px;
+  margin: 0px;
+  width: 36px;
+  height: 34px;
+  flex-shrink: 0;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-flow: column;
+  margin-top: -7px;
+}
+.timeRangeButtons {
+  display: flex;
+  gap: 30px;
+  height: 22px;
+}
+.time-range-container-Manual.active {
+  color: #00570e;
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  text-align: center;
+  background: #f4f5f7;
+  padding: 10px 5px 6px 13px;
+  border-radius: 25px;
+  margin: -9px -15px;
+  // width: 100%;
+  // right: 25px;
+  // position: absolute;
+}
+.time-range-container-Manual {
+  // color:#00570E;
+  display: flex;
+  gap: 10px;
+  color: #1a1a1a;
+}
+.selectActive {
+  color: #00570e;
+}
+.rdrMonthAndYearPickers select {
+  font-family: "Medium500";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 29px;
+  /* identical to box height, or 208% */
+  /* Text */
+  color: #2b2b2b;
+}
+.rdrDays {
+  font-family: "Medium500";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+  align-items: center;
+  text-align: center;
+  color: #0a0a0a;
+}
+.rdrDateRangePickerWrapper {
+  padding: 0px 20px;
+}
+.rdrMonthAndYearWrapper {
+  margin: 0px 0px 40px 0px;
+  border-bottom: 2px solid #e5e5e5;
+}
+.rdrWeekDay {
+  font-family: "Bold700" !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  line-height: 16px !important;
+  align-items: center;
+  text-align: center;
+  color: #0a0a0a !important;
+}
+.rdrNextPrevButton {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 0 0.833em;
+  padding: 0;
+  border: 2px solid #f4f5f7 !important;
+  border-radius: 22px;
+  background: #f4f5f7 !important;
+}
+.date-picker-modal .ant-modal-content {
+  padding: 0px !important;
+}
+.date-picker-modal .ant-modal-content {
+  width: fit-content;
+}
+.date-picker-input1 {
+  background: #f4f5f7;
+  border-radius: 9px;
+  height: 420px;
+}
+.reset-button {
+  font-family: "Medium500";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 29px;
+  text-decoration-line: underline;
+  color: #1789db;
+}
+.CS_Interval {
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 500;
+  text-align: right;
+  cursor: pointer;
+  padding: 18px 0px;
+  display: flex;
+  font-family: "Medium500";
+  top: -8px;
+}
+.CS_Feedback_risk {
+  font-size: 16px;
+  font-family: "Medium500";
+  font-weight: 500;
+  cursor: not-allowed;
+}
+.CS_Feedback_compare {
+  font-size: 16px;
+  font-family: "Medium500";
+  font-weight: 500;
+  cursor: not-allowed;
+}
+.CS_Feedback_axis {
+  font-size: 16px;
+  font-family: "Medium500";
+  font-weight: 500;
+  cursor: pointer;
+}
+.CS_Feedback_tools {
+  font-size: 16px;
+  font-family: "Medium500";
+  font-weight: 500;
+  cursor: pointer;
+}
+.CS_Tabs_time_date {
+  font-size: 16px;
+  font-family: "Medium500";
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  padding: 17px 10px 20px 15px;
+  display: flex;
+}
+.CS_Tabs_time {
+  display: flex;
+  gap: 30px;
+  font-size: 16px;
+  font-family: "Medium500";
+  font-weight: 500;
+  color: #1a1a1a;
+  text-align: right;
+  cursor: pointer;
+  padding: 16px 10px;
+}
+
+.SC_Toolbar.CS_Feedback,
+.CS_view_super_chart {
+  font-size: 16px;
+  font-family: "Medium500";
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: -4px;
+}
+.ant-modal-wrap {
+  background: #1a1a1acf;
+  opacity: 1;
+  z-index: 10000;
+}
+.feedbackDisabled {
+  color: #e5e5e5;
+}
+.compareDisabled {
+  color: #e5e5e5;
+}
+
+.setInfo {
+  margin-top: -3%;
+}
+.highlightAxisControl {
+  cursor: pointer;
+  white-space: nowrap !important;
+  display: flex;
+}
+.highlightAxisControl.active {
+  white-space: nowrap;
+  display: flex;
+  background: #f4f5f7;
+  padding: 10px 10px 10px 10px;
+  border-radius: 50px;
+  margin-top: -4%;
+  gap: 4px;
+  // color: #00570e;
+  align-items: center;
+}
+.activeAxis {
+  display: block;
+}
+.nonActiveAxis {
+  display: none;
+}
+.activeDateRange {
+  display: block;
+}
+.nonActiveDateRange {
+  display: none;
+}
+.axisDivDisabled {
+  pointer-events: none !important;
+  opacity: 0.2;
+  cursor: not-allowed !important;
+}
+.dateCompareDivDisabled {
+  pointer-events: none !important;
+  opacity: 0.2;
+  cursor: not-allowed !important;
+}
+.ant-checkbox .ant-checkbox-inner {
+  box-sizing: border-box;
+  position: relative;
+  top: 0;
+  inset-inline-start: 0;
+  display: block;
+  width: 17px !important;
+  height: 17px !important;
+  direction: ltr;
+  background-color: #f4f5f7 !important;
+  border: 1px solid #d9d9d9 !important;
+  border-radius: 1px !important;
+  border-collapse: separate;
+  transition: all 0.1s !important;
+}
+.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #f4f5f7 !important;
+  border-color: #f4f5f7 !important;
+}
+.ant-checkbox .ant-checkbox-inner:after {
+  border: 2px solid #000000 !important;
+  border-top: 0 !important;
+  border-inline-start: 0 !important;
+}
+.checkbox-inner-active span.ant-checkbox-inner {
+  background-color: #f4f5f7 !important;
+  border-color: #007c58 !important;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  margin-top: -6px;
+}
+.checkbox-inner span.ant-checkbox-inner {
+  background-color: #f4f5f7 !important;
+  border-color: #606061 !important;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  margin-top: -6px;
+}
+
+.apexcharts-tooltip {
+  background: #000000 !important;
+  color: #f3f3f3 !important;
+  padding: 10px !important;
+  margin: 3% !important;
+}
+.parentContainerSC {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  padding-bottom: 1%;
+
+  .leftContainer {
+    display: flex;
+    gap: 24px;
+    padding-left: 8%;
+  }
+
+  .rightContainer {
+    display: flex;
+    gap: 24px;
+    padding-right: 3%;
+  }
+}
+
+.no-wrap {
+  white-space: nowrap;
+}
+
+.NewDesignLeftPanel {
+  .leftPanelChart {
+    margin-top: "3%" !important;
+    padding: "0% 0.3% 0% 0.3%" !important;
+    border: "1px solid lightgrey" !important;
+    width: "8%" !important;
+  }
+
+  .setupNewDesign {
+    border: 1px solid lightgrey;
+    height: 48%;
+  }
+}

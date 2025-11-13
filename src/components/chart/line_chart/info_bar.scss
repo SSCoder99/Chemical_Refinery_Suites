@@ -1,0 +1,261 @@
+.infobar {
+  height: 58px;
+  left: 70px;
+  top: 25px;
+  position: relative;
+  border: 1px solid lightgrey;
+  width: 88%;
+  // background: #f6f6f6;
+  margin-bottom: 1%;
+  border-radius: 12px;
+}
+
+.infobar-dateicon {
+  position: absolute;
+  left: 3%;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+.infobar-text {
+  position: absolute;
+  width: 296px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 7%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.infobar-pipe1 {
+  position: absolute;
+  left: 30%;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.infobar-tagIcon {
+  position: absolute;
+  left: 33%;
+  top: 16px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.infobar-pitext {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 37%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.infobar-pipe2 {
+  position: absolute;
+  left: 52%;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.infobar-labIcon {
+  position: absolute;
+  left: 56%;
+  top: 16px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.infobar-labtext {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 60%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.infobar-pipe3 {
+  position: absolute;
+  left: 77%;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.infobar-predtext {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 60%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.infobar-pred-pipe3 {
+  position: absolute;
+  left: 77%;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+.infobar-gapIcon {
+  position: absolute;
+  left: 81%;
+  top: 16px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.infobar-gaptext {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 85%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.infobar-percentIcon {
+  position: absolute;
+  left: 81%;
+  top: 16px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.infobar-context {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  top: 18px;
+  left: 86%;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.infobar-pipe4 {
+  position: absolute;
+  left: 1094px;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+.infobar-commentIcon {
+  cursor: not-allowed;
+  position: absolute;
+  left: 1115px;
+  top: 16px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.infobar-commenttext {
+  cursor: not-allowed;
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 1150px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #6f6f6f;
+}
+.infobar-pipe5 {
+  cursor: not-allowed;
+  position: absolute;
+  left: 1300px;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.infobar-saveIcon {
+  cursor: not-allowed;
+  position: absolute;
+  left: 1330px;
+  top: 16px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.infobar-savetext {
+  cursor: not-allowed;
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 1360px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #6f6f6f;
+}
+
+.infobar-closeIcon {
+  position: absolute;
+  top: -14px;
+  right: -1%;
+  border-radius: 24px;
+  // background: #ffffff;
+  //box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15);
+}

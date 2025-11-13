@@ -1,0 +1,12 @@
+{
+  "products": [
+    { "id": "ld", "name": "Light Diesel" },
+    { "id": "hd", "name": "Heavy Diesel" },
+    { "id": "sc1", "name": "SC-1" },
+    { "id": "sc2", "name": "SC-2" },
+    { "id": "sc3", "name": "SC-3" },
+    { "id": "sc4", "name": "SC-4" },
+    { "id": "sc5", "name": "SC-5" },
+    { "id": "ap", "name": "Asphalt Penetration" }
+  ]
+}

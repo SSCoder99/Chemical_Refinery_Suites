@@ -1,0 +1,70 @@
+@import "../../../shared/variables";
+@import "../../../shared/mixin";
+.fourth-div {
+  .ant-tabs-nav {
+    margin: 0px !important;
+    left: 6%;
+    top: 2vh;
+    width: fit-content;
+  }
+  .ant-tabs-ink-bar {
+    height: 5px;
+    background-color: $color-green;
+    border: 2px solid $color-green;
+    transform: translateY(-50%);
+    position: absolute !important;
+  }
+
+  .ant-tabs-tab:not(.ant-tabs-tab-active) {
+    @include font-style(
+      Bold700,
+      normal,
+      $font-size-heading5,
+      $font-weight-bold,
+      null,
+      $color-grey
+    );
+    line-height: 18px;
+    display: flex;
+    align-items: center;
+  }
+
+  .ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+    @include font-style(
+      Bold700,
+      normal,
+      $font-size-heading5,
+      $font-weight-bold,
+      null,
+      $color-black
+    );
+    line-height: 18px;
+    display: flex;
+    align-items: center;
+  }
+  .file-submit-m {
+    height: 106px;
+    left: 449px;
+    top: 1288px;
+    background: rgba(253, 253, 253, 0.79);
+    box-shadow: 0px 24px 40px rgba(138, 172, 233, 0.15);
+    border-radius: 24px;
+    margin: 3% 0% 3% 0%;
+  }
+  .start-upload-m {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 10px;
+    position: absolute;
+    width: 382px;
+    height: 42px;
+    left: calc(50% - 382px / 2 - 2px);
+    top: 87%;
+    background: $color-light-white;
+    border-radius: 8px;
+    border: none;
+  }
+}

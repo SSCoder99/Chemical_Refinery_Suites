@@ -1,0 +1,14 @@
+.apexcharts-legend.apx-legend-position-top
+  div.apexcharts-legend-series[seriesname="Predictionxconfidencexinterval"] {
+  display: none !important;
+}
+
+.apexcharts-legend.apx-legend-position-top
+  div.apexcharts-legend-series[seriesname="PredictionxMovingxAverage"] {
+  display: none !important;
+}
+
+.apexcharts-svg {
+  height: 750px !important;
+  width: 1554px !important;
+}

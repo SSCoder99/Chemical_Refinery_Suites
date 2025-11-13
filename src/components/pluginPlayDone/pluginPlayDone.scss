@@ -1,0 +1,167 @@
+@import "../../shared/variables";
+@import "../../shared/mixin";
+.fourth-div {
+  .done-text1 {
+    @include font-style(
+      Bold700,
+      normal,
+      $font-size-heading1,
+      $font-weight-bold,
+      $text-align-center,
+      $color-light-black
+    );
+    line-height: $line-height-subheading;
+    margin-bottom: 2%;
+  }
+  .done-text3 {
+    @include font-style(
+      Regular400,
+      normal,
+      $font-size-heading2,
+      $font-weight-600,
+      $text-align-center,
+      $color-light-black
+    );
+    line-height: $line-height-heading;
+    margin-bottom: 2%;
+  }
+  .done-main-container {
+    position: relative;
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    margin: 4% 6% 2% 10%;
+    .done-col {
+      color: $color-red;
+    }
+    .hor-line {
+      border: $border-width solid $border-color-light;
+    }
+    .done-list {
+      @include font-style(
+        $font-family,
+        normal,
+        $font-size-heading3,
+        $font-weight-medium,
+        null,
+        $color-grey
+      );
+      line-height: $line-height-heading;
+      margin: 0px;
+      padding: 3%;
+      list-style: none;
+    }
+    .ant-tabs-nav {
+      position: inherit !important;
+      .ant-tabs-tab-btn {
+        @include font-style(
+          $font-family,
+          normal,
+          $font-size-heading1,
+          $font-weight-bold,
+          $text-align-center,
+          null
+        );
+        line-height: $line-height-heading;
+        display: flex;
+        align-items: center;
+      }
+      .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+        @include font-style(
+          $font-family,
+          normal,
+          $font-size-heading1,
+          $font-weight-bold,
+          $text-align-center,
+          null
+        );
+        line-height: $line-height-heading;
+        display: flex;
+      }
+      .ant-tabs-ink-bar {
+        border: $border-width solid $border-color;
+        transform: translateY(-50%);
+        position: absolute !important;
+      }
+    }
+  }
+  .done-container {
+    position: relative;
+    height: 72vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .success-msg {
+    top: 0;
+    left: 0;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    position: relative;
+    text-align: center;
+
+    /* Circular green background */
+    &:before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 25%;
+      height: 70px;
+      width: 70px;
+    }
+    /* White center */
+    &:after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #06c00d;
+      border-radius: 50%;
+      height: 60px;
+      width: 60px;
+      z-index: 1;
+    }
+    /* Tick mark */
+    &:before {
+      content: "";
+      position: absolute;
+      top: 49%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(45deg);
+      border-bottom: 8px solid #ffffff;
+      border-right: 8px solid #ffffff;
+      height: 27px;
+      width: 13px;
+      z-index: 2;
+    }
+  }
+  .btn-dash {
+    @include font-style(
+      Bold700,
+      normal,
+      $font-size-heading3,
+      $font-weight-bold,
+      null,
+      $color-white
+    );
+    line-height: 158.7%;
+    letter-spacing: -0.03em;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 13px 21px;
+    gap: 10px;
+    height: 50px;
+    background: #000000;
+    border-radius: 40px;
+    margin-left: 3%;
+  }
+}

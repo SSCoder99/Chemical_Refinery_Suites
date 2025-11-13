@@ -1,0 +1,20 @@
+#portal-shapes {
+  width: 50%;
+  height: 50%;
+  overflow: hidden;
+  opacity: 1;
+  pointer-events: none;
+  touch-action: none;
+  position: absolute;
+  top: 24%;
+  left: -159px;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    black 40%,
+    black 100%
+  );
+  & > div {
+    pointer-events: none !important;
+  }
+}

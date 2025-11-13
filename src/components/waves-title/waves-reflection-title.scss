@@ -1,0 +1,9 @@
+#waves-reflection-title {
+    --factor: 1;
+    width: calc(1500px * var(--factor));
+    height: calc(750px * var(--factor));
+    canvas {
+        // image-rendering: -webkit-optimize-contrast; /* For Chrome and Safari */
+        // image-rendering: optimizeQuality;
+    }
+}

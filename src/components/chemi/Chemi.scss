@@ -1,0 +1,184 @@
+/*
+
+@import url('https://rsms.me/inter/inter.css');
+
+@font-face {
+  font-family: 'Meslo';
+  src: url('https://docs.pmnd.rs/fonts/meslo.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+*/
+
+.App {
+  background: white;
+}
+
+#static-background {
+  width: 1024px;
+  border: 1px solid red;
+  border-radius: 16px;
+}
+
+#robo-container {
+  width: calc(100vw - 72px);
+  height: calc(100vh - 60px);
+  overflow: hidden;
+  opacity: 1;
+  pointer-events: auto;
+  touch-action: none;
+  position: relative;
+  margin-bottom: -230px;
+  margin-top: -180px;
+}
+
+#robo-container canvas {
+  /* Other CSS rules... */
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    white 0%,
+    white calc(100% - 230px),
+    transparent 100%
+  );
+  -webkit-mask-repeat: no-repeat;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* canvas {
+  opacity: 0;
+  touch-action: none;
+  animation: fade-in 0.5s ease 0.5s forwards;
+  animation: fade-in 3s ease 0.5s forwards;
+} */
+
+.chemi {
+  h1 {
+    position: absolute;
+    left: 234px;
+    // top: 383px;
+    top: 253px;
+    /* font-family: 'Inter'; */
+    font-style: normal;
+    font-weight: 700;
+    font-size: 64px;
+    /* line-height: 53px; */
+    /* identical to box height, or 83% */
+    /* background: linear-gradient(97.94deg, #1a1a1a 58.24%, #dddddd 105.54%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent; */
+  }
+
+  h2 {
+    position: absolute;
+    width: 822px;
+    height: 106px;
+    left: 234px;
+    // top: 456px;
+    top: 316px;
+
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 56px;
+    /* line-height: 53px; */
+    /* or 95% */
+    /* Neutral/Black 30% */
+
+    color: rgba(9, 23, 22, 0.3);
+  }
+}
+
+@keyframes slideUpFadeIn {
+  0% {
+    opacity: 0;
+    /* transform: translateY(10px); */
+  }
+  100% {
+    opacity: 1;
+    /* transform: translateY(0); */
+  }
+}
+
+.chemi {
+  font-family: "Regular400";
+
+  #chemi-title,
+  #chemi-sub-title {
+    opacity: 0;
+    animation: slideUpFadeIn 1s forwards;
+    pointer-events: none;
+    user-select: none;
+    font-family: "Regular400";
+  }
+
+  #chemi-title {
+    color: #000;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 123.9%; /* 69.384px */
+    letter-spacing: -0.28px;
+  }
+  #chemi-name {
+    color: #00570e;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 123.9%;
+    letter-spacing: -0.28px;
+  }
+
+  #chemi-sub-title {
+    color: #6f6f6f;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 123.9%;
+    letter-spacing: -0.16px;
+    animation-delay: 0.2s;
+  }
+}
+
+@keyframes halo-rotate {
+  from {
+    transform: rotate(-3deg);
+  }
+
+  to {
+    transform: rotate(3deg);
+  }
+}
+#green-halo-container {
+  transform-origin: 50% -210px;
+
+  #green-halo {
+    position: absolute;
+    width: 60%;
+    height: calc(953.61px * 0.8);
+    left: 50%;
+    z-index: 0;
+    background: conic-gradient(
+      from 180deg at 50.59% 41.46%,
+      #d3fe79 0deg,
+      #00ff29 150deg,
+      #abff22 202.5deg,
+      #5dff24 360deg
+    );
+    opacity: 0.92;
+    filter: blur(60px);
+    transform: matrix(1, 0, 0, -1, 0, 0) translateX(-50%) translateY(0px);
+    border-radius: 10%;
+  }
+}

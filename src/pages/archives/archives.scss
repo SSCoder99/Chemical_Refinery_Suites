@@ -1,0 +1,47 @@
+.archive_page {
+  background-image: url("./../../assets//images/archive.svg");
+  background-size: cover;
+  background-position: 50% 50%;
+  height: 100vh;
+}
+
+.archive-header {
+  display: flex;
+  flex-direction: column;
+  //background-color: rgb(53, 106, 206);
+  align-items: center;
+  min-height: 20vh;
+
+  .archive-dec {
+    font-family: "Medium500";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 22px;
+    text-align: center;
+    margin: 2%;
+    color: #fff;
+  }
+  .dec-font {
+    font-family: "Light300";
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+    color: #fff;
+  }
+
+  .archive-title {
+    font-family: "Bold700";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 18px;
+    margin-top: 0;
+    color: #fff;
+  }
+}
+
+.archive-table {
+  width: 80%;
+  margin: 2% auto;
+}

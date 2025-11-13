@@ -1,0 +1,131 @@
+@import "../../shared/variables";
+@import "../../shared/mixin";
+.fourth-div {
+  .inprogress-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .inprogress-main-container {
+    position: relative;
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    text-align: center;
+    margin: 16% 8%; /* increase top and bottom margins */
+
+    .inprogress-text1 {
+      @include font-style(
+        Bold700,
+        normal,
+        24px,
+        $font-weight-bold,
+        null,
+        $color-black
+      );
+      line-height: $line-height-29;
+      &:after {
+        content: "";
+        display: block;
+        width: 306px;
+        height: 29px;
+        margin: 0 auto;
+      }
+    }
+    .inprogress-text2 {
+      @include font-style(
+        Bold700,
+        normal,
+        18px,
+        $font-weight-bold,
+        null,
+        $color-black
+      );
+      line-height: $line-height-heading;
+      margin-top: 24px;
+    }
+    .inprogress-text3 {
+      @include font-style(
+        Regular400,
+        normal,
+        $font-size-heading3,
+        500,
+        null,
+        $color-grey
+      );
+      line-height: $line-height-19;
+      margin-top: 24px;
+    }
+    .inprogress-text4 {
+      @include font-style(
+        Regular400,
+        normal,
+        $font-size-14,
+        600,
+        null,
+        $color-grey
+      );
+      line-height: $line-height-description;
+      text-align: center;
+      cursor: pointer;
+      margin-top: 24px;
+    }
+  }
+  .inprogress-progress-bar {
+    background-color: $color-grey;
+    border-radius: $border-radius;
+    height: 8px;
+    position: relative;
+    margin: 9% 0 9% 0;
+  }
+  .inprogress-progress-bar-fill {
+    border-radius: $border-radius;
+    height: 100%;
+    width: 30%;
+    /* this can be changed dynamically based on the progress */
+    background: linear-gradient(90deg, #000000 0%, #009031 100%);
+  }
+  .inprogress-percent-text {
+    font-size: 12px;
+    font-weight: $font-weight-bold;
+  }
+  .inprogress-time-left-text {
+    font-family: $font-family;
+    font-style: italic;
+    font-weight: $font-weight-medium;
+  }
+  .inprogress-time-left-text {
+    @include font-style(
+      $font-family,
+      italic,
+      $font-size-heading4,
+      $font-weight-medium,
+      null,
+      $color-grey
+    );
+    line-height: $line-height-heading1;
+    /* identical to box height */
+    text-align: center;
+  }
+  .inprogress-confirm-button {
+    margin: 5px;
+    border: rgba(69, 82, 109, 1);
+    border: 1px solid #45526d;
+    border-radius: 8px;
+    width: 15%;
+  }
+
+  .inprogress-cancel-confirmation {
+    margin: 5%;
+  }
+  .inprogress-cancel-text {
+    @include font-style(
+      Regular400 italic,
+      $font-size-14,
+      600,
+      null,
+      rgba(124, 127, 132, 1)
+    );
+    line-height: $line-height-29;
+    color: rgba(124, 127, 132, 1);
+  }
+}

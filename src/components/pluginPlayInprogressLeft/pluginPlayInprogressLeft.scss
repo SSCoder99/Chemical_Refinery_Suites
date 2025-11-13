@@ -1,0 +1,122 @@
+@import "../../shared/variables";
+@import "../../shared/mixin";
+.inprogress-container {
+  .title-inprogress {
+    @include font-style(
+      Bold700,
+      normal,
+      $font-size-title,
+      $font-weight-bold,
+      left,
+      $color-black
+    );
+    line-height: 110.7%;
+    width: 100%;
+    display: grid;
+    letter-spacing: -0.03em;
+    padding-bottom: 3%;
+    margin-left: -2%;
+  }
+  .desc-inprogress {
+    @include font-style(
+      Medium500,
+      normal,
+      $font-size-description,
+      $font-weight-medium,
+      left,
+      $color-black-rbg
+    );
+    width: 100%;
+    line-height: 0px;
+    display: flex;
+    margin-bottom: 2%;
+    margin-left: -2%;
+  }
+  .u-name-inprogress {
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 117.7%;
+    /* or 54px */
+    align-items: center;
+    letter-spacing: -0.03em;
+    background: linear-gradient(180deg, #000000 0%, #00c543 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .welc-inprogress {
+    color: #000000;
+  }
+  // .inprogress-progress-bar {
+  //   background-color: $color-grey;
+  //   border-radius: $border-radius;
+  //   height: 8px;
+  //   position: relative;
+  //   margin: 9% 0 9% 0;
+  // }
+  // .inprogress-progress-bar-fill {
+  //   border-radius: $border-radius;
+  //   height: 100%;
+  //   width: 30%;
+  //   /* this can be changed dynamically based on the progress */
+  //  background: linear-gradient(90deg, #000000 0%, #009031 100%);
+  // }
+
+  .inprogress-progress-bar {
+    position: relative;
+    margin: 9% 0;
+    top: 24px;
+    background: #e4e3e3;
+  }
+
+  .inprogress-progress-bar-fill {
+    position: relative;
+    border-radius: 20px;
+    // width: 60%;
+    /* this can be changed dynamically based on the progress */
+    height: 8px;
+    background: linear-gradient(90deg, #000000 0%, #0bd44f 100%);
+  }
+
+  .inprogress-percent-text {
+    position: absolute;
+    top: -52px;
+    width: 15%;
+    // left: 60%;
+    transform: translateX(-50%);
+    background-color: black;
+    color: white;
+    padding: 10px 8px 10px 8px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 19px;
+  }
+
+  .inprogress-time-left-text {
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    font-family: "Medium500";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    color: #7c7f84;
+    line-height: 8px;
+    text-align: center;
+  }
+
+  .progress-indicator {
+    position: absolute;
+    top: -13px;
+    // left: 60%;
+    /* Adjust the value to position the indicator at 60% */
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 10px solid black;
+  }
+}

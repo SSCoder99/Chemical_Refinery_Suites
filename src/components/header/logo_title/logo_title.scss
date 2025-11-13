@@ -1,0 +1,28 @@
+.main-title {
+  font-family: "Regular400";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  margin-left: -2%;
+  margin-top: 2%;
+
+  .heading-title {
+    font-family: "SemiBold600";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 19px;
+    display: flex;
+    align-items: center;
+    color: #0d0d31;
+    padding-bottom: 8px !important;
+  }
+  .logo-frame {
+    background-image: url("../../../assets/images/header/cs_logo.png") !important;
+    background-repeat: no-repeat !important;
+    margin-left: 0%;
+  }
+}

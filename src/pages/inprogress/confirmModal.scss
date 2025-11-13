@@ -1,0 +1,113 @@
+@import "../../shared/variables";
+@import "../../shared/mixin";
+.custom-modal {
+  .ant-modal-content {
+    width: 527px;
+    height: 313px;
+    left: calc(50% - 527px / 2 + 12.5px);
+    top: calc(50% - 313px / 2 - 63px);
+    background: #ffffff;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+  }
+
+  .modal-header {
+    position: absolute;
+    display: grid;
+    justify-content: flex-end;
+    padding: 8px;
+    top: 8%;
+    right: 3%;
+  }
+
+  .close-icon {
+    cursor: pointer;
+  }
+
+  .modal-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10%;
+  }
+
+  .background-circle {
+    width: 69px;
+    height: 69px;
+    border-radius: 50%;
+    background-color: #e5ce04;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .warn-icon {
+    width: 24px;
+    height: 24px;
+    /* Add additional styles for the warn icon if needed */
+  }
+
+  .modal-text {
+    font-family: "SemiBold600";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 18px;
+    display: flex;
+    align-items: center;
+    color: #2b2b2b;
+    margin: 6%;
+  }
+
+  .modal-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    font-family: "SemiBold600";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 22px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    margin: 5%;
+  }
+
+  .modal-button-yes {
+    margin: 1% 1% 1% 1%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 10px;
+    width: 121px;
+    height: 42px;
+    border: 1px solid #1a1a1a;
+    border-radius: 8px;
+    background: white;
+  }
+
+  .modal-button-no {
+    margin: 1% 1% 1% 5%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 10px;
+    height: 42px;
+    border: 1px solid #1a1a1a;
+    color: white;
+    border-radius: 8px;
+    background: #1a1a1a;
+  }
+  .ant-modal-close-icon {
+    display: none;
+  }
+}

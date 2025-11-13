@@ -1,0 +1,188 @@
+// Progress Bar CSS Starts Here :::
+.ProgressBar {
+  background: url("../../../assets/images/world_3d.svg") no-repeat 0 3%;
+  background-size: cover;
+  text-align: center;
+  height: 132vh;
+  border-radius: 50px;
+  // border: 1px solid lightgrey;
+  margin-left: 75px;
+  margin-right: 60px;
+
+  .info {
+    font-family: "Bold700";
+    text-align: left;
+    margin-left: 10%;
+    position: relative;
+    top: 13%;
+
+    .progress_welcome {
+      font-family: "Bold700";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 32px;
+      padding-top: 25px;
+      background: linear-gradient(180deg, #000000 100%, #00c543 0%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .progress_sensor {
+      font-family: "Bold700";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 32px;
+      background: linear-gradient(180deg, #000000 0%, #00c543 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  }
+  .ant-tabs-top > .ant-tabs-nav::before {
+    margin-left: 50px !important;
+    width: 70% !important;
+    border: 2px solid lightgray !important;
+    border-radius: 20px;
+  }
+  .progressCard {
+    cursor: pointer;
+    margin-left: 44%;
+    margin-top: 14%;
+
+    .ant-card .ant-card-head {
+      border-bottom: 0px solid #f0f0f0;
+      padding: 20px 24px;
+    }
+
+    .ant-card .ant-card-head-title {
+      text-align: left;
+      font-style: normal;
+      font-weight: 700;
+      font-size: 27px;
+      line-height: 29px;
+      background: linear-gradient(90deg, #000000 0%, #009031 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      mix-blend-mode: normal;
+      opacity: 0.9;
+      padding: 20px;
+    }
+
+    .ant-card .ant-card-body {
+      padding: 0px 48px;
+      border-radius: 0 0 8px 8px;
+    }
+
+    .progress_heading {
+      font-family: "SemiBold600";
+      font-style: normal;
+      font-size: 18px;
+      line-height: 24px;
+      display: flex;
+      align-items: center;
+      color: #2b2b2b;
+      text-align: left;
+    }
+
+    .tabCard {
+      color: #45526d;
+    }
+
+    .tabCols {
+      cursor: pointer;
+      margin-left: -48px;
+    }
+
+    .leftAlign {
+      float: left !important;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 22px;
+      color: #2b2b2b;
+      padding-top: 1%;
+    }
+
+    .rightAlign {
+      float: right !important;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 22px;
+      color: #2b2b2b;
+      padding-top: 1%;
+    }
+
+    // .leftAlignValues {
+    //   float: left !important;
+    //   font-weight: 600;
+    //   font-size: 18px;
+    //   line-height: 22px;
+    //   color: #2b2b2b;
+    // }
+
+    // .rightAlignValues {
+    //   float: right !important;
+    //   font-weight: 600;
+    //   font-size: 18px;
+    //   line-height: 22px;
+    //   color: #2b2b2b;
+    // }
+
+    .sensorImpactData {
+      padding-top: 1%;
+      cursor: pointer;
+    }
+
+    // 3D Progress Bar
+    .ant-progress .ant-progress-outer {
+      display: inline-block;
+      padding-top: 10px;
+    }
+    .ant-progress-bg {
+      height: 25px !important;
+    }
+
+    // Card Tabs CSS Starts Here :::
+    .ant-tabs-tab:hover {
+      color: #0b3b2d !important;
+    }
+    .ant-tabs .ant-tabs-tab-btn:hover {
+      color: #0b3b2d !important;
+    }
+
+    .ant-tabs-nav-list {
+      font-family: "Bold700";
+      margin-left: 40px;
+      padding: 0px 10px 10px 10px !important;
+      color: #9d9b9b;
+    }
+
+    .ant-tabs-tab {
+      color: #9d9b9b !important;
+      font-size: 20px !important;
+      font-weight: 600;
+      line-height: 18px;
+    }
+
+    .ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+      color: #0b3b2d !important;
+      font-size: 20px !important;
+      font-weight: 600;
+      line-height: 18px;
+      text-shadow: 0 0 0.25px currentcolor;
+    }
+
+    .ant-tabs-top > .ant-tabs-nav .ant-tabs-ink-bar,
+    :where(.css-dev-only-do-not-override-k7429z).ant-tabs-top
+      > div
+      > .ant-tabs-nav
+      .ant-tabs-ink-bar {
+      color: #0b3b2d !important;
+      border: 2px solid #0b3b2d;
+      border-radius: 10px;
+    }
+  }
+}

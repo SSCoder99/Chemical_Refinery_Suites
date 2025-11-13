@@ -1,0 +1,36 @@
+{
+  "_id": "6476f70aeddc1c5c15bffed5",
+  "productName": "Boiler",
+  "sensorimpacts": [
+    {
+      "_id": "6475c629eddc1c5c15bffeae",
+      "name": "_015LB05A_L6",
+      "airesult": "647585a6eddc1c5c15bffd75",
+      "percentage": 90
+    },
+    {
+      "_id": "6475c644eddc1c5c15bffeb0",
+      "name": "_015LB05A_L5",
+      "airesult": "647585a6eddc1c5c15bffd75",
+      "percentage": 80
+    },
+    {
+      "_id": "6475c66deddc1c5c15bffeb4",
+      "name": "_015LB05A_L8",
+      "airesult": "647585a6eddc1c5c15bffd75",
+      "percentage": 75
+    },
+    {
+      "_id": "6475c65beddc1c5c15bffeb2",
+      "name": "_015LB05A_L7",
+      "airesult": "647585a6eddc1c5c15bffd75",
+      "percentage": 70
+    },
+    {
+      "_id": "6475c694eddc1c5c15bffeb8",
+      "name": "_015LB05A_L10",
+      "airesult": "647585a6eddc1c5c15bffd75",
+      "percentage": 60
+    }
+  ]
+}

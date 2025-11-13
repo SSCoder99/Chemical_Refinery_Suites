@@ -1,0 +1,33 @@
+.App {
+  background-color: #f4f5f7;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  height: 64px;
+  padding: 0 20px;
+  z-index: 9999;
+}
+
+.flex-container {
+  display: flex;
+}
+
+aside {
+  position: sticky;
+  top: 64px;
+  width: 81px;
+}
+
+main {
+  flex-grow: 1;
+}
+
+.content {
+  background: rgb(200, 200, 200);
+  height: 300px;
+  padding: 20px;
+  margin-bottom: 20px;
+}

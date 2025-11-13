@@ -1,0 +1,49 @@
+.retrain-features {
+  left: calc(50% - 356px / 2);
+  top: 24px;
+
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  text-align: center;
+  justify-content: center;
+  color: #000000;
+  padding: 18px;
+  background: white;
+  border-radius: 24px 24px 0px 0px;
+  margin-top: 3%;
+}
+
+.retrain-features-check {
+  left: calc(50% - 356px / 2);
+  top: 24px;
+  background: #f8f8f8;
+  border-radius: 0px 0px 24px 24px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+  text-align: center;
+  justify-content: center;
+  color: #000000;
+}
+
+.retrain-features-multicheck {
+  // border: 1px solid #E2E6EA;
+  border-radius: 100px;
+  padding: 15px;
+  display: inline-block;
+  color: #6f6f6f;
+  background: #ffffff;
+  margin: 5px;
+  border: 1px solid #e2e6ea;
+  border-radius: 100px;
+}
+.retrain-features-multicheck.selected {
+  background: #171717;
+  border: 1px solid #e2e6ea;
+  color: white;
+}

@@ -1,0 +1,52 @@
+// /Users/mustafah/Projects/cs-july-9-v1/src/components/contributions/ThreeDBar.scss
+.threed-bar {
+  position: relative;
+  height: 100%;
+
+  .rightEnd {
+    right: -16px;
+    position: absolute;
+    --color: #008947;
+  }
+
+  .topHalf {
+    background: #2c9d66;
+    top: 0;
+    left: 4px;
+    width: calc(100% + 0.5px);
+    position: absolute;
+    height: 50%;
+    transform: skewX(-22deg);
+  }
+
+  .bottomHalf {
+    background: #59b388;
+    top: 50%;
+    bottom: 0;
+    left: 4px;
+    width: calc(100% + 0.5px);
+    position: absolute;
+    height: 50%;
+    transform: skewX(22deg);
+  }
+}
+
+.threed-bar.animate {
+  transition: width 1s ease-out;
+}
+
+.threed-bars-container {
+  position: relative;
+  height: 40px;
+}
+
+.title-container {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 8px;
+  margin-right: -8px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: black;
+  font-size: 17px;
+}

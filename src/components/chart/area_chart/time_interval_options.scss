@@ -1,0 +1,30 @@
+.time-series-list {
+  padding: 0% 0%;
+  list-style-type: none;
+
+  li {
+    border-bottom: 1px solid #f3f4f7;
+    padding: 15px 0px 10px 35px;
+    display: block;
+    justify-content: space-between;
+    cursor: pointer;
+
+    span {
+      font-family: "Medium500";
+      font-style: normal;
+      font-weight: 600;
+      font-size: 17px;
+      line-height: 19px;
+      color: black !important;
+      mix-blend-mode: normal;
+      opacity: 0.9;
+      padding-right: 0px;
+    }
+  }
+
+  li:hover {
+    background-color: #d3d3d3;
+    width: 58%;
+    border-radius: 12px;
+  }
+}

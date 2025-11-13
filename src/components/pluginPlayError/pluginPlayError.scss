@@ -1,0 +1,121 @@
+@import "../../shared/variables";
+@import "../../shared/mixin";
+.fourth-div {
+  .erro-text1 {
+    @include font-style(
+      Regular400,
+      normal,
+      $font-size-heading2,
+      $font-weight-bold,
+      null,
+      #2b2b2b
+    );
+    line-height: $line-height-heading;
+    margin-bottom: 2%;
+    color: #2b2b2b;
+  }
+  .erro-text2 {
+    @include font-style(
+      Bold700,
+      normal,
+      $font-size-heading1,
+      $font-weight-bold,
+      null,
+      $color-black
+    );
+    line-height: $line-height-29;
+    margin-bottom: 2%;
+  }
+  .erro-text3 {
+    @include font-style(
+      Regular400,
+      normal,
+      $font-size-heading2,
+      $font-weight-medium,
+      null,
+      $color-grey
+    );
+    line-height: $line-height-heading;
+    margin-bottom: 2%;
+  }
+  .err-main-container {
+    // position: relative;
+    display: grid;
+    margin: 6% 5% 6% 5%;
+    grid-template-rows: auto auto auto auto;
+    // margin: 6% 6% 4% 10%;
+    .err-col {
+      color: $color-red;
+    }
+    .hor-line {
+      border: $border-width solid $border-color-light;
+      margin: 2% 0;
+    }
+    .error-list {
+      @include font-style(
+        Medium500,
+        normal,
+        $font-size-heading3,
+        $font-weight-medium,
+        null,
+        $color-black
+      );
+      line-height: $line-height-18;
+      margin: 0px;
+      padding: 3%;
+      list-style: none;
+      margin-top: -3px;
+      height: 430px;
+    }
+    .ant-tabs-nav {
+      position: inherit !important;
+      .ant-tabs-tab-btn {
+        @include font-style(
+          Bold700,
+          normal,
+          $font-size-heading2,
+          $font-weight-bold,
+          null,
+          null
+        );
+        line-height: $line-height-18;
+        display: flex;
+        align-items: center;
+      }
+      .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+        @include font-style(
+          Bold700,
+          normal,
+          $font-size-heading2,
+          $font-weight-bold,
+          null,
+          null
+        );
+        line-height: $line-height-18;
+        display: flex;
+        align-items: center;
+      }
+      .ant-tabs-ink-bar {
+        border: $border-width solid $border-color;
+        transform: translateY(-50%);
+        position: absolute !important;
+      }
+    }
+    .ant-tabs-content-holder {
+      margin-top: 2px !important;
+    }
+  }
+  .erro-container {
+    position: relative;
+    border-radius: 0px $border-radius $border-radius $border-radius;
+    // width: 100%;
+  }
+  .err-page {
+    box-sizing: border-box;
+    width: 100%;
+    height: 209px;
+    background-color: $color-background;
+    border: $border-width solid $border-color;
+    border-radius: 0px 6px 8px 8px;
+  }
+}

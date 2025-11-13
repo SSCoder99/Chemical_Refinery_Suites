@@ -1,0 +1,38 @@
+<svg width="1885" height="1377" viewBox="0 0 1885 1377" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M256 1189C207.399 1189 168 1149.6 168 1101L168 527C168 478.399 207.399 439 256 439L934 439L934 1189L256 1189Z" fill="url(#paint0_angular_731_10045)"/>
+<path d="M1607 1189C1655.6 1189 1695 1149.6 1695 1101L1695 527C1695 478.399 1655.6 439 1607 439L934 439L934 1189L1607 1189Z" fill="url(#paint1_angular_731_10045)"/>
+<g style="mix-blend-mode:screen" filter="url(#filter0_f_731_10045)">
+<ellipse cx="942.5" cy="688.5" rx="388.5" ry="134.5" fill="#C40074"/>
+</g>
+<g style="mix-blend-mode:color">
+<rect x="169" y="439" width="1526" height="750" rx="88" fill="url(#paint2_linear_731_10045)"/>
+</g>
+<defs>
+<filter id="filter0_f_731_10045" x="0" y="0" width="1885" height="1377" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="277" result="effect1_foregroundBlur_731_10045"/>
+</filter>
+<radialGradient id="paint0_angular_731_10045" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(569.622 622.121) scale(360.856 106.537)">
+<stop offset="0.00503373" stop-color="#5968EF"/>
+<stop offset="0.2114" stop-color="#0A568D"/>
+<stop offset="0.336422" stop-color="#18131A" stop-opacity="0.131006"/>
+<stop offset="0.835338" stop-color="#071612" stop-opacity="0"/>
+<stop offset="0.971482" stop-opacity="0"/>
+<stop offset="0.993151" stop-color="#5273E7" stop-opacity="0.18"/>
+</radialGradient>
+<radialGradient id="paint1_angular_731_10045" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1310.5 622.519) rotate(180) scale(368 109.36)">
+<stop offset="0.00503373" stop-color="#5968EF"/>
+<stop offset="0.2114" stop-color="#0A568D"/>
+<stop offset="0.336422" stop-color="#18131A" stop-opacity="0.131006"/>
+<stop offset="0.835338" stop-color="#071612" stop-opacity="0"/>
+<stop offset="0.971482" stop-opacity="0"/>
+<stop offset="0.993151" stop-color="#5273E7" stop-opacity="0.18"/>
+</radialGradient>
+<linearGradient id="paint2_linear_731_10045" x1="932" y1="439" x2="932" y2="1189" gradientUnits="userSpaceOnUse">
+<stop offset="0.125896" stop-color="#00FFF0" stop-opacity="0"/>
+<stop offset="0.333333" stop-color="#00FFF0" stop-opacity="0.45"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

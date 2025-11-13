@@ -1,0 +1,15 @@
+// /Users/mustafah/Projects/cs-july-9-v1/src/components/contributions/ProgressBar.scss
+.progress-bar {
+  position: relative;
+  margin-bottom: 24px;
+  width: calc(100% - 16px);
+
+  .background {
+    opacity: 20%;
+  }
+
+  .percentage {
+    position: absolute;
+    top: 0;
+  }
+}

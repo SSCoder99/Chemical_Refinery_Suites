@@ -1,0 +1,2720 @@
+{
+  "daily": [
+    {
+      "_id": "3",
+      "timeStamp": "2023-07-05T16:00:00.000Z",
+      "prediction": 16,
+      "linearPrediction": -38,
+      "target": 9
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-07-05T15:24:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-07-05T15:23:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 1,
+      "target": 15
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-07-05T15:26:00.000Z",
+      "prediction": 8,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-07-05T15:15:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 1,
+      "target": 15
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-07-05T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-07-05T15:40:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-07-05T15:41:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-07-05T15:42:00.000Z",
+      "prediction": 120,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-07-05T15:43:00.000Z",
+      "prediction": 210,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-07-05T15:44:00.000Z",
+      "prediction": 130,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "6",
+      "timeStamp": "2023-07-05T15:30:00.000Z",
+      "prediction": 112,
+      "linearPrediction": -12,
+      "target": 18
+    },
+    {
+      "_id": "7",
+      "timeStamp": "2023-07-05T15:20:00.000Z",
+      "prediction": 144,
+      "linearPrediction": -34,
+      "target": 21
+    },
+    {
+      "_id": "8",
+      "timeStamp": "2023-07-05T15:10:00.000Z",
+      "prediction": 116,
+      "linearPrediction": -22,
+      "target": 24
+    },
+    {
+      "_id": "9",
+      "timeStamp": "2023-07-05T15:00:00.000Z",
+      "prediction": 128,
+      "linearPrediction": -31,
+      "target": 27
+    },
+    {
+      "_id": "10",
+      "timeStamp": "2023-07-05T14:50:00.000Z",
+      "prediction": 20,
+      "linearPrediction": -2,
+      "target": 30
+    },
+    {
+      "_id": "11",
+      "timeStamp": "2023-07-05T14:40:00.000Z",
+      "prediction": 22,
+      "linearPrediction": -16,
+      "target": 33
+    },
+    {
+      "_id": "12",
+      "timeStamp": "2023-07-05T14:30:00.000Z",
+      "prediction": 24,
+      "linearPrediction": 10,
+      "target": 36
+    },
+    {
+      "_id": "13",
+      "timeStamp": "2023-07-05T14:20:00.000Z",
+      "prediction": 26,
+      "linearPrediction": -7,
+      "target": 39
+    },
+    {
+      "_id": "14",
+      "timeStamp": "2023-07-05T14:10:00.000Z",
+      "prediction": 28,
+      "linearPrediction": -15,
+      "target": 42
+    },
+    {
+      "_id": "15",
+      "timeStamp": "2023-07-05T14:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 9,
+      "target": 45
+    },
+    {
+      "_id": "16",
+      "timeStamp": "2023-07-05T13:50:00.000Z",
+      "prediction": 32,
+      "linearPrediction": 24,
+      "target": 48
+    },
+    {
+      "_id": "17",
+      "timeStamp": "2023-07-05T13:40:00.000Z",
+      "prediction": 34,
+      "linearPrediction": 33,
+      "target": 51
+    },
+    {
+      "_id": "18",
+      "timeStamp": "2023-07-05T13:30:00.000Z",
+      "prediction": 36,
+      "linearPrediction": 31,
+      "target": 54
+    },
+    {
+      "_id": "19",
+      "timeStamp": "2023-07-05T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2023-07-05T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    },
+    {
+      "_id": "21",
+      "timeStamp": "2023-07-05T13:00:00.000Z",
+      "prediction": 42,
+      "linearPrediction": 8,
+      "target": 63
+    },
+    {
+      "_id": "22",
+      "timeStamp": "2023-07-05T12:50:00.000Z",
+      "prediction": 44,
+      "linearPrediction": -1,
+      "target": 66
+    },
+    {
+      "_id": "23",
+      "timeStamp": "2023-07-05T12:40:00.000Z",
+      "prediction": 46,
+      "linearPrediction": 11,
+      "target": 69
+    },
+    {
+      "_id": "24",
+      "timeStamp": "2023-07-05T12:30:00.000Z",
+      "prediction": 48,
+      "linearPrediction": 35,
+      "target": 72
+    },
+    {
+      "_id": "25",
+      "timeStamp": "2023-07-05T12:20:00.000Z",
+      "prediction": 50,
+      "linearPrediction": 33,
+      "target": 75
+    },
+    {
+      "_id": "26",
+      "timeStamp": "2023-07-05T12:10:00.000Z",
+      "prediction": 52,
+      "linearPrediction": 39,
+      "target": 78
+    },
+    {
+      "_id": "27",
+      "timeStamp": "2023-07-05T12:00:00.000Z",
+      "prediction": 54,
+      "linearPrediction": 40,
+      "target": 81
+    },
+    {
+      "_id": "28",
+      "timeStamp": "2023-07-05T11:50:00.000Z",
+      "prediction": 56,
+      "linearPrediction": 17,
+      "target": 84
+    },
+    {
+      "_id": "29",
+      "timeStamp": "2023-07-05T11:40:00.000Z",
+      "prediction": 58,
+      "linearPrediction": 15,
+      "target": 87
+    },
+    {
+      "_id": "30",
+      "timeStamp": "2023-07-05T11:30:00.000Z",
+      "prediction": 60,
+      "linearPrediction": 55,
+      "target": 90
+    },
+    {
+      "_id": "31",
+      "timeStamp": "2023-07-05T11:20:00.000Z",
+      "prediction": 62,
+      "linearPrediction": 39,
+      "target": 93
+    },
+    {
+      "_id": "32",
+      "timeStamp": "2023-07-05T11:10:00.000Z",
+      "prediction": 64,
+      "linearPrediction": 15,
+      "target": 96
+    },
+    {
+      "_id": "33",
+      "timeStamp": "2023-07-05T11:00:00.000Z",
+      "prediction": 66,
+      "linearPrediction": 63,
+      "target": 99
+    },
+    {
+      "_id": "34",
+      "timeStamp": "2023-07-05T10:50:00.000Z",
+      "prediction": 68,
+      "linearPrediction": 24,
+      "target": 102
+    },
+    {
+      "_id": "35",
+      "timeStamp": "2023-07-05T10:40:00.000Z",
+      "prediction": 70,
+      "linearPrediction": 34,
+      "target": 105
+    },
+    {
+      "_id": "36",
+      "timeStamp": "2023-07-05T10:30:00.000Z",
+      "prediction": 72,
+      "linearPrediction": 37,
+      "target": 108
+    },
+    {
+      "_id": "37",
+      "timeStamp": "2023-07-05T10:20:00.000Z",
+      "prediction": 74,
+      "linearPrediction": 34,
+      "target": 111
+    },
+    {
+      "_id": "38",
+      "timeStamp": "2023-07-05T10:10:00.000Z",
+      "prediction": 76,
+      "linearPrediction": 52,
+      "target": 114
+    },
+    {
+      "_id": "39",
+      "timeStamp": "2023-07-05T10:00:00.000Z",
+      "prediction": 78,
+      "linearPrediction": 59,
+      "target": 117
+    },
+    {
+      "_id": "40",
+      "timeStamp": "2023-07-05T09:50:00.000Z",
+      "prediction": 80,
+      "linearPrediction": 42,
+      "target": 120
+    },
+    {
+      "_id": "41",
+      "timeStamp": "2023-07-05T09:40:00.000Z",
+      "prediction": 82,
+      "linearPrediction": 75,
+      "target": 123
+    },
+    {
+      "_id": "42",
+      "timeStamp": "2023-07-05T09:30:00.000Z",
+      "prediction": 84,
+      "linearPrediction": 37,
+      "target": 126
+    },
+    {
+      "_id": "43",
+      "timeStamp": "2023-07-05T09:20:00.000Z",
+      "prediction": 86,
+      "linearPrediction": 53,
+      "target": 129
+    },
+    {
+      "_id": "44",
+      "timeStamp": "2023-07-05T09:10:00.000Z",
+      "prediction": 88,
+      "linearPrediction": 47,
+      "target": 132
+    },
+    {
+      "_id": "45",
+      "timeStamp": "2023-07-05T09:00:00.000Z",
+      "prediction": 90,
+      "linearPrediction": 87,
+      "target": 135
+    },
+    {
+      "_id": "46",
+      "timeStamp": "2023-07-05T08:50:00.000Z",
+      "prediction": 92,
+      "linearPrediction": 80,
+      "target": 138
+    },
+    {
+      "_id": "47",
+      "timeStamp": "2023-07-05T08:40:00.000Z",
+      "prediction": 94,
+      "linearPrediction": 77,
+      "target": 141
+    },
+    {
+      "_id": "48",
+      "timeStamp": "2023-07-05T08:30:00.000Z",
+      "prediction": 96,
+      "linearPrediction": 53,
+      "target": 144
+    },
+    {
+      "_id": "49",
+      "timeStamp": "2023-07-05T08:20:00.000Z",
+      "prediction": 98,
+      "linearPrediction": 85,
+      "target": 147
+    },
+    {
+      "_id": "50",
+      "timeStamp": "2023-07-05T08:10:00.000Z",
+      "prediction": 100,
+      "linearPrediction": 84,
+      "target": 150
+    },
+    {
+      "_id": "51",
+      "timeStamp": "2023-07-05T08:00:00.000Z",
+      "prediction": 102,
+      "linearPrediction": 71,
+      "target": 153
+    },
+    {
+      "_id": "52",
+      "timeStamp": "2023-07-05T07:50:00.000Z",
+      "prediction": 104,
+      "linearPrediction": 80,
+      "target": 156
+    },
+    {
+      "_id": "53",
+      "timeStamp": "2023-07-05T07:40:00.000Z",
+      "prediction": 106,
+      "linearPrediction": 90,
+      "target": 159
+    },
+    {
+      "_id": "54",
+      "timeStamp": "2023-07-05T07:30:00.000Z",
+      "prediction": 108,
+      "linearPrediction": 95,
+      "target": 162
+    },
+    {
+      "_id": "55",
+      "timeStamp": "2023-07-05T07:20:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 106,
+      "target": 165
+    },
+    {
+      "_id": "56",
+      "timeStamp": "2023-07-05T07:10:00.000Z",
+      "prediction": 112,
+      "linearPrediction": 79,
+      "target": 168
+    },
+    {
+      "_id": "57",
+      "timeStamp": "2023-07-05T07:00:00.000Z",
+      "prediction": 114,
+      "linearPrediction": 109,
+      "target": 171
+    },
+    {
+      "_id": "58",
+      "timeStamp": "2023-07-05T06:50:00.000Z",
+      "prediction": 116,
+      "linearPrediction": 109,
+      "target": 174
+    },
+    {
+      "_id": "59",
+      "timeStamp": "2023-07-05T06:40:00.000Z",
+      "prediction": 118,
+      "linearPrediction": 75,
+      "target": 177
+    },
+    {
+      "_id": "60",
+      "timeStamp": "2023-07-05T06:30:00.000Z",
+      "prediction": 120,
+      "linearPrediction": 112,
+      "target": 180
+    },
+    {
+      "_id": "61",
+      "timeStamp": "2023-07-05T06:20:00.000Z",
+      "prediction": 122,
+      "linearPrediction": 117,
+      "target": 183
+    },
+    {
+      "_id": "62",
+      "timeStamp": "2023-07-05T06:10:00.000Z",
+      "prediction": 124,
+      "linearPrediction": 93,
+      "target": 186
+    },
+    {
+      "_id": "63",
+      "timeStamp": "2023-07-05T06:00:00.000Z",
+      "prediction": 126,
+      "linearPrediction": 110,
+      "target": 189
+    },
+    {
+      "_id": "64",
+      "timeStamp": "2023-07-05T05:50:00.000Z",
+      "prediction": 128,
+      "linearPrediction": 107,
+      "target": 192
+    },
+    {
+      "_id": "65",
+      "timeStamp": "2023-07-05T05:40:00.000Z",
+      "prediction": 130,
+      "linearPrediction": 89,
+      "target": 195
+    },
+    {
+      "_id": "66",
+      "timeStamp": "2023-07-05T05:30:00.000Z",
+      "prediction": 132,
+      "linearPrediction": 131,
+      "target": 198
+    },
+    {
+      "_id": "67",
+      "timeStamp": "2023-07-05T05:20:00.000Z",
+      "prediction": 134,
+      "linearPrediction": 104,
+      "target": 201
+    },
+    {
+      "_id": "68",
+      "timeStamp": "2023-07-05T05:10:00.000Z",
+      "prediction": 136,
+      "linearPrediction": 116,
+      "target": 204
+    },
+    {
+      "_id": "69",
+      "timeStamp": "2023-07-05T05:00:00.000Z",
+      "prediction": 138,
+      "linearPrediction": 124,
+      "target": 207
+    },
+    {
+      "_id": "70",
+      "timeStamp": "2023-07-05T04:50:00.000Z",
+      "prediction": 140,
+      "linearPrediction": 126,
+      "target": 210
+    },
+    {
+      "_id": "71",
+      "timeStamp": "2023-07-05T04:40:00.000Z",
+      "prediction": 142,
+      "linearPrediction": 121,
+      "target": 213
+    },
+    {
+      "_id": "72",
+      "timeStamp": "2023-07-05T04:30:00.000Z",
+      "prediction": 144,
+      "linearPrediction": 117,
+      "target": 216
+    },
+    {
+      "_id": "73",
+      "timeStamp": "2023-07-05T04:20:00.000Z",
+      "prediction": 146,
+      "linearPrediction": 124,
+      "target": 219
+    },
+    {
+      "_id": "74",
+      "timeStamp": "2023-07-05T04:10:00.000Z",
+      "prediction": 148,
+      "linearPrediction": 124,
+      "target": 222
+    },
+    {
+      "_id": "75",
+      "timeStamp": "2023-07-05T04:00:00.000Z",
+      "prediction": 150,
+      "linearPrediction": 103,
+      "target": 225
+    },
+    {
+      "_id": "76",
+      "timeStamp": "2023-07-05T03:50:00.000Z",
+      "prediction": 152,
+      "linearPrediction": 131,
+      "target": 228
+    },
+    {
+      "_id": "77",
+      "timeStamp": "2023-07-05T03:40:00.000Z",
+      "prediction": 154,
+      "linearPrediction": 137,
+      "target": 231
+    },
+    {
+      "_id": "78",
+      "timeStamp": "2023-07-05T03:30:00.000Z",
+      "prediction": 156,
+      "linearPrediction": 145,
+      "target": 234
+    },
+    {
+      "_id": "79",
+      "timeStamp": "2023-07-05T03:20:00.000Z",
+      "prediction": 158,
+      "linearPrediction": 135,
+      "target": 237
+    },
+    {
+      "_id": "80",
+      "timeStamp": "2023-07-05T03:10:00.000Z",
+      "prediction": 160,
+      "linearPrediction": 146,
+      "target": 240
+    },
+    {
+      "_id": "81",
+      "timeStamp": "2023-07-05T03:00:00.000Z",
+      "prediction": 162,
+      "linearPrediction": 123,
+      "target": 243
+    },
+    {
+      "_id": "82",
+      "timeStamp": "2023-07-05T02:50:00.000Z",
+      "prediction": 164,
+      "linearPrediction": 156,
+      "target": 246
+    },
+    {
+      "_id": "83",
+      "timeStamp": "2023-07-05T02:40:00.000Z",
+      "prediction": 166,
+      "linearPrediction": 139,
+      "target": 249
+    },
+    {
+      "_id": "84",
+      "timeStamp": "2023-07-05T02:30:00.000Z",
+      "prediction": 168,
+      "linearPrediction": 154,
+      "target": 252
+    },
+    {
+      "_id": "85",
+      "timeStamp": "2023-07-05T02:20:00.000Z",
+      "prediction": 170,
+      "linearPrediction": 157,
+      "target": 255
+    },
+    {
+      "_id": "86",
+      "timeStamp": "2023-07-05T02:10:00.000Z",
+      "prediction": 172,
+      "linearPrediction": 170,
+      "target": 258
+    },
+    {
+      "_id": "87",
+      "timeStamp": "2023-07-05T02:00:00.000Z",
+      "prediction": 174,
+      "linearPrediction": 153,
+      "target": 261
+    },
+    {
+      "_id": "88",
+      "timeStamp": "2023-07-05T01:50:00.000Z",
+      "prediction": 176,
+      "linearPrediction": 150,
+      "target": 264
+    },
+    {
+      "_id": "89",
+      "timeStamp": "2023-07-05T01:40:00.000Z",
+      "prediction": 178,
+      "linearPrediction": 137,
+      "target": 267
+    },
+    {
+      "_id": "90",
+      "timeStamp": "2023-07-05T01:30:00.000Z",
+      "prediction": 180,
+      "linearPrediction": 177,
+      "target": 270
+    },
+    {
+      "_id": "91",
+      "timeStamp": "2023-07-05T01:20:00.000Z",
+      "prediction": 182,
+      "linearPrediction": 153,
+      "target": 273
+    },
+    {
+      "_id": "92",
+      "timeStamp": "2023-07-05T01:10:00.000Z",
+      "prediction": 184,
+      "linearPrediction": 181,
+      "target": 276
+    },
+    {
+      "_id": "93",
+      "timeStamp": "2023-07-05T01:00:00.000Z",
+      "prediction": 186,
+      "linearPrediction": 159,
+      "target": 279
+    },
+    {
+      "_id": "94",
+      "timeStamp": "2023-07-05T00:50:00.000Z",
+      "prediction": 188,
+      "linearPrediction": 166,
+      "target": 282
+    },
+    {
+      "_id": "95",
+      "timeStamp": "2023-07-05T00:40:00.000Z",
+      "prediction": 190,
+      "linearPrediction": 152,
+      "target": 285
+    },
+    {
+      "_id": "96",
+      "timeStamp": "2023-07-05T00:30:00.000Z",
+      "prediction": 192,
+      "linearPrediction": 186,
+      "target": 288
+    },
+    {
+      "_id": "97",
+      "timeStamp": "2023-07-05T00:20:00.000Z",
+      "prediction": 194,
+      "linearPrediction": 161,
+      "target": 291
+    },
+    {
+      "_id": "98",
+      "timeStamp": "2023-07-05T00:10:00.000Z",
+      "prediction": 196,
+      "linearPrediction": 150,
+      "target": 294
+    },
+    {
+      "_id": "99",
+      "timeStamp": "2023-07-05T00:00:00.000Z",
+      "prediction": 198,
+      "linearPrediction": 188,
+      "target": 297
+    },
+    {
+      "_id": "100",
+      "timeStamp": "2023-07-04T23:50:00.000Z",
+      "prediction": 200,
+      "linearPrediction": 151,
+      "target": 300
+    },
+    {
+      "_id": "101",
+      "timeStamp": "2023-07-04T23:40:00.000Z",
+      "prediction": 202,
+      "linearPrediction": 185,
+      "target": 303
+    },
+    {
+      "_id": "102",
+      "timeStamp": "2023-07-04T23:30:00.000Z",
+      "prediction": 204,
+      "linearPrediction": 164,
+      "target": 306
+    },
+    {
+      "_id": "103",
+      "timeStamp": "2023-07-04T23:20:00.000Z",
+      "prediction": 206,
+      "linearPrediction": 166,
+      "target": 309
+    },
+    {
+      "_id": "104",
+      "timeStamp": "2023-07-04T23:10:00.000Z",
+      "prediction": 208,
+      "linearPrediction": 189,
+      "target": 312
+    },
+    {
+      "_id": "105",
+      "timeStamp": "2023-07-04T23:00:00.000Z",
+      "prediction": 210,
+      "linearPrediction": 209,
+      "target": 315
+    },
+    {
+      "_id": "106",
+      "timeStamp": "2023-07-04T22:50:00.000Z",
+      "prediction": 212,
+      "linearPrediction": 179,
+      "target": 318
+    },
+    {
+      "_id": "107",
+      "timeStamp": "2023-07-04T22:40:00.000Z",
+      "prediction": 214,
+      "linearPrediction": 165,
+      "target": 321
+    },
+    {
+      "_id": "108",
+      "timeStamp": "2023-07-04T22:30:00.000Z",
+      "prediction": 216,
+      "linearPrediction": 174,
+      "target": 324
+    },
+    {
+      "_id": "109",
+      "timeStamp": "2023-07-04T22:20:00.000Z",
+      "prediction": 218,
+      "linearPrediction": 187,
+      "target": 327
+    },
+    {
+      "_id": "110",
+      "timeStamp": "2023-07-04T22:10:00.000Z",
+      "prediction": 220,
+      "linearPrediction": 207,
+      "target": 330
+    },
+    {
+      "_id": "111",
+      "timeStamp": "2023-07-04T22:00:00.000Z",
+      "prediction": 222,
+      "linearPrediction": 192,
+      "target": 333
+    },
+    {
+      "_id": "112",
+      "timeStamp": "2023-07-04T21:50:00.000Z",
+      "prediction": 224,
+      "linearPrediction": 197,
+      "target": 336
+    },
+    {
+      "_id": "113",
+      "timeStamp": "2023-07-04T21:40:00.000Z",
+      "prediction": 226,
+      "linearPrediction": 221,
+      "target": 339
+    },
+    {
+      "_id": "114",
+      "timeStamp": "2023-07-04T21:30:00.000Z",
+      "prediction": 228,
+      "linearPrediction": 212,
+      "target": 342
+    },
+    {
+      "_id": "115",
+      "timeStamp": "2023-07-04T21:20:00.000Z",
+      "prediction": 230,
+      "linearPrediction": 199,
+      "target": 345
+    },
+    {
+      "_id": "116",
+      "timeStamp": "2023-07-04T21:10:00.000Z",
+      "prediction": 232,
+      "linearPrediction": 222,
+      "target": 348
+    },
+    {
+      "_id": "117",
+      "timeStamp": "2023-07-04T21:00:00.000Z",
+      "prediction": 234,
+      "linearPrediction": 211,
+      "target": 351
+    },
+    {
+      "_id": "118",
+      "timeStamp": "2023-07-04T20:50:00.000Z",
+      "prediction": 236,
+      "linearPrediction": 209,
+      "target": 354
+    },
+    {
+      "_id": "119",
+      "timeStamp": "2023-07-04T20:40:00.000Z",
+      "prediction": 238,
+      "linearPrediction": 209,
+      "target": 357
+    },
+    {
+      "_id": "120",
+      "timeStamp": "2023-07-04T20:30:00.000Z",
+      "prediction": 240,
+      "linearPrediction": 198,
+      "target": 360
+    },
+    {
+      "_id": "121",
+      "timeStamp": "2023-07-04T20:20:00.000Z",
+      "prediction": 242,
+      "linearPrediction": 237,
+      "target": 363
+    },
+    {
+      "_id": "122",
+      "timeStamp": "2023-07-04T20:10:00.000Z",
+      "prediction": 244,
+      "linearPrediction": 201,
+      "target": 366
+    },
+    {
+      "_id": "123",
+      "timeStamp": "2023-07-04T20:00:00.000Z",
+      "prediction": 246,
+      "linearPrediction": 242,
+      "target": 369
+    },
+    {
+      "_id": "124",
+      "timeStamp": "2023-07-04T19:50:00.000Z",
+      "prediction": 218,
+      "linearPrediction": 200,
+      "target": 372
+    },
+    {
+      "_id": "125",
+      "timeStamp": "2023-07-04T19:40:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 202,
+      "target": 375
+    },
+    {
+      "_id": "126",
+      "timeStamp": "2023-07-04T19:30:00.000Z",
+      "prediction": 212,
+      "linearPrediction": 234,
+      "target": 378
+    },
+    {
+      "_id": "127",
+      "timeStamp": "2023-07-04T19:20:00.000Z",
+      "prediction": 154,
+      "linearPrediction": 227,
+      "target": 381
+    },
+    {
+      "_id": "128",
+      "timeStamp": "2023-07-04T19:10:00.000Z",
+      "prediction": 256,
+      "linearPrediction": 212,
+      "target": 384
+    },
+    {
+      "_id": "129",
+      "timeStamp": "2023-07-04T19:00:00.000Z",
+      "prediction": 28,
+      "linearPrediction": 245,
+      "target": 387
+    },
+
+    {
+      "_id": "134",
+      "timeStamp": "2023-07-04T18:10:00.000Z",
+      "prediction": 268,
+      "linearPrediction": 253,
+      "target": 402
+    },
+    {
+      "_id": "135",
+      "timeStamp": "2023-07-04T18:00:00.000Z",
+      "prediction": 70,
+      "linearPrediction": 254,
+      "target": 405
+    },
+    {
+      "_id": "136",
+      "timeStamp": "2023-07-04T17:50:00.000Z",
+      "prediction": 12,
+      "linearPrediction": 262,
+      "target": 408
+    },
+    {
+      "_id": "137",
+      "timeStamp": "2023-07-04T17:40:00.000Z",
+      "prediction": 4,
+      "linearPrediction": 238,
+      "target": 411
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T17:30:00.000Z",
+      "prediction": 176,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T17:31:00.000Z",
+      "prediction": 576,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T17:32:00.000Z",
+      "prediction": 26,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T17:33:00.000Z",
+      "prediction": 19,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T17:34:00.000Z",
+      "prediction": 6,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "139",
+      "timeStamp": "2023-07-04T17:20:00.000Z",
+      "prediction": 278,
+      "linearPrediction": 271,
+      "target": 417
+    },
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T17:10:00.000Z",
+      "prediction": 280,
+      "linearPrediction": 242,
+      "target": 420
+    },
+    {
+      "_id": "141",
+      "timeStamp": "2023-07-04T17:00:00.000Z",
+      "prediction": 232,
+      "linearPrediction": 252,
+      "target": 423
+    },
+    {
+      "_id": "136",
+      "timeStamp": "2023-07-04T16:51:00.000Z",
+      "prediction": 11,
+      "linearPrediction": 262,
+      "target": 408
+    },
+    {
+      "_id": "136",
+      "timeStamp": "2023-07-04T16:50:00.000Z",
+      "prediction": 12,
+      "linearPrediction": 262,
+      "target": 408
+    },
+    {
+      "_id": "137",
+      "timeStamp": "2023-07-04T16:40:00.000Z",
+      "prediction": 13,
+      "linearPrediction": 238,
+      "target": 411
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T16:30:00.000Z",
+      "prediction": 176,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T16:31:00.000Z",
+      "prediction": 576,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T16:32:00.000Z",
+      "prediction": 26,
+      "linearPrediction": 245,
+      "target": 414
+    },
+    {
+      "_id": "138",
+      "timeStamp": "2023-07-04T16:33:00.000Z",
+      "prediction": 19,
+      "linearPrediction": 245,
+      "target": 414
+    },
+
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T16:24:00.000Z",
+      "prediction": 20,
+      "linearPrediction": 242,
+      "target": 420
+    },
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T16:23:00.000Z",
+      "prediction": 280,
+      "linearPrediction": 242,
+      "target": 420
+    },
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T16:22:00.000Z",
+      "prediction": 280,
+      "linearPrediction": 242,
+      "target": 420
+    },
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T16:21:00.000Z",
+      "prediction": 280,
+      "linearPrediction": 242,
+      "target": 420
+    },
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T16:19:00.000Z",
+      "prediction": 20,
+      "linearPrediction": 242,
+      "target": 420
+    },
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T16:18:00.000Z",
+      "prediction": 280,
+      "linearPrediction": 242,
+      "target": 420
+    },
+
+    {
+      "_id": "140",
+      "timeStamp": "2023-07-04T16:10:00.000Z",
+      "prediction": 280,
+      "linearPrediction": 242,
+      "target": 420
+    },
+    {
+      "_id": "141",
+      "timeStamp": "2023-07-04T16:00:00.000Z",
+      "prediction": 232,
+      "linearPrediction": 252,
+      "target": 423
+    }
+  ],
+
+  "weekly": [
+    {
+      "_id": 1,
+      "timeStamp": "2023-07-04T16:00:00.000Z",
+      "prediction": 3,
+      "linearPrediction": 0,
+      "target": 2
+    },
+    {
+      "_id": 2,
+      "timeStamp": "2023-07-04T18:00:00.000Z",
+      "prediction": 4,
+      "linearPrediction": 0,
+      "target": 3
+    },
+    {
+      "_id": 3,
+      "timeStamp": "2023-07-04T20:00:00.000Z",
+      "prediction": 5,
+      "linearPrediction": 0,
+      "target": 4
+    },
+    {
+      "_id": 4,
+      "timeStamp": "2023-07-04T22:00:00.000Z",
+      "prediction": 6,
+      "linearPrediction": 0,
+      "target": 5
+    },
+    {
+      "_id": 5,
+      "timeStamp": "2023-07-05T00:00:00.000Z",
+      "prediction": 7,
+      "linearPrediction": 0,
+      "target": 6
+    },
+    {
+      "_id": 6,
+      "timeStamp": "2023-07-05T02:00:00.000Z",
+      "prediction": 8,
+      "linearPrediction": 0,
+      "target": 7
+    },
+    {
+      "_id": 7,
+      "timeStamp": "2023-07-05T04:00:00.000Z",
+      "prediction": 9,
+      "linearPrediction": 0,
+      "target": 8
+    },
+    {
+      "_id": 8,
+      "timeStamp": "2023-07-05T06:00:00.000Z",
+      "prediction": 10,
+      "linearPrediction": 0,
+      "target": 9
+    },
+    {
+      "_id": 9,
+      "timeStamp": "2023-07-05T08:00:00.000Z",
+      "prediction": 11,
+      "linearPrediction": 0,
+      "target": 10
+    },
+    {
+      "_id": 10,
+      "timeStamp": "2023-07-05T10:00:00.000Z",
+      "prediction": 12,
+      "linearPrediction": 0,
+      "target": 11
+    },
+    {
+      "_id": 11,
+      "timeStamp": "2023-07-05T12:00:00.000Z",
+      "prediction": 13,
+      "linearPrediction": 0,
+      "target": 12
+    },
+    {
+      "_id": 12,
+      "timeStamp": "2023-07-05T14:00:00.000Z",
+      "prediction": 14,
+      "linearPrediction": 0,
+      "target": 13
+    },
+    {
+      "_id": 13,
+      "timeStamp": "2023-07-05T16:00:00.000Z",
+      "prediction": 15,
+      "linearPrediction": 0,
+      "target": 14
+    },
+    {
+      "_id": 14,
+      "timeStamp": "2023-07-05T18:00:00.000Z",
+      "prediction": 16,
+      "linearPrediction": 0,
+      "target": 15
+    },
+    {
+      "_id": 15,
+      "timeStamp": "2023-07-05T20:00:00.000Z",
+      "prediction": 17,
+      "linearPrediction": 0,
+      "target": 16
+    },
+    {
+      "_id": 16,
+      "timeStamp": "2023-07-05T22:00:00.000Z",
+      "prediction": 18,
+      "linearPrediction": 0,
+      "target": 17
+    },
+    {
+      "_id": 17,
+      "timeStamp": "2023-07-06T00:00:00.000Z",
+      "prediction": 19,
+      "linearPrediction": 0,
+      "target": 18
+    },
+    {
+      "_id": 18,
+      "timeStamp": "2023-07-06T02:00:00.000Z",
+      "prediction": 20,
+      "linearPrediction": 0,
+      "target": 19
+    },
+    {
+      "_id": 19,
+      "timeStamp": "2023-07-06T04:00:00.000Z",
+      "prediction": 21,
+      "linearPrediction": 0,
+      "target": 20
+    },
+    {
+      "_id": 20,
+      "timeStamp": "2023-07-06T06:00:00.000Z",
+      "prediction": 22,
+      "linearPrediction": 0,
+      "target": 21
+    },
+    {
+      "_id": 21,
+      "timeStamp": "2023-07-06T08:00:00.000Z",
+      "prediction": 23,
+      "linearPrediction": 0,
+      "target": 22
+    },
+    {
+      "_id": 22,
+      "timeStamp": "2023-07-06T10:00:00.000Z",
+      "prediction": 24,
+      "linearPrediction": 0,
+      "target": 23
+    },
+    {
+      "_id": 23,
+      "timeStamp": "2023-07-06T12:00:00.000Z",
+      "prediction": 25,
+      "linearPrediction": 0,
+      "target": 24
+    },
+    {
+      "_id": 24,
+      "timeStamp": "2023-07-06T14:00:00.000Z",
+      "prediction": 26,
+      "linearPrediction": 0,
+      "target": 25
+    },
+    {
+      "_id": 25,
+      "timeStamp": "2023-07-06T16:00:00.000Z",
+      "prediction": 27,
+      "linearPrediction": 0,
+      "target": 26
+    },
+    {
+      "_id": 26,
+      "timeStamp": "2023-07-06T18:00:00.000Z",
+      "prediction": 28,
+      "linearPrediction": 0,
+      "target": 27
+    },
+    {
+      "_id": 27,
+      "timeStamp": "2023-07-06T20:00:00.000Z",
+      "prediction": 29,
+      "linearPrediction": 0,
+      "target": 28
+    },
+    {
+      "_id": 28,
+      "timeStamp": "2023-07-06T22:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 0,
+      "target": 29
+    },
+    {
+      "_id": 29,
+      "timeStamp": "2023-07-07T00:00:00.000Z",
+      "prediction": 31,
+      "linearPrediction": 0,
+      "target": 30
+    },
+    {
+      "_id": 30,
+      "timeStamp": "2023-07-07T02:00:00.000Z",
+      "prediction": 32,
+      "linearPrediction": 0,
+      "target": 31
+    },
+    {
+      "_id": 31,
+      "timeStamp": "2023-07-07T04:00:00.000Z",
+      "prediction": 33,
+      "linearPrediction": 0,
+      "target": 32
+    },
+    {
+      "_id": 32,
+      "timeStamp": "2023-07-07T06:00:00.000Z",
+      "prediction": 34,
+      "linearPrediction": 0,
+      "target": 33
+    },
+    {
+      "_id": 33,
+      "timeStamp": "2023-07-07T08:00:00.000Z",
+      "prediction": 35,
+      "linearPrediction": 0,
+      "target": 34
+    },
+    {
+      "_id": 34,
+      "timeStamp": "2023-07-07T10:00:00.000Z",
+      "prediction": 36,
+      "linearPrediction": 0,
+      "target": 35
+    },
+    {
+      "_id": 35,
+      "timeStamp": "2023-07-07T12:00:00.000Z",
+      "prediction": 37,
+      "linearPrediction": 0,
+      "target": 36
+    },
+    {
+      "_id": 36,
+      "timeStamp": "2023-07-07T14:00:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 0,
+      "target": 37
+    },
+    {
+      "_id": 37,
+      "timeStamp": "2023-07-07T16:00:00.000Z",
+      "prediction": 39,
+      "linearPrediction": 0,
+      "target": 38
+    },
+    {
+      "_id": 38,
+      "timeStamp": "2023-07-07T18:00:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 0,
+      "target": 39
+    },
+    {
+      "_id": 39,
+      "timeStamp": "2023-07-07T20:00:00.000Z",
+      "prediction": 41,
+      "linearPrediction": 0,
+      "target": 40
+    },
+    {
+      "_id": 40,
+      "timeStamp": "2023-07-07T22:00:00.000Z",
+      "prediction": 42,
+      "linearPrediction": 0,
+      "target": 41
+    },
+    {
+      "_id": 41,
+      "timeStamp": "2023-07-08T00:00:00.000Z",
+      "prediction": 43,
+      "linearPrediction": 0,
+      "target": 42
+    },
+    {
+      "_id": 42,
+      "timeStamp": "2023-07-08T02:00:00.000Z",
+      "prediction": 44,
+      "linearPrediction": 0,
+      "target": 43
+    },
+    {
+      "_id": 43,
+      "timeStamp": "2023-07-08T04:00:00.000Z",
+      "prediction": 45,
+      "linearPrediction": 0,
+      "target": 44
+    },
+    {
+      "_id": 44,
+      "timeStamp": "2023-07-08T06:00:00.000Z",
+      "prediction": 46,
+      "linearPrediction": 0,
+      "target": 45
+    },
+    {
+      "_id": 45,
+      "timeStamp": "2023-07-08T08:00:00.000Z",
+      "prediction": 47,
+      "linearPrediction": 0,
+      "target": 46
+    },
+    {
+      "_id": 46,
+      "timeStamp": "2023-07-08T10:00:00.000Z",
+      "prediction": 48,
+      "linearPrediction": 0,
+      "target": 47
+    },
+    {
+      "_id": 47,
+      "timeStamp": "2023-07-08T12:00:00.000Z",
+      "prediction": 49,
+      "linearPrediction": 0,
+      "target": 48
+    },
+    {
+      "_id": 48,
+      "timeStamp": "2023-07-08T14:00:00.000Z",
+      "prediction": 50,
+      "linearPrediction": 0,
+      "target": 49
+    },
+    {
+      "_id": 49,
+      "timeStamp": "2023-07-08T16:00:00.000Z",
+      "prediction": 51,
+      "linearPrediction": 0,
+      "target": 50
+    },
+    {
+      "_id": 50,
+      "timeStamp": "2023-07-08T18:00:00.000Z",
+      "prediction": 52,
+      "linearPrediction": 0,
+      "target": 51
+    },
+    {
+      "_id": 51,
+      "timeStamp": "2023-07-08T20:00:00.000Z",
+      "prediction": 53,
+      "linearPrediction": 0,
+      "target": 52
+    },
+    {
+      "_id": 52,
+      "timeStamp": "2023-07-08T22:00:00.000Z",
+      "prediction": 54,
+      "linearPrediction": 0,
+      "target": 53
+    },
+    {
+      "_id": 53,
+      "timeStamp": "2023-07-09T00:00:00.000Z",
+      "prediction": 55,
+      "linearPrediction": 0,
+      "target": 54
+    },
+    {
+      "_id": 54,
+      "timeStamp": "2023-07-09T02:00:00.000Z",
+      "prediction": 56,
+      "linearPrediction": 0,
+      "target": 55
+    },
+    {
+      "_id": 55,
+      "timeStamp": "2023-07-09T04:00:00.000Z",
+      "prediction": 57,
+      "linearPrediction": 0,
+      "target": 56
+    },
+    {
+      "_id": 56,
+      "timeStamp": "2023-07-09T06:00:00.000Z",
+      "prediction": 58,
+      "linearPrediction": 0,
+      "target": 57
+    },
+    {
+      "_id": 57,
+      "timeStamp": "2023-07-09T08:00:00.000Z",
+      "prediction": 59,
+      "linearPrediction": 0,
+      "target": 58
+    },
+    {
+      "_id": 58,
+      "timeStamp": "2023-07-09T10:00:00.000Z",
+      "prediction": 60,
+      "linearPrediction": 0,
+      "target": 59
+    },
+    {
+      "_id": 59,
+      "timeStamp": "2023-07-09T12:00:00.000Z",
+      "prediction": 61,
+      "linearPrediction": 0,
+      "target": 60
+    },
+    {
+      "_id": 60,
+      "timeStamp": "2023-07-09T14:00:00.000Z",
+      "prediction": 62,
+      "linearPrediction": 0,
+      "target": 61
+    },
+    {
+      "_id": 61,
+      "timeStamp": "2023-07-09T16:00:00.000Z",
+      "prediction": 63,
+      "linearPrediction": 0,
+      "target": 62
+    },
+    {
+      "_id": 62,
+      "timeStamp": "2023-07-09T18:00:00.000Z",
+      "prediction": 64,
+      "linearPrediction": 0,
+      "target": 63
+    },
+    {
+      "_id": 63,
+      "timeStamp": "2023-07-09T20:00:00.000Z",
+      "prediction": 65,
+      "linearPrediction": 0,
+      "target": 64
+    },
+    {
+      "_id": 64,
+      "timeStamp": "2023-07-09T22:00:00.000Z",
+      "prediction": 66,
+      "linearPrediction": 0,
+      "target": 65
+    },
+    {
+      "_id": 65,
+      "timeStamp": "2023-07-10T00:00:00.000Z",
+      "prediction": 67,
+      "linearPrediction": 0,
+      "target": 66
+    },
+    {
+      "_id": 66,
+      "timeStamp": "2023-07-10T02:00:00.000Z",
+      "prediction": 68,
+      "linearPrediction": 0,
+      "target": 67
+    },
+    {
+      "_id": 67,
+      "timeStamp": "2023-07-10T04:00:00.000Z",
+      "prediction": 69,
+      "linearPrediction": 0,
+      "target": 68
+    },
+    {
+      "_id": 68,
+      "timeStamp": "2023-07-10T06:00:00.000Z",
+      "prediction": 70,
+      "linearPrediction": 0,
+      "target": 69
+    },
+    {
+      "_id": 69,
+      "timeStamp": "2023-07-10T08:00:00.000Z",
+      "prediction": 71,
+      "linearPrediction": 0,
+      "target": 70
+    },
+    {
+      "_id": 70,
+      "timeStamp": "2023-07-10T10:00:00.000Z",
+      "prediction": 72,
+      "linearPrediction": 0,
+      "target": 71
+    },
+    {
+      "_id": 71,
+      "timeStamp": "2023-07-10T12:00:00.000Z",
+      "prediction": 73,
+      "linearPrediction": 0,
+      "target": 72
+    },
+    {
+      "_id": 72,
+      "timeStamp": "2023-07-10T14:00:00.000Z",
+      "prediction": 74,
+      "linearPrediction": 0,
+      "target": 73
+    },
+    {
+      "_id": 73,
+      "timeStamp": "2023-07-10T16:00:00.000Z",
+      "prediction": 75,
+      "linearPrediction": 0,
+      "target": 74
+    },
+    {
+      "_id": 74,
+      "timeStamp": "2023-07-10T18:00:00.000Z",
+      "prediction": 76,
+      "linearPrediction": 0,
+      "target": 75
+    },
+    {
+      "_id": 75,
+      "timeStamp": "2023-07-10T20:00:00.000Z",
+      "prediction": 77,
+      "linearPrediction": 0,
+      "target": 76
+    },
+    {
+      "_id": 76,
+      "timeStamp": "2023-07-10T22:00:00.000Z",
+      "prediction": 78,
+      "linearPrediction": 0,
+      "target": 77
+    }
+  ],
+
+  "monthly": [
+    {
+      "_id": 9,
+      "timeStamp": "2023-07-07T00:00:00.000Z",
+      "prediction": 29,
+      "linearPrediction": 49,
+      "target": 85
+    },
+    {
+      "_id": 9,
+      "timeStamp": "2023-07-07T12:00:00.000Z",
+      "prediction": 79,
+      "linearPrediction": 45,
+      "target": 7
+    },
+    {
+      "_id": 9,
+      "timeStamp": "2023-07-08T00:00:00.000Z",
+      "prediction": 29,
+      "linearPrediction": 49,
+      "target": 85
+    },
+    {
+      "_id": 9,
+      "timeStamp": "2023-07-08T12:00:00.000Z",
+      "prediction": 79,
+      "linearPrediction": 45,
+      "target": 7
+    },
+
+    {
+      "_id": 9,
+      "timeStamp": "2023-07-09T00:00:00.000Z",
+      "prediction": 29,
+      "linearPrediction": 49,
+      "target": 85
+    },
+    {
+      "_id": 9,
+      "timeStamp": "2023-07-09T12:00:00.000Z",
+      "prediction": 79,
+      "linearPrediction": 45,
+      "target": 7
+    },
+    {
+      "_id": 10,
+      "timeStamp": "2023-07-10T00:00:00.000Z",
+      "prediction": 85,
+      "linearPrediction": 53,
+      "target": 24
+    },
+    {
+      "_id": 10,
+      "timeStamp": "2023-07-10T12:00:00.000Z",
+      "prediction": 32,
+      "linearPrediction": 53,
+      "target": 97
+    },
+    {
+      "_id": 11,
+      "timeStamp": "2023-07-11T00:00:00.000Z",
+      "prediction": 43,
+      "linearPrediction": 24,
+      "target": 3
+    },
+    {
+      "_id": 11,
+      "timeStamp": "2023-07-11T12:00:00.000Z",
+      "prediction": 62,
+      "linearPrediction": 20,
+      "target": 68
+    },
+    {
+      "_id": 12,
+      "timeStamp": "2023-07-12T00:00:00.000Z",
+      "prediction": 47,
+      "linearPrediction": 63,
+      "target": 96
+    },
+    {
+      "_id": 12,
+      "timeStamp": "2023-07-12T12:00:00.000Z",
+      "prediction": 43,
+      "linearPrediction": 95,
+      "target": 13
+    },
+    {
+      "_id": 13,
+      "timeStamp": "2023-07-13T00:00:00.000Z",
+      "prediction": 42,
+      "linearPrediction": 87,
+      "target": 72
+    },
+    {
+      "_id": 13,
+      "timeStamp": "2023-07-13T12:00:00.000Z",
+      "prediction": 83,
+      "linearPrediction": 12,
+      "target": 96
+    },
+    {
+      "_id": 14,
+      "timeStamp": "2023-07-14T00:00:00.000Z",
+      "prediction": 64,
+      "linearPrediction": 42,
+      "target": 12
+    },
+    {
+      "_id": 14,
+      "timeStamp": "2023-07-14T12:00:00.000Z",
+      "prediction": 23,
+      "linearPrediction": 39,
+      "target": 43
+    },
+    {
+      "_id": 15,
+      "timeStamp": "2023-07-15T00:00:00.000Z",
+      "prediction": 50,
+      "linearPrediction": 59,
+      "target": 58
+    },
+    {
+      "_id": 15,
+      "timeStamp": "2023-07-15T12:00:00.000Z",
+      "prediction": 90,
+      "linearPrediction": 57,
+      "target": 71
+    },
+    {
+      "_id": 16,
+      "timeStamp": "2023-07-16T00:00:00.000Z",
+      "prediction": 33,
+      "linearPrediction": 5,
+      "target": 72
+    },
+    {
+      "_id": 16,
+      "timeStamp": "2023-07-16T12:00:00.000Z",
+      "prediction": 91,
+      "linearPrediction": 46,
+      "target": 81
+    },
+    {
+      "_id": 17,
+      "timeStamp": "2023-07-17T00:00:00.000Z",
+      "prediction": 14,
+      "linearPrediction": 41,
+      "target": 50
+    },
+    {
+      "_id": 17,
+      "timeStamp": "2023-07-17T12:00:00.000Z",
+      "prediction": 16,
+      "linearPrediction": 70,
+      "target": 30
+    },
+    {
+      "_id": 18,
+      "timeStamp": "2023-07-18T00:00:00.000Z",
+      "prediction": 50,
+      "linearPrediction": 3,
+      "target": 73
+    },
+    {
+      "_id": 18,
+      "timeStamp": "2023-07-18T12:00:00.000Z",
+      "prediction": 43,
+      "linearPrediction": 62,
+      "target": 79
+    },
+    {
+      "_id": 19,
+      "timeStamp": "2023-07-19T00:00:00.000Z",
+      "prediction": 62,
+      "linearPrediction": 83,
+      "target": 66
+    },
+    {
+      "_id": 19,
+      "timeStamp": "2023-07-19T12:00:00.000Z",
+      "prediction": 22,
+      "linearPrediction": 38,
+      "target": 35
+    },
+    {
+      "_id": 20,
+      "timeStamp": "2023-07-20T00:00:00.000Z",
+      "prediction": 32,
+      "linearPrediction": 23,
+      "target": 50
+    },
+    {
+      "_id": 20,
+      "timeStamp": "2023-07-20T12:00:00.000Z",
+      "prediction": 1,
+      "linearPrediction": 52,
+      "target": 21
+    },
+    {
+      "_id": 21,
+      "timeStamp": "2023-07-21T00:00:00.000Z",
+      "prediction": 62,
+      "linearPrediction": 90,
+      "target": 54
+    },
+    {
+      "_id": 21,
+      "timeStamp": "2023-07-21T12:00:00.000Z",
+      "prediction": 47,
+      "linearPrediction": 97,
+      "target": 53
+    },
+    {
+      "_id": 22,
+      "timeStamp": "2023-07-22T00:00:00.000Z",
+      "prediction": 10,
+      "linearPrediction": 3,
+      "target": 40
+    },
+    {
+      "_id": 22,
+      "timeStamp": "2023-07-22T12:00:00.000Z",
+      "prediction": 98,
+      "linearPrediction": 84,
+      "target": 49
+    },
+    {
+      "_id": 23,
+      "timeStamp": "2023-07-23T00:00:00.000Z",
+      "prediction": 75,
+      "linearPrediction": 64,
+      "target": 10
+    },
+    {
+      "_id": 23,
+      "timeStamp": "2023-07-23T12:00:00.000Z",
+      "prediction": 9,
+      "linearPrediction": 38,
+      "target": 55
+    },
+    {
+      "_id": 24,
+      "timeStamp": "2023-07-24T00:00:00.000Z",
+      "prediction": 17,
+      "linearPrediction": 19,
+      "target": 17
+    },
+    {
+      "_id": 24,
+      "timeStamp": "2023-07-24T12:00:00.000Z",
+      "prediction": 94,
+      "linearPrediction": 17,
+      "target": 38
+    },
+    {
+      "_id": 25,
+      "timeStamp": "2023-07-25T00:00:00.000Z",
+      "prediction": 31,
+      "linearPrediction": 10,
+      "target": 25
+    },
+    {
+      "_id": 25,
+      "timeStamp": "2023-07-25T12:00:00.000Z",
+      "prediction": 49,
+      "linearPrediction": 38,
+      "target": 69
+    },
+    {
+      "_id": 26,
+      "timeStamp": "2023-07-26T00:00:00.000Z",
+      "prediction": 92,
+      "linearPrediction": 18,
+      "target": 16
+    },
+    {
+      "_id": 26,
+      "timeStamp": "2023-07-26T12:00:00.000Z",
+      "prediction": 5,
+      "linearPrediction": 6,
+      "target": 84
+    },
+    {
+      "_id": 27,
+      "timeStamp": "2023-07-27T00:00:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 23,
+      "target": 49
+    },
+    {
+      "_id": 27,
+      "timeStamp": "2023-07-27T12:00:00.000Z",
+      "prediction": 70,
+      "linearPrediction": 92,
+      "target": 54
+    },
+    {
+      "_id": 28,
+      "timeStamp": "2023-07-28T00:00:00.000Z",
+      "prediction": 32,
+      "linearPrediction": 69,
+      "target": 57
+    },
+    {
+      "_id": 28,
+      "timeStamp": "2023-07-28T12:00:00.000Z",
+      "prediction": 66,
+      "linearPrediction": 59,
+      "target": 34
+    },
+    {
+      "_id": 29,
+      "timeStamp": "2023-07-29T00:00:00.000Z",
+      "prediction": 55,
+      "linearPrediction": 50,
+      "target": 28
+    },
+    {
+      "_id": 29,
+      "timeStamp": "2023-07-29T12:00:00.000Z",
+      "prediction": 19,
+      "linearPrediction": 16,
+      "target": 43
+    },
+    {
+      "_id": 30,
+      "timeStamp": "2023-07-30T00:00:00.000Z",
+      "prediction": 50,
+      "linearPrediction": 11,
+      "target": 29
+    },
+    {
+      "_id": 30,
+      "timeStamp": "2023-07-30T12:00:00.000Z",
+      "prediction": 81,
+      "linearPrediction": 9,
+      "target": 1
+    },
+    {
+      "_id": 31,
+      "timeStamp": "2023-07-31T00:00:00.000Z",
+      "prediction": 3,
+      "linearPrediction": 39,
+      "target": 25
+    },
+    {
+      "_id": 31,
+      "timeStamp": "2023-07-31T12:00:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 57,
+      "target": 25
+    },
+    {
+      "_id": 1,
+      "timeStamp": "2023-08-01T00:00:00.000Z",
+      "prediction": 10,
+      "linearPrediction": 40,
+      "target": 53
+    },
+    {
+      "_id": 1,
+      "timeStamp": "2023-08-01T12:00:00.000Z",
+      "prediction": 83,
+      "linearPrediction": 35,
+      "target": 53
+    },
+    {
+      "_id": 2,
+      "timeStamp": "2023-08-02T00:00:00.000Z",
+      "prediction": 61,
+      "linearPrediction": 78,
+      "target": 87
+    },
+    {
+      "_id": 2,
+      "timeStamp": "2023-08-02T12:00:00.000Z",
+      "prediction": 49,
+      "linearPrediction": 3,
+      "target": 8
+    },
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-03T00:00:00.000Z",
+      "prediction": 54,
+      "linearPrediction": 39,
+      "target": 10
+    },
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-03T12:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 5,
+      "target": 10
+    },
+
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-04T00:00:00.000Z",
+      "prediction": 54,
+      "linearPrediction": 39,
+      "target": 10
+    },
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-04T12:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 5,
+      "target": 10
+    },
+
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-05T00:00:00.000Z",
+      "prediction": 54,
+      "linearPrediction": 39,
+      "target": 10
+    },
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-05T12:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 5,
+      "target": 10
+    },
+
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-06T00:00:00.000Z",
+      "prediction": 54,
+      "linearPrediction": 39,
+      "target": 10
+    },
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-06T12:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 5,
+      "target": 10
+    },
+
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-07T00:00:00.000Z",
+      "prediction": 54,
+      "linearPrediction": 39,
+      "target": 10
+    },
+    {
+      "_id": 3,
+      "timeStamp": "2023-08-07T12:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 5,
+      "target": 10
+    }
+  ],
+  "yearly": [
+    {
+      "_id": "5",
+      "timeStamp": "2023-03-01T15:15:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 1,
+      "target": 15
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-03-05T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-03-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-03-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-03-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-03-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "5",
+      "timeStamp": "2023-04-01T15:40:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-04-05T15:41:00.000Z",
+      "prediction": 110,
+      "linearPrediction": 1,
+      "target": 15
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-04-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-05-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-05-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-05-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "5",
+      "timeStamp": "2023-05-01T15:42:00.000Z",
+      "prediction": 120,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "5",
+      "timeStamp": "2023-05-05T15:43:00.000Z",
+      "prediction": 210,
+      "linearPrediction": 1,
+      "target": 15
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-05-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-05-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-05-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-05-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "5",
+      "timeStamp": "2023-06-01T15:44:00.000Z",
+      "prediction": 130,
+      "linearPrediction": 1,
+      "target": 15
+    },
+    {
+      "_id": "6",
+      "timeStamp": "2023-06-05T15:30:00.000Z",
+      "prediction": 112,
+      "linearPrediction": -12,
+      "target": 18
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-06-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-06-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-06-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-06-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "7",
+      "timeStamp": "2023-07-01T15:20:00.000Z",
+      "prediction": 144,
+      "linearPrediction": -34,
+      "target": 21
+    },
+    {
+      "_id": "8",
+      "timeStamp": "2023-07-05T15:10:00.000Z",
+      "prediction": 116,
+      "linearPrediction": -22,
+      "target": 24
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-07-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-07-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-07-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-07-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "9",
+      "timeStamp": "2023-08-01T15:00:00.000Z",
+      "prediction": 128,
+      "linearPrediction": -31,
+      "target": 27
+    },
+    {
+      "_id": "10",
+      "timeStamp": "2023-08-05T14:50:00.000Z",
+      "prediction": 20,
+      "linearPrediction": -2,
+      "target": 30
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-08-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-08-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-08-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-08-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "11",
+      "timeStamp": "2023-09-01T14:40:00.000Z",
+      "prediction": 22,
+      "linearPrediction": -16,
+      "target": 33
+    },
+    {
+      "_id": "12",
+      "timeStamp": "2023-09-05T14:30:00.000Z",
+      "prediction": 24,
+      "linearPrediction": 10,
+      "target": 36
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-09-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-09-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-09-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-09-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "13",
+      "timeStamp": "2023-10-01T14:20:00.000Z",
+      "prediction": 26,
+      "linearPrediction": -7,
+      "target": 39
+    },
+    {
+      "_id": "14",
+      "timeStamp": "2023-10-05T14:10:00.000Z",
+      "prediction": 28,
+      "linearPrediction": -15,
+      "target": 42
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-10-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-10-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-10-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-10-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "15",
+      "timeStamp": "2023-11-01T14:00:00.000Z",
+      "prediction": 30,
+      "linearPrediction": 9,
+      "target": 45
+    },
+    {
+      "_id": "16",
+      "timeStamp": "2023-11-05T13:50:00.000Z",
+      "prediction": 32,
+      "linearPrediction": 24,
+      "target": 48
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-11-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-11-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-11-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-11-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "17",
+      "timeStamp": "2023-12-01T13:40:00.000Z",
+      "prediction": 34,
+      "linearPrediction": 33,
+      "target": 51
+    },
+    {
+      "_id": "18",
+      "timeStamp": "2023-12-05T13:30:00.000Z",
+      "prediction": 36,
+      "linearPrediction": 31,
+      "target": 54
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2023-12-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-12-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-12-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2023-12-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+
+    {
+      "_id": "19",
+      "timeStamp": "2024-01-01T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-01-05T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    },
+
+    {
+      "_id": "4",
+      "timeStamp": "2024-01-08T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2024-01-09T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2024-01-16T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "4",
+      "timeStamp": "2024-01-24T15:11:00.000Z",
+      "prediction": 18,
+      "linearPrediction": -13,
+      "target": 12
+    },
+    {
+      "_id": "19",
+      "timeStamp": "2024-02-01T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-02-05T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    },
+    {
+      "_id": "19",
+      "timeStamp": "2024-02-08T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-02-09T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    },
+
+    {
+      "_id": "19",
+      "timeStamp": "2024-02-16T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-02-24T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    },
+
+    {
+      "_id": "19",
+      "timeStamp": "2024-03-16T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-03-05T13:10:00.000Z",
+      "prediction": 140,
+      "linearPrediction": 10,
+      "target": 60
+    },
+    {
+      "_id": "19",
+      "timeStamp": "2024-03-01T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-03-05T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    },
+    {
+      "_id": "19",
+      "timeStamp": "2024-03-08T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-03-09T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    },
+
+    {
+      "_id": "19",
+      "timeStamp": "2024-03-16T13:20:00.000Z",
+      "prediction": 38,
+      "linearPrediction": 32,
+      "target": 57
+    },
+    {
+      "_id": "20",
+      "timeStamp": "2024-03-24T13:10:00.000Z",
+      "prediction": 40,
+      "linearPrediction": 10,
+      "target": 60
+    }
+  ]
+}

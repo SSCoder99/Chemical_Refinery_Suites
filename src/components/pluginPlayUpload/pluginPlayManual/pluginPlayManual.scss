@@ -1,0 +1,431 @@
+@import "../../../shared/variables";
+@import "../../..//shared/mixin";
+.fourth-div {
+  .ant-tabs-top > .ant-tabs-nav::before {
+    // width: 172% !important;
+  }
+
+  .plugin-files-both {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .plugin-files-target {
+    width: 43%;
+    display: flex;
+    flex-direction: column;
+    margin: 0 5% 0 0;
+  }
+  .ant-tabs-content-holder {
+    margin-top: 2% !important;
+  }
+  .plugin-files-input {
+    width: 43%;
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 0 5%;
+    @media screen and (max-width: 768px) {
+      width: 100%;
+    }
+  }
+  .calibrationDaterange {
+    display: flex;
+    flex-direction: column;
+    background: rgba(241, 241, 241, 0.48);
+    border-radius: 16px;
+    width: 83%;
+    padding: 2% 5% 2% 3%;
+    margin-top: 2%;
+    margin-left: 5%;
+    input {
+      // text-align: right;
+      // padding-right: 10px;
+      // &::placeholder {
+      //     text-align: right;
+      //     padding-right: 10px;
+      // }
+    }
+  }
+
+  ::-webkit-input-placeholder {
+    text-align: right !important;
+    padding: 15px !important;
+  }
+
+  .calibrationDaterangeOpt {
+    @include font-style(
+      Medium500,
+      normal,
+      16px,
+      $font-weight-medium,
+      null,
+      $color-black
+    );
+    line-height: 28px;
+    display: flex;
+    margin-right: 10px;
+  }
+  ::placeholder {
+    /* Chrome, Firefox, Opera, Safari 10.1+ */
+    color: #2b2b2b;
+    opacity: 1; /* Firefox */
+    text-align: center;
+    justify-content: center;
+  }
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  .inline-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .calibrationDaterangeInputContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hght {
+    border-bottom: 3px solid $color-black;
+  }
+  .selectFile {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 600;
+    gap: 10px;
+    border: 1px solid #45526d;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: #f8f8f8;
+    cursor: pointer;
+  }
+  .selectFile:hover {
+    background: #f0f0f0;
+  }
+  .selectFile:disabled {
+    background-color: #f0f0f0;
+    cursor: not-allowed;
+  }
+
+  .calibrationDaterangeStrCal {
+    background: $color-white;
+    border: 1px solid $color-light-white;
+    border-radius: $border-radius;
+    width: 115px;
+    height: 46px;
+    text-align: left;
+    padding-left: 11%;
+    &::placeholder {
+      text-align: left;
+    }
+  }
+  .calibrationDaterangeInputs {
+    display: flex;
+    align-items: center;
+  }
+  .drag {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #e2e6ea;
+    border-radius: 24px;
+    margin: 3% 7% 3% 7%;
+    padding: 9% 6% 7% 6%;
+    span {
+      margin-bottom: 10px;
+    }
+  }
+
+  .drag-hor-f {
+    @include font-style(
+      $font-family,
+      normal,
+      14px,
+      $font-weight-regular,
+      center,
+      $color-black
+    );
+    position: relative;
+    /* Add relative positioning to the container */
+    display: inline-block;
+    /* Display the container as an inline-block */
+  }
+
+  .calibrationDaterange {
+    display: flex;
+    flex-direction: column;
+    background: rgba(241, 241, 241, 0.48);
+    border-radius: 16px;
+    width: 83%;
+    padding: 2% 5% 2% 3%;
+    margin-top: 2%;
+    margin-left: 5%;
+  }
+  .plugin-file-upload-input,
+  .plugin-file-upload-target {
+    @include font-style(
+      $font-family,
+      normal,
+      18px,
+      $font-weight-medium,
+      center,
+      $color-black
+    );
+    background: rgba(241, 241, 241, 0.48);
+    border-radius: 16px;
+    padding: 9% 6% 9% 6%;
+  }
+  .checkFile {
+    @include font-style(
+      Regular400,
+      normal,
+      14px,
+      $font-weight-medium,
+      center,
+      $color-Light-blue
+    );
+    line-height: 18px;
+  }
+  .plugin-file-input,
+  .plugin-file-target {
+    @include font-style(
+      $font-family,
+      normal,
+      18px,
+      $font-weight-bold,
+      center,
+      $color-black
+    );
+  }
+  .plugin-file-info {
+    @include font-style(
+      Regular400,
+      normal,
+      16px,
+      $font-weight-medium,
+      center,
+      $color-black
+    );
+    line-height: 28px;
+    margin: 3%;
+    @include flex-center;
+  }
+  .drag-hdr {
+    @include font-style(
+      Medium500,
+      normal,
+      14px,
+      $font-weight-medium,
+      center,
+      $color-black
+    );
+    line-height: 17px;
+  }
+  .drag-hor {
+    @include font-style(
+      $font-family,
+      normal,
+      14px,
+      $font-weight-regular,
+      center,
+      $color-black
+    );
+    opacity: 0.5;
+  }
+  .drag-val {
+    @include font-style(
+      Regular400,
+      normal,
+      12px,
+      $font-weight-regular,
+      center,
+      $color-grey
+    );
+  }
+
+  .plugin-file-steps {
+    @include font-style(Medium500, normal, 18px, $font-weight-600);
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-top: 3%;
+    line-height: 28px;
+    @include gradient-text(#000000, #009031);
+  }
+  .info-file {
+    margin: 24px 4% 24px 6%;
+    @include font-style(
+      Regular400,
+      normal,
+      18px,
+      $font-weight-medium,
+      left,
+      rgba(124, 127, 132, 1)
+    );
+    line-height: $line-height-18;
+    display: flex;
+    align-items: left;
+  }
+  .info-file-guide {
+    color: rgba(23, 23, 23, 1);
+  }
+  .plugin-play-step3 {
+    @include font-style(Medium500, normal, 18px, $font-weight-600);
+    line-height: $line-height-28;
+    @include gradient-text(#000000, #009031);
+  }
+
+  .label1 {
+    font-family: "Medium500";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    display: contents;
+    /* identical to box height */
+
+    /* Black */
+
+    color: #1a1a1a;
+  }
+
+  .remove-file {
+    // position: absolute;
+
+    border-radius: 30px;
+    padding: 5px 6px 3px 6px;
+    background: transparent;
+    border: none;
+    color: black;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    line-height: 1;
+    background: #ffffff;
+    box-shadow: 0px 4px 4px rgba(138, 172, 233, 0.3);
+  }
+  .file-upload-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  .file-upload-name {
+    font-family: "Medium500";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    margin: 1% 1% 7% 5%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 17px 26px;
+    gap: 10px;
+    height: 42px;
+    border: 1px solid #1a1a1a;
+    color: #1a1a1a;
+    border-radius: 8px;
+    background: white;
+    position: relative;
+  }
+
+  .file-upload-name .label {
+    /* Hide the label visually, but maintain accessibility */
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .file-upload-name:hover .remove-file {
+    /* Style the 'X' symbol on hover */
+    color: red;
+  }
+
+  .file-upload-name .remove-file {
+    /* Position the 'X' symbol in the top right corner and add some margin */
+    position: absolute;
+    top: -26%;
+    right: -8px;
+  }
+
+  .info-icon {
+    position: relative;
+    cursor: pointer;
+  }
+  .plugin-file-info {
+    position: relative;
+  }
+  .plugin-file-info {
+    position: relative;
+  }
+  .popover-box {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: auto;
+    background: #ffffff;
+    box-shadow: 0px 16px 40px rgba(43, 52, 43, 0.15);
+    border-radius: 16px;
+    padding: 16px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #1a1a1a;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 999;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+  }
+  .info-icon {
+    position: relative;
+    cursor: pointer;
+  }
+  .plugin-file-info:hover .popover-box {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .popover-box {
+    display: flex;
+    flex-direction: column;
+  }
+  .popover-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .popover-header img {
+    margin-right: 8px;
+  }
+  .popup-text {
+    text-align: left;
+    margin-left: 6%;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    /* or 129% */
+
+    display: flex;
+    align-items: center;
+
+    /* Side Navigation Text */
+
+    color: #7c7f84;
+  }
+}

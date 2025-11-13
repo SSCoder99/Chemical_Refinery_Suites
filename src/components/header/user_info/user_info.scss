@@ -1,0 +1,22 @@
+.user-info {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+
+  img {
+    margin: 0 3% 0 0;
+  }
+  .avatar-style {
+    background-color: #d8e5ff;
+    color: #0055ff;
+    border: 1px solid #5451f3;
+
+    span {
+      font-family: "Regular400";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 16px;
+    }
+  }
+}

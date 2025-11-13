@@ -1,0 +1,25 @@
+.archive-table-hc .ant-table-thead > tr > th {
+  font-family: "SemiBold600";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 17px;
+  background-color: #fff;
+  color: #809fb8;
+  padding: 8px;
+
+  &::before {
+    background-color: #fff;
+  }
+}
+
+.archive-table-hc .ant-table-tbody > tr > td {
+  font-family: "Medium500";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+  color: #414141;
+  padding: 8px;
+  border: none;
+}

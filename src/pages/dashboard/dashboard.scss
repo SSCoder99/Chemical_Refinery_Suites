@@ -1,0 +1,171 @@
+.dashboard-main {
+  background: url("../../assets/images/mountain.svg") no-repeat 0 -7%;
+  background-size: contain;
+  text-align: left;
+
+  .leftDiv {
+    margin-left: 80px;
+    position: relative;
+    top: 70px;
+  }
+
+  .dashboard-welcome {
+    font-family: "Bold700";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 32px;
+    padding-top: 25px;
+    background: linear-gradient(180deg, #000000 100%, #00c543 0%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .dashboard-to {
+    display: flex;
+    font-family: "Bold700";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 32px;
+    background: linear-gradient(180deg, #000000 0%, #00c543 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .loggedin-name {
+    color: #2b2b2b !important;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 18px;
+    margin-top: 3px;
+    margin-left: 5px;
+  }
+  .dropdownText {
+    font-family: "SemiBold600" !important;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 18px;
+    display: flex;
+    color: #000000;
+    padding-top: 16px;
+    padding-bottom: 8px;
+  }
+  .location-dec {
+    display: flex;
+    padding-top: 12px;
+    font-family: "Semibold600";
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 18px;
+    color: #0b3b2d;
+    gap: 24px;
+
+    .ant-select-single .ant-select-selector {
+      width: 100% !important;
+      height: 45px !important;
+      padding: 6px 10px !important;
+      position: relative !important;
+      background: #f4f5f7 !important;
+      border: 1px solid #1a1a1a !important;
+      font-size: 16px !important;
+      font-weight: 600 !important;
+      font-family: "SemiBold600" !important;
+      // border-bottom-left-radius: 0 !important;
+      // border-bottom-right-radius: 0 !important;
+    }
+
+    .ant-select-single.ant-select-open .ant-select-selection-item {
+      color: #0b3b2d !important;
+    }
+  } // Location Dec Ends Here
+} // Dashboard Main Ends Here.
+
+.location-dropdown {
+  .ant-select-item-option-content {
+    padding: 7px 15px !important;
+    color: rgba(0, 0, 0, 0.88) !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    box-sizing: border-box !important;
+    cursor: pointer !important;
+    border-radius: 0px !important;
+    background: #f4f5f7 !important;
+    margin: -5px -12px !important;
+    border: none !important;
+    border-bottom: 1px solid #1a1a1a !important;
+  }
+
+  .ant-select-item-option-content:hover {
+    background: rgba(0, 0, 0, 0.88) !important;
+    color: #f4f5f7 !important;
+  }
+}
+
+// 6th August Code
+.ant-select-dropdown {
+  // transform: translateY(-14px);
+  box-sizing: border-box;
+  // margin-top: 0px !important;
+  padding: 0px;
+  color: rgba(0, 0, 0, 0.88);
+  font-size: 14px;
+  line-height: 1.5714285714285714;
+  list-style: none;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  position: absolute;
+  top: -9999px;
+  z-index: 1050;
+  overflow: hidden;
+  font-variant: initial;
+  background-color: #f4f5f7 !important;
+  border-radius: 0px;
+  outline: none;
+  box-shadow: none !important;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border: 1px solid black;
+}
+.ant-select-item:last-child .ant-select-item-option-content {
+  border: none !important;
+}
+
+.parent-dropdown {
+  position: relative;
+}
+
+.boldArrow {
+  pointer-events: none;
+  position: absolute;
+  right: 15px;
+  top: 12px;
+}
+
+.newBoldArrow {
+  pointer-events: none;
+  position: absolute;
+  right: -2px;
+  top: 36px;
+}
+
+#chemi-and-other-container {
+  position: relative;
+  height: 150vh;
+}
+
+.ai-element-fade-out {
+  animation: aiFadeOut 0.5s ease-in-out forwards;
+}
+
+@keyframes aiFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}

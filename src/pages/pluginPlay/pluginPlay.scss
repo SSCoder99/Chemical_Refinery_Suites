@@ -1,0 +1,39 @@
+.plugin-play-parent {
+  position: relative;
+  height: 100vh;
+  /* This ensures the container is always the same height as the viewport */
+}
+
+// Mixin to set SVG dimensions to 100%
+.plugin-play-parent {
+  background-image: url(../../assets/images/pluginPlay/pp_bg.png);
+  background-size: cover;
+}
+
+@media screen and (max-width: 1400px) {
+  .plugin-play-main {
+    top: 60% !important;
+  }
+}
+
+.plugin-play-main {
+  flex-wrap: wrap;
+  display: flex;
+  position: absolute;
+  top: 50%;
+  left: 44%;
+  transform: translate(-50%, -50%);
+  max-width: calc(100% - 26%);
+  /* (100% minus 10% plus 16px) */
+  width: 100%;
+  justify-content: space-between;
+}
+.plugin-play-file {
+  left: 10%;
+  position: relative;
+}
+
+.plugin-play-contents {
+  justify-content: center;
+  // display: flex;
+}

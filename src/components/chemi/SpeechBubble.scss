@@ -1,0 +1,100 @@
+.speech-bubble {
+  position: relative;
+  background: #26252a;
+  border-radius: 0.4em;
+  border-bottom-right-radius: 0.8em;
+  padding: 1em;
+  margin: 1em;
+  max-width: 871px;
+  position: absolute;
+  bottom: 320px;
+  right: 30%;
+  border: 0.806px solid #26252a;
+  color: #fff;
+  font-size: 17.41px;
+  font-style: normal;
+  font-weight: 400;
+  text-align: justify;
+  line-height: 120%;
+  letter-spacing: -0.12px;
+  // display: flex;
+  // flex-direction: column;
+  // flex-wrap: wrap;
+  // position: relative;
+  * {
+    user-select: none;
+  }
+}
+
+.animated-text {
+  opacity: 0;
+  animation: animated-text 1s linear var(--delay, 0s) forwards;
+  position: relative; /* This is new. It's needed for cursor positioning */
+}
+
+.cursor {
+  border-right: solid 3px rgba(0, 255, 0, 0.75);
+  // animation: animated-cursor 600ms infinite;
+  position: absolute;
+  height: 1.2em;
+  z-index: 999;
+  animation: animated-cursor 1000ms steps(29, end) infinite;
+  width: 6px;
+}
+
+@keyframes animated-text {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes animated-cursor {
+  from {
+    border-right-color: rgba(0, 255, 0, 0.75);
+  }
+  to {
+    border-right-color: transparent;
+  }
+}
+
+.bubble-arrow {
+  right: -9px;
+  position: absolute;
+  bottom: 0px;
+}
+
+.fade-in {
+  animation: fadeIn ease 1s forwards;
+}
+
+.fade-out {
+  animation: fadeOut ease 0s forwards;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.joke-icon {
+  width: 50px;
+  position: absolute;
+  top: -25px;
+  left: -10px;
+}

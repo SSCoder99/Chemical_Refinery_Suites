@@ -1,0 +1,2964 @@
+{
+  "dashboard": {
+      "aiResults": [
+          {
+              "timestamp": "2023-01-22T03:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.0623998,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeab0",
+              "ciLower": 672.0623998,
+              "linearPrediction": 674.0623998,
+              "prediction": 673.2832453
+          },
+          {
+              "timestamp": "2023-01-22T03:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.7512236,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeab1",
+              "ciLower": 671.7512236,
+              "linearPrediction": 673.7512236,
+              "prediction": 673.3170904
+          },
+          {
+              "timestamp": "2023-01-22T03:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.2114204,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeab2",
+              "ciLower": 671.2114204,
+              "linearPrediction": 673.2114204,
+              "prediction": 672.788641
+          },
+          {
+              "timestamp": "2023-01-22T03:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.1373858,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeab3",
+              "ciLower": 676.1373858,
+              "linearPrediction": 678.1373858,
+              "prediction": 677.968277
+          },
+          {
+              "timestamp": "2023-01-22T03:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.6166977,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeab4",
+              "ciLower": 677.6166977,
+              "linearPrediction": 679.6166977,
+              "prediction": 679.6131504
+          },
+          {
+              "timestamp": "2023-01-22T03:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.2591253,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeab5",
+              "ciLower": 678.2591253,
+              "linearPrediction": 680.2591253,
+              "prediction": 679.7507823
+          },
+          {
+              "timestamp": "2023-01-22T03:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.1099795,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeab6",
+              "ciLower": 678.1099795,
+              "linearPrediction": 680.1099795,
+              "prediction": 679.9590442
+          },
+          {
+              "timestamp": "2023-01-22T03:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.3494749,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeab7",
+              "ciLower": 678.3494749,
+              "linearPrediction": 680.3494749,
+              "prediction": 679.3499418
+          },
+          {
+              "timestamp": "2023-01-22T03:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.615825,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeab8",
+              "ciLower": 673.615825,
+              "linearPrediction": 675.615825,
+              "prediction": 674.7117712
+          },
+          {
+              "timestamp": "2023-01-22T03:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.7331967,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeab9",
+              "ciLower": 673.7331967,
+              "linearPrediction": 675.7331967,
+              "prediction": 675.3515789
+          },
+          {
+              "timestamp": "2023-01-22T03:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.6947214,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeaba",
+              "ciLower": 677.6947214,
+              "linearPrediction": 679.6947214,
+              "prediction": 678.9742211
+          },
+          {
+              "timestamp": "2023-01-22T03:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.6947113,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeabb",
+              "ciLower": 677.6947113,
+              "linearPrediction": 679.6947113,
+              "prediction": 679.4743922
+          },
+          {
+              "timestamp": "2023-01-22T04:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.0328341,
+              "target": 686,
+              "_id": "6469fec0eddc1c5c15bfeabc",
+              "ciLower": 685.0328341,
+              "linearPrediction": 687.0328341,
+              "prediction": 686.3430393
+          },
+          {
+              "timestamp": "2023-01-22T04:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.0597439,
+              "target": 686,
+              "_id": "6469fec0eddc1c5c15bfeabd",
+              "ciLower": 685.0597439,
+              "linearPrediction": 687.0597439,
+              "prediction": 686.4767028
+          },
+          {
+              "timestamp": "2023-01-22T04:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.1638556,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfeabe",
+              "ciLower": 685.1638556,
+              "linearPrediction": 687.1638556,
+              "prediction": 687.0496007
+          },
+          {
+              "timestamp": "2023-01-22T04:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 691.3498223,
+              "target": 688,
+              "_id": "6469fec0eddc1c5c15bfeabf",
+              "ciLower": 687.3498223,
+              "linearPrediction": 689.3498223,
+              "prediction": 688.9090689
+          },
+          {
+              "timestamp": "2023-01-22T04:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 691.8303191,
+              "target": 688,
+              "_id": "6469fec0eddc1c5c15bfeac0",
+              "ciLower": 687.8303191,
+              "linearPrediction": 689.8303191,
+              "prediction": 688.9469611
+          },
+          {
+              "timestamp": "2023-01-22T04:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.8893845,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfeac1",
+              "ciLower": 685.8893845,
+              "linearPrediction": 687.8893845,
+              "prediction": 687.2351834
+          },
+          {
+              "timestamp": "2023-01-22T04:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.5193111,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeac2",
+              "ciLower": 675.5193111,
+              "linearPrediction": 677.5193111,
+              "prediction": 677.3911288
+          },
+          {
+              "timestamp": "2023-01-22T04:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.7645054,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeac3",
+              "ciLower": 676.7645054,
+              "linearPrediction": 678.7645054,
+              "prediction": 678.1912864
+          },
+          {
+              "timestamp": "2023-01-22T04:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.4824061,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeac4",
+              "ciLower": 677.4824061,
+              "linearPrediction": 679.4824061,
+              "prediction": 679.3147316
+          },
+          {
+              "timestamp": "2023-01-22T04:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.9108926,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfeac5",
+              "ciLower": 681.9108926,
+              "linearPrediction": 683.9108926,
+              "prediction": 683.2327684
+          },
+          {
+              "timestamp": "2023-01-22T04:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.9099646,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfeac6",
+              "ciLower": 685.9099646,
+              "linearPrediction": 687.9099646,
+              "prediction": 687.6858337
+          },
+          {
+              "timestamp": "2023-01-22T04:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 694.4388298,
+              "target": 691,
+              "_id": "6469fec0eddc1c5c15bfeac7",
+              "ciLower": 690.4388298,
+              "linearPrediction": 692.4388298,
+              "prediction": 691.6576811
+          },
+          {
+              "timestamp": "2023-01-22T05:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 694.5723739,
+              "target": 691,
+              "_id": "6469fec0eddc1c5c15bfeac8",
+              "ciLower": 690.5723739,
+              "linearPrediction": 692.5723739,
+              "prediction": 691.8204799
+          },
+          {
+              "timestamp": "2023-01-22T05:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.0391727,
+              "target": 682,
+              "_id": "6469fec0eddc1c5c15bfeac9",
+              "ciLower": 681.0391727,
+              "linearPrediction": 683.0391727,
+              "prediction": 682.0907026
+          },
+          {
+              "timestamp": "2023-01-22T05:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.60518,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfeaca",
+              "ciLower": 681.60518,
+              "linearPrediction": 683.60518,
+              "prediction": 683.1915318
+          },
+          {
+              "timestamp": "2023-01-22T05:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.4110823,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeacb",
+              "ciLower": 672.4110823,
+              "linearPrediction": 674.4110823,
+              "prediction": 674.0592589
+          },
+          {
+              "timestamp": "2023-01-22T05:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.0019559,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeacc",
+              "ciLower": 675.0019559,
+              "linearPrediction": 677.0019559,
+              "prediction": 676.1176513
+          },
+          {
+              "timestamp": "2023-01-22T05:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.1718142,
+              "target": 680,
+              "_id": "6469fec0eddc1c5c15bfeacd",
+              "ciLower": 678.1718142,
+              "linearPrediction": 680.1718142,
+              "prediction": 680.110364
+          },
+          {
+              "timestamp": "2023-01-22T05:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 684.183997,
+              "target": 682,
+              "_id": "6469fec0eddc1c5c15bfeace",
+              "ciLower": 680.183997,
+              "linearPrediction": 682.183997,
+              "prediction": 682.0177987
+          },
+          {
+              "timestamp": "2023-01-22T05:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.1520891,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeacf",
+              "ciLower": 677.1520891,
+              "linearPrediction": 679.1520891,
+              "prediction": 678.3382695
+          },
+          {
+              "timestamp": "2023-01-22T05:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.0302602,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfead0",
+              "ciLower": 676.0302602,
+              "linearPrediction": 678.0302602,
+              "prediction": 678.0206107
+          },
+          {
+              "timestamp": "2023-01-22T05:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.2239919,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfead1",
+              "ciLower": 676.2239919,
+              "linearPrediction": 678.2239919,
+              "prediction": 677.8649048
+          },
+          {
+              "timestamp": "2023-01-22T05:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 703.6510332,
+              "target": 700,
+              "_id": "6469fec0eddc1c5c15bfead2",
+              "ciLower": 699.6510332,
+              "linearPrediction": 701.6510332,
+              "prediction": 700.7185309
+          },
+          {
+              "timestamp": "2023-01-22T05:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.7444648,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfead3",
+              "ciLower": 670.7444648,
+              "linearPrediction": 672.7444648,
+              "prediction": 672.0585671
+          },
+          {
+              "timestamp": "2023-01-22T06:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 673.664492,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfead4",
+              "ciLower": 669.664492,
+              "linearPrediction": 671.664492,
+              "prediction": 671.6608268
+          },
+          {
+              "timestamp": "2023-01-22T06:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.0794604,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfead5",
+              "ciLower": 671.0794604,
+              "linearPrediction": 673.0794604,
+              "prediction": 672.3940145
+          },
+          {
+              "timestamp": "2023-01-22T06:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.7759613,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfead6",
+              "ciLower": 672.7759613,
+              "linearPrediction": 674.7759613,
+              "prediction": 674.5521308
+          },
+          {
+              "timestamp": "2023-01-22T06:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 688.0185721,
+              "target": 685,
+              "_id": "6469fec0eddc1c5c15bfead7",
+              "ciLower": 684.0185721,
+              "linearPrediction": 686.0185721,
+              "prediction": 685.1076431
+          },
+          {
+              "timestamp": "2023-01-22T06:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.9124847,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfead8",
+              "ciLower": 685.9124847,
+              "linearPrediction": 687.9124847,
+              "prediction": 687.4161551
+          },
+          {
+              "timestamp": "2023-01-22T06:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.6720383,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfead9",
+              "ciLower": 671.6720383,
+              "linearPrediction": 673.6720383,
+              "prediction": 673.3793248
+          },
+          {
+              "timestamp": "2023-01-22T06:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.2221886,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeada",
+              "ciLower": 671.2221886,
+              "linearPrediction": 673.2221886,
+              "prediction": 673.0565158
+          },
+          {
+              "timestamp": "2023-01-22T06:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 691.252689,
+              "target": 689,
+              "_id": "6469fec0eddc1c5c15bfeadb",
+              "ciLower": 687.252689,
+              "linearPrediction": 689.252689,
+              "prediction": 689.0997479
+          },
+          {
+              "timestamp": "2023-01-22T06:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.3495938,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeadc",
+              "ciLower": 674.3495938,
+              "linearPrediction": 676.3495938,
+              "prediction": 676.1289856
+          },
+          {
+              "timestamp": "2023-01-22T06:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.5325512,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeadd",
+              "ciLower": 672.5325512,
+              "linearPrediction": 674.5325512,
+              "prediction": 674.3843113
+          },
+          {
+              "timestamp": "2023-01-22T06:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 669.3466598,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfeade",
+              "ciLower": 665.3466598,
+              "linearPrediction": 667.3466598,
+              "prediction": 667.2203636
+          },
+          {
+              "timestamp": "2023-01-22T06:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.1629387,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeadf",
+              "ciLower": 672.1629387,
+              "linearPrediction": 674.1629387,
+              "prediction": 673.6933961
+          },
+          {
+              "timestamp": "2023-01-22T07:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.4300941,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeae0",
+              "ciLower": 670.4300941,
+              "linearPrediction": 672.4300941,
+              "prediction": 671.5372306
+          },
+          {
+              "timestamp": "2023-01-22T07:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.7227838,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfeae1",
+              "ciLower": 666.7227838,
+              "linearPrediction": 668.7227838,
+              "prediction": 667.975995
+          },
+          {
+              "timestamp": "2023-01-22T07:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4786011,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeae2",
+              "ciLower": 667.4786011,
+              "linearPrediction": 669.4786011,
+              "prediction": 668.8130528
+          },
+          {
+              "timestamp": "2023-01-22T07:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.9301685,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeae3",
+              "ciLower": 666.9301685,
+              "linearPrediction": 668.9301685,
+              "prediction": 668.0401976
+          },
+          {
+              "timestamp": "2023-01-22T07:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 673.1074615,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeae4",
+              "ciLower": 669.1074615,
+              "linearPrediction": 671.1074615,
+              "prediction": 670.999173
+          },
+          {
+              "timestamp": "2023-01-22T07:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.1573195,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeae5",
+              "ciLower": 668.1573195,
+              "linearPrediction": 670.1573195,
+              "prediction": 670.0223041
+          },
+          {
+              "timestamp": "2023-01-22T07:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.0432959,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeae6",
+              "ciLower": 671.0432959,
+              "linearPrediction": 673.0432959,
+              "prediction": 672.1323119
+          },
+          {
+              "timestamp": "2023-01-22T07:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0964744,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeae7",
+              "ciLower": 670.0964744,
+              "linearPrediction": 672.0964744,
+              "prediction": 671.9954157
+          },
+          {
+              "timestamp": "2023-01-22T07:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3656955,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeae8",
+              "ciLower": 672.3656955,
+              "linearPrediction": 674.3656955,
+              "prediction": 673.8129465
+          },
+          {
+              "timestamp": "2023-01-22T07:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.5591435,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeae9",
+              "ciLower": 672.5591435,
+              "linearPrediction": 674.5591435,
+              "prediction": 673.721216
+          },
+          {
+              "timestamp": "2023-01-22T07:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0552665,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeaea",
+              "ciLower": 670.0552665,
+              "linearPrediction": 672.0552665,
+              "prediction": 672.0398248
+          },
+          {
+              "timestamp": "2023-01-22T07:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.1981779,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeaeb",
+              "ciLower": 672.1981779,
+              "linearPrediction": 674.1981779,
+              "prediction": 674.0216742
+          },
+          {
+              "timestamp": "2023-01-22T08:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.4653003,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeaec",
+              "ciLower": 672.4653003,
+              "linearPrediction": 674.4653003,
+              "prediction": 673.9539796
+          },
+          {
+              "timestamp": "2023-01-22T08:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.4650815,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeaed",
+              "ciLower": 673.4650815,
+              "linearPrediction": 675.4650815,
+              "prediction": 674.6223299
+          },
+          {
+              "timestamp": "2023-01-22T08:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.0713881,
+              "target": 680,
+              "_id": "6469fec0eddc1c5c15bfeaee",
+              "ciLower": 678.0713881,
+              "linearPrediction": 680.0713881,
+              "prediction": 680.0332618
+          },
+          {
+              "timestamp": "2023-01-22T08:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.2541558,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeaef",
+              "ciLower": 675.2541558,
+              "linearPrediction": 677.2541558,
+              "prediction": 677.0077242
+          },
+          {
+              "timestamp": "2023-01-22T08:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.4683562,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeaf0",
+              "ciLower": 674.4683562,
+              "linearPrediction": 676.4683562,
+              "prediction": 676.2785898
+          },
+          {
+              "timestamp": "2023-01-22T08:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.596992,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeaf1",
+              "ciLower": 674.596992,
+              "linearPrediction": 676.596992,
+              "prediction": 676.5199064
+          },
+          {
+              "timestamp": "2023-01-22T08:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.6206753,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeaf2",
+              "ciLower": 674.6206753,
+              "linearPrediction": 676.6206753,
+              "prediction": 676.3290439
+          },
+          {
+              "timestamp": "2023-01-22T08:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.3742077,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeaf3",
+              "ciLower": 675.3742077,
+              "linearPrediction": 677.3742077,
+              "prediction": 676.4312572
+          },
+          {
+              "timestamp": "2023-01-22T08:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.2171316,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeaf4",
+              "ciLower": 676.2171316,
+              "linearPrediction": 678.2171316,
+              "prediction": 677.8418108
+          },
+          {
+              "timestamp": "2023-01-22T08:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3723673,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeaf5",
+              "ciLower": 672.3723673,
+              "linearPrediction": 674.3723673,
+              "prediction": 673.532043
+          },
+          {
+              "timestamp": "2023-01-22T08:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.9673345,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfeaf6",
+              "ciLower": 681.9673345,
+              "linearPrediction": 683.9673345,
+              "prediction": 683.6157927
+          },
+          {
+              "timestamp": "2023-01-22T08:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.6798141,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeaf7",
+              "ciLower": 676.6798141,
+              "linearPrediction": 678.6798141,
+              "prediction": 677.9401379
+          },
+          {
+              "timestamp": "2023-01-22T09:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.5680908,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeaf8",
+              "ciLower": 676.5680908,
+              "linearPrediction": 678.5680908,
+              "prediction": 678.1211089
+          },
+          {
+              "timestamp": "2023-01-22T09:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1733807,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeaf9",
+              "ciLower": 673.1733807,
+              "linearPrediction": 675.1733807,
+              "prediction": 675.066802
+          },
+          {
+              "timestamp": "2023-01-22T09:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.7951839,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeafa",
+              "ciLower": 673.7951839,
+              "linearPrediction": 675.7951839,
+              "prediction": 675.4637621
+          },
+          {
+              "timestamp": "2023-01-22T09:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.8465738,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeafb",
+              "ciLower": 674.8465738,
+              "linearPrediction": 676.8465738,
+              "prediction": 676.8412433
+          },
+          {
+              "timestamp": "2023-01-22T09:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.382546,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeafc",
+              "ciLower": 674.382546,
+              "linearPrediction": 676.382546,
+              "prediction": 675.9059093
+          },
+          {
+              "timestamp": "2023-01-22T09:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.1739529,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeafd",
+              "ciLower": 675.1739529,
+              "linearPrediction": 677.1739529,
+              "prediction": 676.9424329
+          },
+          {
+              "timestamp": "2023-01-22T09:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.0550537,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeafe",
+              "ciLower": 676.0550537,
+              "linearPrediction": 678.0550537,
+              "prediction": 677.5823707
+          },
+          {
+              "timestamp": "2023-01-22T09:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.3260899,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeaff",
+              "ciLower": 674.3260899,
+              "linearPrediction": 676.3260899,
+              "prediction": 676.302632
+          },
+          {
+              "timestamp": "2023-01-22T09:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.532913,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb00",
+              "ciLower": 674.532913,
+              "linearPrediction": 676.532913,
+              "prediction": 676.5066127
+          },
+          {
+              "timestamp": "2023-01-22T09:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3366782,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb01",
+              "ciLower": 672.3366782,
+              "linearPrediction": 674.3366782,
+              "prediction": 673.4071073
+          },
+          {
+              "timestamp": "2023-01-22T09:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.9444259,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb02",
+              "ciLower": 672.9444259,
+              "linearPrediction": 674.9444259,
+              "prediction": 674.4148264
+          },
+          {
+              "timestamp": "2023-01-22T09:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.1841074,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb03",
+              "ciLower": 671.1841074,
+              "linearPrediction": 673.1841074,
+              "prediction": 673.1288387
+          },
+          {
+              "timestamp": "2023-01-22T10:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0324103,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb04",
+              "ciLower": 670.0324103,
+              "linearPrediction": 672.0324103,
+              "prediction": 671.2087749
+          },
+          {
+              "timestamp": "2023-01-22T10:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3288689,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb05",
+              "ciLower": 672.3288689,
+              "linearPrediction": 674.3288689,
+              "prediction": 673.7153481
+          },
+          {
+              "timestamp": "2023-01-22T10:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0248237,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb06",
+              "ciLower": 670.0248237,
+              "linearPrediction": 672.0248237,
+              "prediction": 671.4907579
+          },
+          {
+              "timestamp": "2023-01-22T10:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.0640059,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb07",
+              "ciLower": 675.0640059,
+              "linearPrediction": 677.0640059,
+              "prediction": 677.0423589
+          },
+          {
+              "timestamp": "2023-01-22T10:20:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.614076,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb08",
+              "ciLower": 666.614076,
+              "linearPrediction": 668.614076,
+              "prediction": 668.1849542
+          },
+          {
+              "timestamp": "2023-01-22T10:25:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.9932293,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb09",
+              "ciLower": 666.9932293,
+              "linearPrediction": 668.9932293,
+              "prediction": 668.7480589
+          },
+          {
+              "timestamp": "2023-01-22T10:30:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4211726,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb0a",
+              "ciLower": 667.4211726,
+              "linearPrediction": 669.4211726,
+              "prediction": 668.6739284
+          },
+          {
+              "timestamp": "2023-01-22T10:35:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.6439323,
+              "target": 669,
+              "_id": "6469fec0eddc1c5c15bfeb0b",
+              "ciLower": 667.6439323,
+              "linearPrediction": 669.6439323,
+              "prediction": 669.1605187
+          },
+          {
+              "timestamp": "2023-01-22T10:40:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.9930969,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeb0c",
+              "ciLower": 668.9930969,
+              "linearPrediction": 670.9930969,
+              "prediction": 670.1815899
+          },
+          {
+              "timestamp": "2023-01-22T10:45:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.3046079,
+              "target": 669,
+              "_id": "6469fec0eddc1c5c15bfeb0d",
+              "ciLower": 668.3046079,
+              "linearPrediction": 670.3046079,
+              "prediction": 669.5400618
+          },
+          {
+              "timestamp": "2023-01-22T10:50:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 665.0150383,
+              "target": 662,
+              "_id": "6469fec0eddc1c5c15bfeb0e",
+              "ciLower": 661.0150383,
+              "linearPrediction": 663.0150383,
+              "prediction": 662.7772525
+          },
+          {
+              "timestamp": "2023-01-22T10:55:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 666.8658087,
+              "target": 664,
+              "_id": "6469fec0eddc1c5c15bfeb0f",
+              "ciLower": 662.8658087,
+              "linearPrediction": 664.8658087,
+              "prediction": 664.0523327
+          },
+          {
+              "timestamp": "2023-01-22T11:00:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.6252145,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb10",
+              "ciLower": 671.6252145,
+              "linearPrediction": 673.6252145,
+              "prediction": 673.1342252
+          },
+          {
+              "timestamp": "2023-01-22T11:05:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.7512758,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb11",
+              "ciLower": 671.7512758,
+              "linearPrediction": 673.7512758,
+              "prediction": 672.881932
+          },
+          {
+              "timestamp": "2023-01-22T11:10:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1776644,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb12",
+              "ciLower": 673.1776644,
+              "linearPrediction": 675.1776644,
+              "prediction": 674.8363477
+          },
+          {
+              "timestamp": "2023-01-22T11:15:00.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.7227838,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfeb13",
+              "ciLower": 666.7227838,
+              "linearPrediction": 668.7227838,
+              "prediction": 667.975995
+          },
+          {
+              "timestamp": "2023-01-22T11:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4786011,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb14",
+              "ciLower": 667.4786011,
+              "linearPrediction": 669.4786011,
+              "prediction": 668.8130528
+          },
+          {
+              "timestamp": "2023-01-22T11:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.9301685,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb15",
+              "ciLower": 666.9301685,
+              "linearPrediction": 668.9301685,
+              "prediction": 668.0401976
+          },
+          {
+              "timestamp": "2023-01-22T11:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 673.1074615,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeb16",
+              "ciLower": 669.1074615,
+              "linearPrediction": 671.1074615,
+              "prediction": 670.999173
+          },
+          {
+              "timestamp": "2023-01-22T11:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.1573195,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeb17",
+              "ciLower": 668.1573195,
+              "linearPrediction": 670.1573195,
+              "prediction": 670.0223041
+          },
+          {
+              "timestamp": "2023-01-22T11:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.0432959,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb18",
+              "ciLower": 671.0432959,
+              "linearPrediction": 673.0432959,
+              "prediction": 672.1323119
+          },
+          {
+              "timestamp": "2023-01-22T11:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0964744,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb19",
+              "ciLower": 670.0964744,
+              "linearPrediction": 672.0964744,
+              "prediction": 671.9954157
+          },
+          {
+              "timestamp": "2023-01-22T11:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3656955,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb1a",
+              "ciLower": 672.3656955,
+              "linearPrediction": 674.3656955,
+              "prediction": 673.8129465
+          },
+          {
+              "timestamp": "2023-01-22T11:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.5591435,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb1b",
+              "ciLower": 672.5591435,
+              "linearPrediction": 674.5591435,
+              "prediction": 673.721216
+          },
+          {
+              "timestamp": "2023-01-22T11:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0552665,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb1c",
+              "ciLower": 670.0552665,
+              "linearPrediction": 672.0552665,
+              "prediction": 672.0398248
+          },
+          {
+              "timestamp": "2023-01-22T12:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.1981779,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb1d",
+              "ciLower": 672.1981779,
+              "linearPrediction": 674.1981779,
+              "prediction": 674.0216742
+          },
+          {
+              "timestamp": "2023-01-22T12:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.4653003,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb1e",
+              "ciLower": 672.4653003,
+              "linearPrediction": 674.4653003,
+              "prediction": 673.9539796
+          },
+          {
+              "timestamp": "2023-01-22T12:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.4650815,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb1f",
+              "ciLower": 673.4650815,
+              "linearPrediction": 675.4650815,
+              "prediction": 674.6223299
+          },
+          {
+              "timestamp": "2023-01-22T12:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.0713881,
+              "target": 680,
+              "_id": "6469fec0eddc1c5c15bfeb20",
+              "ciLower": 678.0713881,
+              "linearPrediction": 680.0713881,
+              "prediction": 680.0332618
+          },
+          {
+              "timestamp": "2023-01-22T12:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.2541558,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb21",
+              "ciLower": 675.2541558,
+              "linearPrediction": 677.2541558,
+              "prediction": 677.0077242
+          },
+          {
+              "timestamp": "2023-01-22T12:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.4683562,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb22",
+              "ciLower": 674.4683562,
+              "linearPrediction": 676.4683562,
+              "prediction": 676.2785898
+          },
+          {
+              "timestamp": "2023-01-22T12:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.596992,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb23",
+              "ciLower": 674.596992,
+              "linearPrediction": 676.596992,
+              "prediction": 676.5199064
+          },
+          {
+              "timestamp": "2023-01-22T12:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.6206753,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb24",
+              "ciLower": 674.6206753,
+              "linearPrediction": 676.6206753,
+              "prediction": 676.3290439
+          },
+          {
+              "timestamp": "2023-01-22T12:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.3742077,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb25",
+              "ciLower": 675.3742077,
+              "linearPrediction": 677.3742077,
+              "prediction": 676.4312572
+          },
+          {
+              "timestamp": "2023-01-22T12:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.2171316,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb26",
+              "ciLower": 676.2171316,
+              "linearPrediction": 678.2171316,
+              "prediction": 677.8418108
+          },
+          {
+              "timestamp": "2023-01-22T12:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3723673,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb27",
+              "ciLower": 672.3723673,
+              "linearPrediction": 674.3723673,
+              "prediction": 673.532043
+          },
+          {
+              "timestamp": "2023-01-22T12:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.9673345,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfeb28",
+              "ciLower": 681.9673345,
+              "linearPrediction": 683.9673345,
+              "prediction": 683.6157927
+          },
+          {
+              "timestamp": "2023-01-22T13:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.6798141,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb29",
+              "ciLower": 676.6798141,
+              "linearPrediction": 678.6798141,
+              "prediction": 677.9401379
+          },
+          {
+              "timestamp": "2023-01-22T13:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.5680908,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeb2a",
+              "ciLower": 676.5680908,
+              "linearPrediction": 678.5680908,
+              "prediction": 678.1211089
+          },
+          {
+              "timestamp": "2023-01-22T13:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1733807,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeb2b",
+              "ciLower": 673.1733807,
+              "linearPrediction": 675.1733807,
+              "prediction": 675.066802
+          },
+          {
+              "timestamp": "2023-01-22T13:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.7951839,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeb2c",
+              "ciLower": 673.7951839,
+              "linearPrediction": 675.7951839,
+              "prediction": 675.4637621
+          },
+          {
+              "timestamp": "2023-01-22T13:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.8465738,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb2d",
+              "ciLower": 674.8465738,
+              "linearPrediction": 676.8465738,
+              "prediction": 676.8412433
+          },
+          {
+              "timestamp": "2023-01-22T13:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.382546,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeb2e",
+              "ciLower": 674.382546,
+              "linearPrediction": 676.382546,
+              "prediction": 675.9059093
+          },
+          {
+              "timestamp": "2023-01-22T13:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.1739529,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb2f",
+              "ciLower": 675.1739529,
+              "linearPrediction": 677.1739529,
+              "prediction": 676.9424329
+          },
+          {
+              "timestamp": "2023-01-22T13:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.0550537,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb30",
+              "ciLower": 676.0550537,
+              "linearPrediction": 678.0550537,
+              "prediction": 677.5823707
+          },
+          {
+              "timestamp": "2023-01-22T13:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.3260899,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb31",
+              "ciLower": 674.3260899,
+              "linearPrediction": 676.3260899,
+              "prediction": 676.302632
+          },
+          {
+              "timestamp": "2023-01-22T13:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.532913,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb32",
+              "ciLower": 674.532913,
+              "linearPrediction": 676.532913,
+              "prediction": 676.5066127
+          },
+          {
+              "timestamp": "2023-01-22T13:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3366782,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb33",
+              "ciLower": 672.3366782,
+              "linearPrediction": 674.3366782,
+              "prediction": 673.4071073
+          },
+          {
+              "timestamp": "2023-01-22T13:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.9444259,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb34",
+              "ciLower": 672.9444259,
+              "linearPrediction": 674.9444259,
+              "prediction": 674.4148264
+          },
+          {
+              "timestamp": "2023-01-22T14:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.1841074,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb35",
+              "ciLower": 671.1841074,
+              "linearPrediction": 673.1841074,
+              "prediction": 673.1288387
+          },
+          {
+              "timestamp": "2023-01-22T14:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0324103,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb36",
+              "ciLower": 670.0324103,
+              "linearPrediction": 672.0324103,
+              "prediction": 671.2087749
+          },
+          {
+              "timestamp": "2023-01-22T14:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3288689,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb37",
+              "ciLower": 672.3288689,
+              "linearPrediction": 674.3288689,
+              "prediction": 673.7153481
+          },
+          {
+              "timestamp": "2023-01-22T14:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0248237,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb38",
+              "ciLower": 670.0248237,
+              "linearPrediction": 672.0248237,
+              "prediction": 671.4907579
+          },
+          {
+              "timestamp": "2023-01-22T14:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.0640059,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb39",
+              "ciLower": 675.0640059,
+              "linearPrediction": 677.0640059,
+              "prediction": 677.0423589
+          },
+          {
+              "timestamp": "2023-01-22T14:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.614076,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb3a",
+              "ciLower": 666.614076,
+              "linearPrediction": 668.614076,
+              "prediction": 668.1849542
+          },
+          {
+              "timestamp": "2023-01-22T14:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.9932293,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb3b",
+              "ciLower": 666.9932293,
+              "linearPrediction": 668.9932293,
+              "prediction": 668.7480589
+          },
+          {
+              "timestamp": "2023-01-22T14:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4211726,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb3c",
+              "ciLower": 667.4211726,
+              "linearPrediction": 669.4211726,
+              "prediction": 668.6739284
+          },
+          {
+              "timestamp": "2023-01-22T14:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.6439323,
+              "target": 669,
+              "_id": "6469fec0eddc1c5c15bfeb3d",
+              "ciLower": 667.6439323,
+              "linearPrediction": 669.6439323,
+              "prediction": 669.1605187
+          },
+          {
+              "timestamp": "2023-01-22T14:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.9930969,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeb3e",
+              "ciLower": 668.9930969,
+              "linearPrediction": 670.9930969,
+              "prediction": 670.1815899
+          },
+          {
+              "timestamp": "2023-01-22T14:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.3046079,
+              "target": 669,
+              "_id": "6469fec0eddc1c5c15bfeb3f",
+              "ciLower": 668.3046079,
+              "linearPrediction": 670.3046079,
+              "prediction": 669.5400618
+          },
+          {
+              "timestamp": "2023-01-22T14:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 665.0150383,
+              "target": 662,
+              "_id": "6469fec0eddc1c5c15bfeb40",
+              "ciLower": 661.0150383,
+              "linearPrediction": 663.0150383,
+              "prediction": 662.7772525
+          },
+          {
+              "timestamp": "2023-01-22T15:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 666.8658087,
+              "target": 664,
+              "_id": "6469fec0eddc1c5c15bfeb41",
+              "ciLower": 662.8658087,
+              "linearPrediction": 664.8658087,
+              "prediction": 664.0523327
+          },
+          {
+              "timestamp": "2023-01-22T15:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.6252145,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb42",
+              "ciLower": 671.6252145,
+              "linearPrediction": 673.6252145,
+              "prediction": 673.1342252
+          },
+          {
+              "timestamp": "2023-01-22T15:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.7512758,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb43",
+              "ciLower": 671.7512758,
+              "linearPrediction": 673.7512758,
+              "prediction": 672.881932
+          },
+          {
+              "timestamp": "2023-01-22T15:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1776644,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb44",
+              "ciLower": 673.1776644,
+              "linearPrediction": 675.1776644,
+              "prediction": 674.8363477
+          },
+          {
+              "timestamp": "2023-01-22T15:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.0623998,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb45",
+              "ciLower": 672.0623998,
+              "linearPrediction": 674.0623998,
+              "prediction": 673.2832453
+          },
+          {
+              "timestamp": "2023-01-22T15:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.7512236,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb46",
+              "ciLower": 671.7512236,
+              "linearPrediction": 673.7512236,
+              "prediction": 673.3170904
+          },
+          {
+              "timestamp": "2023-01-22T15:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.2114204,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb47",
+              "ciLower": 671.2114204,
+              "linearPrediction": 673.2114204,
+              "prediction": 672.788641
+          },
+          {
+              "timestamp": "2023-01-22T15:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.1373858,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb48",
+              "ciLower": 676.1373858,
+              "linearPrediction": 678.1373858,
+              "prediction": 677.968277
+          },
+          {
+              "timestamp": "2023-01-22T15:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.6166977,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeb49",
+              "ciLower": 677.6166977,
+              "linearPrediction": 679.6166977,
+              "prediction": 679.6131504
+          },
+          {
+              "timestamp": "2023-01-22T15:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.2591253,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeb4a",
+              "ciLower": 678.2591253,
+              "linearPrediction": 680.2591253,
+              "prediction": 679.7507823
+          },
+          {
+              "timestamp": "2023-01-22T15:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.1099795,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeb4b",
+              "ciLower": 678.1099795,
+              "linearPrediction": 680.1099795,
+              "prediction": 679.9590442
+          },
+          {
+              "timestamp": "2023-01-22T15:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.3494749,
+              "target": 680,
+              "_id": "6469fec0eddc1c5c15bfeb4c",
+              "ciLower": 678.3494749,
+              "linearPrediction": 680.3494749,
+              "prediction": 679.3499418
+          },
+          {
+              "timestamp": "2023-01-22T16:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.615825,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb4d",
+              "ciLower": 673.615825,
+              "linearPrediction": 675.615825,
+              "prediction": 674.7117712
+          },
+          {
+              "timestamp": "2023-01-22T16:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.7331967,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeb4e",
+              "ciLower": 673.7331967,
+              "linearPrediction": 675.7331967,
+              "prediction": 675.3515789
+          },
+          {
+              "timestamp": "2023-01-22T16:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.6947214,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeb4f",
+              "ciLower": 677.6947214,
+              "linearPrediction": 679.6947214,
+              "prediction": 678.9742211
+          },
+          {
+              "timestamp": "2023-01-22T16:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.6947113,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeb50",
+              "ciLower": 677.6947113,
+              "linearPrediction": 679.6947113,
+              "prediction": 679.4743922
+          },
+          {
+              "timestamp": "2023-01-22T16:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.0328341,
+              "target": 686,
+              "_id": "6469fec0eddc1c5c15bfeb51",
+              "ciLower": 685.0328341,
+              "linearPrediction": 687.0328341,
+              "prediction": 686.3430393
+          },
+          {
+              "timestamp": "2023-01-22T16:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.0597439,
+              "target": 686,
+              "_id": "6469fec0eddc1c5c15bfeb52",
+              "ciLower": 685.0597439,
+              "linearPrediction": 687.0597439,
+              "prediction": 686.4767028
+          },
+          {
+              "timestamp": "2023-01-22T16:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.1638556,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfeb53",
+              "ciLower": 685.1638556,
+              "linearPrediction": 687.1638556,
+              "prediction": 687.0496007
+          },
+          {
+              "timestamp": "2023-01-22T16:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 691.3498223,
+              "target": 688,
+              "_id": "6469fec0eddc1c5c15bfeb54",
+              "ciLower": 687.3498223,
+              "linearPrediction": 689.3498223,
+              "prediction": 688.9090689
+          },
+          {
+              "timestamp": "2023-01-22T16:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 691.8303191,
+              "target": 688,
+              "_id": "6469fec0eddc1c5c15bfeb55",
+              "ciLower": 687.8303191,
+              "linearPrediction": 689.8303191,
+              "prediction": 688.9469611
+          },
+          {
+              "timestamp": "2023-01-22T16:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.8893845,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfeb56",
+              "ciLower": 685.8893845,
+              "linearPrediction": 687.8893845,
+              "prediction": 687.2351834
+          },
+          {
+              "timestamp": "2023-01-22T16:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.5193111,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb57",
+              "ciLower": 675.5193111,
+              "linearPrediction": 677.5193111,
+              "prediction": 677.3911288
+          },
+          {
+              "timestamp": "2023-01-22T16:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.7645054,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeb58",
+              "ciLower": 676.7645054,
+              "linearPrediction": 678.7645054,
+              "prediction": 678.1912864
+          },
+          {
+              "timestamp": "2023-01-22T17:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.4824061,
+              "target": 679,
+              "_id": "6469fec0eddc1c5c15bfeb59",
+              "ciLower": 677.4824061,
+              "linearPrediction": 679.4824061,
+              "prediction": 679.3147316
+          },
+          {
+              "timestamp": "2023-01-22T17:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.9108926,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfeb5a",
+              "ciLower": 681.9108926,
+              "linearPrediction": 683.9108926,
+              "prediction": 683.2327684
+          },
+          {
+              "timestamp": "2023-01-22T17:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.9099646,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfeb5b",
+              "ciLower": 685.9099646,
+              "linearPrediction": 687.9099646,
+              "prediction": 687.6858337
+          },
+          {
+              "timestamp": "2023-01-22T17:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 694.4388298,
+              "target": 691,
+              "_id": "6469fec0eddc1c5c15bfeb5c",
+              "ciLower": 690.4388298,
+              "linearPrediction": 692.4388298,
+              "prediction": 691.6576811
+          },
+          {
+              "timestamp": "2023-01-22T17:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 694.5723739,
+              "target": 691,
+              "_id": "6469fec0eddc1c5c15bfeb5d",
+              "ciLower": 690.5723739,
+              "linearPrediction": 692.5723739,
+              "prediction": 691.8204799
+          },
+          {
+              "timestamp": "2023-01-22T17:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.0391727,
+              "target": 682,
+              "_id": "6469fec0eddc1c5c15bfeb5e",
+              "ciLower": 681.0391727,
+              "linearPrediction": 683.0391727,
+              "prediction": 682.0907026
+          },
+          {
+              "timestamp": "2023-01-22T17:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.60518,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfeb5f",
+              "ciLower": 681.60518,
+              "linearPrediction": 683.60518,
+              "prediction": 683.1915318
+          },
+          {
+              "timestamp": "2023-01-22T17:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.4110823,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb60",
+              "ciLower": 672.4110823,
+              "linearPrediction": 674.4110823,
+              "prediction": 674.0592589
+          },
+          {
+              "timestamp": "2023-01-22T17:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.0019559,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb61",
+              "ciLower": 675.0019559,
+              "linearPrediction": 677.0019559,
+              "prediction": 676.1176513
+          },
+          {
+              "timestamp": "2023-01-22T17:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.1718142,
+              "target": 680,
+              "_id": "6469fec0eddc1c5c15bfeb62",
+              "ciLower": 678.1718142,
+              "linearPrediction": 680.1718142,
+              "prediction": 680.110364
+          },
+          {
+              "timestamp": "2023-01-22T17:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 684.183997,
+              "target": 682,
+              "_id": "6469fec0eddc1c5c15bfeb63",
+              "ciLower": 680.183997,
+              "linearPrediction": 682.183997,
+              "prediction": 682.0177987
+          },
+          {
+              "timestamp": "2023-01-22T17:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 681.1520891,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeb64",
+              "ciLower": 677.1520891,
+              "linearPrediction": 679.1520891,
+              "prediction": 678.3382695
+          },
+          {
+              "timestamp": "2023-01-22T18:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.0302602,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeb65",
+              "ciLower": 676.0302602,
+              "linearPrediction": 678.0302602,
+              "prediction": 678.0206107
+          },
+          {
+              "timestamp": "2023-01-22T18:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.2239919,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb66",
+              "ciLower": 676.2239919,
+              "linearPrediction": 678.2239919,
+              "prediction": 677.8649048
+          },
+          {
+              "timestamp": "2023-01-22T18:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 703.6510332,
+              "target": 700,
+              "_id": "6469fec0eddc1c5c15bfeb67",
+              "ciLower": 699.6510332,
+              "linearPrediction": 701.6510332,
+              "prediction": 700.7185309
+          },
+          {
+              "timestamp": "2023-01-22T18:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.7444648,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb68",
+              "ciLower": 670.7444648,
+              "linearPrediction": 672.7444648,
+              "prediction": 672.0585671
+          },
+          {
+              "timestamp": "2023-01-22T18:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 673.664492,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb69",
+              "ciLower": 669.664492,
+              "linearPrediction": 671.664492,
+              "prediction": 671.6608268
+          },
+          {
+              "timestamp": "2023-01-22T18:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.0794604,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb6a",
+              "ciLower": 671.0794604,
+              "linearPrediction": 673.0794604,
+              "prediction": 672.3940145
+          },
+          {
+              "timestamp": "2023-01-22T18:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.7759613,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb6b",
+              "ciLower": 672.7759613,
+              "linearPrediction": 674.7759613,
+              "prediction": 674.5521308
+          },
+          {
+              "timestamp": "2023-01-22T18:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 688.0185721,
+              "target": 685,
+              "_id": "6469fec0eddc1c5c15bfeb6c",
+              "ciLower": 684.0185721,
+              "linearPrediction": 686.0185721,
+              "prediction": 685.1076431
+          },
+          {
+              "timestamp": "2023-01-22T18:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 689.9124847,
+              "target": 687,
+              "_id": "6469fec0eddc1c5c15bfeb6d",
+              "ciLower": 685.9124847,
+              "linearPrediction": 687.9124847,
+              "prediction": 687.4161551
+          },
+          {
+              "timestamp": "2023-01-22T18:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.6720383,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb6e",
+              "ciLower": 671.6720383,
+              "linearPrediction": 673.6720383,
+              "prediction": 673.3793248
+          },
+          {
+              "timestamp": "2023-01-22T18:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.2221886,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb6f",
+              "ciLower": 671.2221886,
+              "linearPrediction": 673.2221886,
+              "prediction": 673.0565158
+          },
+          {
+              "timestamp": "2023-01-22T18:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 691.252689,
+              "target": 689,
+              "_id": "6469fec0eddc1c5c15bfeb70",
+              "ciLower": 687.252689,
+              "linearPrediction": 689.252689,
+              "prediction": 689.0997479
+          },
+          {
+              "timestamp": "2023-01-22T19:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.3495938,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb71",
+              "ciLower": 674.3495938,
+              "linearPrediction": 676.3495938,
+              "prediction": 676.1289856
+          },
+          {
+              "timestamp": "2023-01-22T19:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.5325512,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb72",
+              "ciLower": 672.5325512,
+              "linearPrediction": 674.5325512,
+              "prediction": 674.3843113
+          },
+          {
+              "timestamp": "2023-01-22T19:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 669.3466598,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfeb73",
+              "ciLower": 665.3466598,
+              "linearPrediction": 667.3466598,
+              "prediction": 667.2203636
+          },
+          {
+              "timestamp": "2023-01-22T19:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.1629387,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb74",
+              "ciLower": 672.1629387,
+              "linearPrediction": 674.1629387,
+              "prediction": 673.6933961
+          },
+          {
+              "timestamp": "2023-01-22T19:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.4300941,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb75",
+              "ciLower": 670.4300941,
+              "linearPrediction": 672.4300941,
+              "prediction": 671.5372306
+          },
+          {
+              "timestamp": "2023-01-22T19:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 691.252689,
+              "target": 689,
+              "_id": "6469fec0eddc1c5c15bfeb76",
+              "ciLower": 687.252689,
+              "linearPrediction": 689.252689,
+              "prediction": 689.0997479
+          },
+          {
+              "timestamp": "2023-01-22T19:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.3495938,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb77",
+              "ciLower": 674.3495938,
+              "linearPrediction": 676.3495938,
+              "prediction": 676.1289856
+          },
+          {
+              "timestamp": "2023-01-22T19:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.5325512,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb78",
+              "ciLower": 672.5325512,
+              "linearPrediction": 674.5325512,
+              "prediction": 674.3843113
+          },
+          {
+              "timestamp": "2023-01-22T19:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 669.3466598,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfeb79",
+              "ciLower": 665.3466598,
+              "linearPrediction": 667.3466598,
+              "prediction": 667.2203636
+          },
+          {
+              "timestamp": "2023-01-22T19:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.1629387,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb7a",
+              "ciLower": 672.1629387,
+              "linearPrediction": 674.1629387,
+              "prediction": 673.6933961
+          },
+          {
+              "timestamp": "2023-01-22T19:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.4300941,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb7b",
+              "ciLower": 670.4300941,
+              "linearPrediction": 672.4300941,
+              "prediction": 671.5372306
+          },
+          {
+              "timestamp": "2023-01-22T19:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.7227838,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfeb7c",
+              "ciLower": 666.7227838,
+              "linearPrediction": 668.7227838,
+              "prediction": 667.975995
+          },
+          {
+              "timestamp": "2023-01-22T20:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4786011,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb7d",
+              "ciLower": 667.4786011,
+              "linearPrediction": 669.4786011,
+              "prediction": 668.8130528
+          },
+          {
+              "timestamp": "2023-01-22T20:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.9301685,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeb7e",
+              "ciLower": 666.9301685,
+              "linearPrediction": 668.9301685,
+              "prediction": 668.0401976
+          },
+          {
+              "timestamp": "2023-01-22T20:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 673.1074615,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeb7f",
+              "ciLower": 669.1074615,
+              "linearPrediction": 671.1074615,
+              "prediction": 670.999173
+          },
+          {
+              "timestamp": "2023-01-22T20:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.1573195,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeb80",
+              "ciLower": 668.1573195,
+              "linearPrediction": 670.1573195,
+              "prediction": 670.0223041
+          },
+          {
+              "timestamp": "2023-01-22T20:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.0432959,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb81",
+              "ciLower": 671.0432959,
+              "linearPrediction": 673.0432959,
+              "prediction": 672.1323119
+          },
+          {
+              "timestamp": "2023-01-22T20:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0964744,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb82",
+              "ciLower": 670.0964744,
+              "linearPrediction": 672.0964744,
+              "prediction": 671.9954157
+          },
+          {
+              "timestamp": "2023-01-22T20:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3656955,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb83",
+              "ciLower": 672.3656955,
+              "linearPrediction": 674.3656955,
+              "prediction": 673.8129465
+          },
+          {
+              "timestamp": "2023-01-22T20:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.5591435,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb84",
+              "ciLower": 672.5591435,
+              "linearPrediction": 674.5591435,
+              "prediction": 673.721216
+          },
+          {
+              "timestamp": "2023-01-22T20:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0552665,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfeb85",
+              "ciLower": 670.0552665,
+              "linearPrediction": 672.0552665,
+              "prediction": 672.0398248
+          },
+          {
+              "timestamp": "2023-01-22T20:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.1981779,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb86",
+              "ciLower": 672.1981779,
+              "linearPrediction": 674.1981779,
+              "prediction": 674.0216742
+          },
+          {
+              "timestamp": "2023-01-22T20:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.4653003,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb87",
+              "ciLower": 672.4653003,
+              "linearPrediction": 674.4653003,
+              "prediction": 673.9539796
+          },
+          {
+              "timestamp": "2023-01-22T20:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.4650815,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb88",
+              "ciLower": 673.4650815,
+              "linearPrediction": 675.4650815,
+              "prediction": 674.6223299
+          },
+          {
+              "timestamp": "2023-01-22T21:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.0713881,
+              "target": 680,
+              "_id": "6469fec0eddc1c5c15bfeb89",
+              "ciLower": 678.0713881,
+              "linearPrediction": 680.0713881,
+              "prediction": 680.0332618
+          },
+          {
+              "timestamp": "2023-01-22T21:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.2541558,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb8a",
+              "ciLower": 675.2541558,
+              "linearPrediction": 677.2541558,
+              "prediction": 677.0077242
+          },
+          {
+              "timestamp": "2023-01-22T21:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.4683562,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb8b",
+              "ciLower": 674.4683562,
+              "linearPrediction": 676.4683562,
+              "prediction": 676.2785898
+          },
+          {
+              "timestamp": "2023-01-22T21:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.596992,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb8c",
+              "ciLower": 674.596992,
+              "linearPrediction": 676.596992,
+              "prediction": 676.5199064
+          },
+          {
+              "timestamp": "2023-01-22T21:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.6206753,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb8d",
+              "ciLower": 674.6206753,
+              "linearPrediction": 676.6206753,
+              "prediction": 676.3290439
+          },
+          {
+              "timestamp": "2023-01-22T21:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.3742077,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb8e",
+              "ciLower": 675.3742077,
+              "linearPrediction": 677.3742077,
+              "prediction": 676.4312572
+          },
+          {
+              "timestamp": "2023-01-22T21:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.2171316,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb8f",
+              "ciLower": 676.2171316,
+              "linearPrediction": 678.2171316,
+              "prediction": 677.8418108
+          },
+          {
+              "timestamp": "2023-01-22T21:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3723673,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb90",
+              "ciLower": 672.3723673,
+              "linearPrediction": 674.3723673,
+              "prediction": 673.532043
+          },
+          {
+              "timestamp": "2023-01-22T21:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.9673345,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfeb91",
+              "ciLower": 681.9673345,
+              "linearPrediction": 683.9673345,
+              "prediction": 683.6157927
+          },
+          {
+              "timestamp": "2023-01-22T21:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.6798141,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb92",
+              "ciLower": 676.6798141,
+              "linearPrediction": 678.6798141,
+              "prediction": 677.9401379
+          },
+          {
+              "timestamp": "2023-01-22T21:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.5680908,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfeb93",
+              "ciLower": 676.5680908,
+              "linearPrediction": 678.5680908,
+              "prediction": 678.1211089
+          },
+          {
+              "timestamp": "2023-01-22T21:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1733807,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeb94",
+              "ciLower": 673.1733807,
+              "linearPrediction": 675.1733807,
+              "prediction": 675.066802
+          },
+          {
+              "timestamp": "2023-01-22T22:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.7951839,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeb95",
+              "ciLower": 673.7951839,
+              "linearPrediction": 675.7951839,
+              "prediction": 675.4637621
+          },
+          {
+              "timestamp": "2023-01-22T22:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.8465738,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb96",
+              "ciLower": 674.8465738,
+              "linearPrediction": 676.8465738,
+              "prediction": 676.8412433
+          },
+          {
+              "timestamp": "2023-01-22T22:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.382546,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfeb97",
+              "ciLower": 674.382546,
+              "linearPrediction": 676.382546,
+              "prediction": 675.9059093
+          },
+          {
+              "timestamp": "2023-01-22T22:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.1739529,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb98",
+              "ciLower": 675.1739529,
+              "linearPrediction": 677.1739529,
+              "prediction": 676.9424329
+          },
+          {
+              "timestamp": "2023-01-22T22:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.0550537,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeb99",
+              "ciLower": 676.0550537,
+              "linearPrediction": 678.0550537,
+              "prediction": 677.5823707
+          },
+          {
+              "timestamp": "2023-01-22T22:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.3260899,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb9a",
+              "ciLower": 674.3260899,
+              "linearPrediction": 676.3260899,
+              "prediction": 676.302632
+          },
+          {
+              "timestamp": "2023-01-22T22:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.532913,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfeb9b",
+              "ciLower": 674.532913,
+              "linearPrediction": 676.532913,
+              "prediction": 676.5066127
+          },
+          {
+              "timestamp": "2023-01-22T22:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3366782,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb9c",
+              "ciLower": 672.3366782,
+              "linearPrediction": 674.3366782,
+              "prediction": 673.4071073
+          },
+          {
+              "timestamp": "2023-01-22T22:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.9444259,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfeb9d",
+              "ciLower": 672.9444259,
+              "linearPrediction": 674.9444259,
+              "prediction": 674.4148264
+          },
+          {
+              "timestamp": "2023-01-22T22:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.1841074,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeb9e",
+              "ciLower": 671.1841074,
+              "linearPrediction": 673.1841074,
+              "prediction": 673.1288387
+          },
+          {
+              "timestamp": "2023-01-22T22:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0324103,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeb9f",
+              "ciLower": 670.0324103,
+              "linearPrediction": 672.0324103,
+              "prediction": 671.2087749
+          },
+          {
+              "timestamp": "2023-01-22T22:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3288689,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfeba0",
+              "ciLower": 672.3288689,
+              "linearPrediction": 674.3288689,
+              "prediction": 673.7153481
+          },
+          {
+              "timestamp": "2023-01-22T23:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0248237,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfeba1",
+              "ciLower": 670.0248237,
+              "linearPrediction": 672.0248237,
+              "prediction": 671.4907579
+          },
+          {
+              "timestamp": "2023-01-22T23:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.0640059,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfeba2",
+              "ciLower": 675.0640059,
+              "linearPrediction": 677.0640059,
+              "prediction": 677.0423589
+          },
+          {
+              "timestamp": "2023-01-22T23:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.614076,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeba3",
+              "ciLower": 666.614076,
+              "linearPrediction": 668.614076,
+              "prediction": 668.1849542
+          },
+          {
+              "timestamp": "2023-01-22T23:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.9932293,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeba4",
+              "ciLower": 666.9932293,
+              "linearPrediction": 668.9932293,
+              "prediction": 668.7480589
+          },
+          {
+              "timestamp": "2023-01-22T23:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4211726,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfeba5",
+              "ciLower": 667.4211726,
+              "linearPrediction": 669.4211726,
+              "prediction": 668.6739284
+          },
+          {
+              "timestamp": "2023-01-22T23:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.6439323,
+              "target": 669,
+              "_id": "6469fec0eddc1c5c15bfeba6",
+              "ciLower": 667.6439323,
+              "linearPrediction": 669.6439323,
+              "prediction": 669.1605187
+          },
+          {
+              "timestamp": "2023-01-22T23:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.9930969,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfeba7",
+              "ciLower": 668.9930969,
+              "linearPrediction": 670.9930969,
+              "prediction": 670.1815899
+          },
+          {
+              "timestamp": "2023-01-22T23:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.3046079,
+              "target": 669,
+              "_id": "6469fec0eddc1c5c15bfeba8",
+              "ciLower": 668.3046079,
+              "linearPrediction": 670.3046079,
+              "prediction": 669.5400618
+          },
+          {
+              "timestamp": "2023-01-22T23:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.3046079,
+              "target": 669,
+              "_id": "6469fec0eddc1c5c15bfeba9",
+              "ciLower": 668.3046079,
+              "linearPrediction": 670.3046079,
+              "prediction": 669.5400618
+          },
+          {
+              "timestamp": "2023-01-22T23:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 665.0150383,
+              "target": 662,
+              "_id": "6469fec0eddc1c5c15bfebaa",
+              "ciLower": 661.0150383,
+              "linearPrediction": 663.0150383,
+              "prediction": 662.7772525
+          },
+          {
+              "timestamp": "2023-01-22T23:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 666.8658087,
+              "target": 664,
+              "_id": "6469fec0eddc1c5c15bfebab",
+              "ciLower": 662.8658087,
+              "linearPrediction": 664.8658087,
+              "prediction": 664.0523327
+          },
+          {
+              "timestamp": "2023-01-22T23:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.6252145,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfebac",
+              "ciLower": 671.6252145,
+              "linearPrediction": 673.6252145,
+              "prediction": 673.1342252
+          },
+          {
+              "timestamp": "2023-01-23T00:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.7512758,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfebad",
+              "ciLower": 671.7512758,
+              "linearPrediction": 673.7512758,
+              "prediction": 672.881932
+          },
+          {
+              "timestamp": "2023-01-23T00:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1776644,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfebae",
+              "ciLower": 673.1776644,
+              "linearPrediction": 675.1776644,
+              "prediction": 674.8363477
+          },
+          {
+              "timestamp": "2023-01-23T00:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.7227838,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfebaf",
+              "ciLower": 666.7227838,
+              "linearPrediction": 668.7227838,
+              "prediction": 667.975995
+          },
+          {
+              "timestamp": "2023-01-23T00:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4786011,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfebb0",
+              "ciLower": 667.4786011,
+              "linearPrediction": 669.4786011,
+              "prediction": 668.8130528
+          },
+          {
+              "timestamp": "2023-01-23T00:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.9301685,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfebb1",
+              "ciLower": 666.9301685,
+              "linearPrediction": 668.9301685,
+              "prediction": 668.0401976
+          },
+          {
+              "timestamp": "2023-01-23T00:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 673.1074615,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfebb2",
+              "ciLower": 669.1074615,
+              "linearPrediction": 671.1074615,
+              "prediction": 670.999173
+          },
+          {
+              "timestamp": "2023-01-23T00:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 672.1573195,
+              "target": 670,
+              "_id": "6469fec0eddc1c5c15bfebb3",
+              "ciLower": 668.1573195,
+              "linearPrediction": 670.1573195,
+              "prediction": 670.0223041
+          },
+          {
+              "timestamp": "2023-01-23T00:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.0432959,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfebb4",
+              "ciLower": 671.0432959,
+              "linearPrediction": 673.0432959,
+              "prediction": 672.1323119
+          },
+          {
+              "timestamp": "2023-01-23T00:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0964744,
+              "target": 671,
+              "_id": "6469fec0eddc1c5c15bfebb5",
+              "ciLower": 670.0964744,
+              "linearPrediction": 672.0964744,
+              "prediction": 671.9954157
+          },
+          {
+              "timestamp": "2023-01-23T00:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3656955,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfebb6",
+              "ciLower": 672.3656955,
+              "linearPrediction": 674.3656955,
+              "prediction": 673.8129465
+          },
+          {
+              "timestamp": "2023-01-23T00:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.5591435,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfebb7",
+              "ciLower": 672.5591435,
+              "linearPrediction": 674.5591435,
+              "prediction": 673.721216
+          },
+          {
+              "timestamp": "2023-01-23T00:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 674.0552665,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfebb8",
+              "ciLower": 670.0552665,
+              "linearPrediction": 672.0552665,
+              "prediction": 672.0398248
+          },
+          {
+              "timestamp": "2023-01-23T01:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.1981779,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfebb9",
+              "ciLower": 672.1981779,
+              "linearPrediction": 674.1981779,
+              "prediction": 674.0216742
+          },
+          {
+              "timestamp": "2023-01-23T01:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.4653003,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfebba",
+              "ciLower": 672.4653003,
+              "linearPrediction": 674.4653003,
+              "prediction": 673.9539796
+          },
+          {
+              "timestamp": "2023-01-23T01:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.4650815,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfebbb",
+              "ciLower": 673.4650815,
+              "linearPrediction": 675.4650815,
+              "prediction": 674.6223299
+          },
+          {
+              "timestamp": "2023-01-23T01:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 682.0713881,
+              "target": 680,
+              "_id": "6469fec0eddc1c5c15bfebbc",
+              "ciLower": 678.0713881,
+              "linearPrediction": 680.0713881,
+              "prediction": 680.0332618
+          },
+          {
+              "timestamp": "2023-01-23T01:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.2541558,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfebbd",
+              "ciLower": 675.2541558,
+              "linearPrediction": 677.2541558,
+              "prediction": 677.0077242
+          },
+          {
+              "timestamp": "2023-01-23T01:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.4683562,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebbe",
+              "ciLower": 674.4683562,
+              "linearPrediction": 676.4683562,
+              "prediction": 676.2785898
+          },
+          {
+              "timestamp": "2023-01-23T01:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.596992,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebbf",
+              "ciLower": 674.596992,
+              "linearPrediction": 676.596992,
+              "prediction": 676.5199064
+          },
+          {
+              "timestamp": "2023-01-23T01:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.6206753,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebc0",
+              "ciLower": 674.6206753,
+              "linearPrediction": 676.6206753,
+              "prediction": 676.3290439
+          },
+          {
+              "timestamp": "2023-01-23T01:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.3742077,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebc1",
+              "ciLower": 675.3742077,
+              "linearPrediction": 677.3742077,
+              "prediction": 676.4312572
+          },
+          {
+              "timestamp": "2023-01-23T01:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.2171316,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfebc2",
+              "ciLower": 676.2171316,
+              "linearPrediction": 678.2171316,
+              "prediction": 677.8418108
+          },
+          {
+              "timestamp": "2023-01-23T01:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3723673,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfebc3",
+              "ciLower": 672.3723673,
+              "linearPrediction": 674.3723673,
+              "prediction": 673.532043
+          },
+          {
+              "timestamp": "2023-01-23T01:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 685.9673345,
+              "target": 683,
+              "_id": "6469fec0eddc1c5c15bfebc4",
+              "ciLower": 681.9673345,
+              "linearPrediction": 683.9673345,
+              "prediction": 683.6157927
+          },
+          {
+              "timestamp": "2023-01-23T02:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.6798141,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfebc5",
+              "ciLower": 676.6798141,
+              "linearPrediction": 678.6798141,
+              "prediction": 677.9401379
+          },
+          {
+              "timestamp": "2023-01-23T02:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.5680908,
+              "target": 678,
+              "_id": "6469fec0eddc1c5c15bfebc6",
+              "ciLower": 676.5680908,
+              "linearPrediction": 678.5680908,
+              "prediction": 678.1211089
+          },
+          {
+              "timestamp": "2023-01-23T02:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1733807,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfebc7",
+              "ciLower": 673.1733807,
+              "linearPrediction": 675.1733807,
+              "prediction": 675.066802
+          },
+          {
+              "timestamp": "2023-01-23T02:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.7951839,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfebc8",
+              "ciLower": 673.7951839,
+              "linearPrediction": 675.7951839,
+              "prediction": 675.4637621
+          },
+          {
+              "timestamp": "2023-01-23T02:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.8465738,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebc9",
+              "ciLower": 674.8465738,
+              "linearPrediction": 676.8465738,
+              "prediction": 676.8412433
+          },
+          {
+              "timestamp": "2023-01-23T02:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.382546,
+              "target": 675,
+              "_id": "6469fec0eddc1c5c15bfebca",
+              "ciLower": 674.382546,
+              "linearPrediction": 676.382546,
+              "prediction": 675.9059093
+          },
+          {
+              "timestamp": "2023-01-23T02:34:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 679.1739529,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebcb",
+              "ciLower": 675.1739529,
+              "linearPrediction": 677.1739529,
+              "prediction": 676.9424329
+          },
+          {
+              "timestamp": "2023-01-23T02:39:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 680.0550537,
+              "target": 677,
+              "_id": "6469fec0eddc1c5c15bfebcc",
+              "ciLower": 676.0550537,
+              "linearPrediction": 678.0550537,
+              "prediction": 677.5823707
+          },
+          {
+              "timestamp": "2023-01-23T02:44:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.3260899,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebcd",
+              "ciLower": 674.3260899,
+              "linearPrediction": 676.3260899,
+              "prediction": 676.302632
+          },
+          {
+              "timestamp": "2023-01-23T02:49:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 678.532913,
+              "target": 676,
+              "_id": "6469fec0eddc1c5c15bfebce",
+              "ciLower": 674.532913,
+              "linearPrediction": 676.532913,
+              "prediction": 676.5066127
+          },
+          {
+              "timestamp": "2023-01-23T02:54:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 676.3366782,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfebcf",
+              "ciLower": 672.3366782,
+              "linearPrediction": 674.3366782,
+              "prediction": 673.4071073
+          },
+          {
+              "timestamp": "2023-01-23T02:59:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 665.0150383,
+              "target": 662,
+              "_id": "6469fec0eddc1c5c15bfebd0",
+              "ciLower": 661.0150383,
+              "linearPrediction": 663.0150383,
+              "prediction": 662.7772525
+          },
+          {
+              "timestamp": "2023-01-23T03:04:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 666.8658087,
+              "target": 664,
+              "_id": "6469fec0eddc1c5c15bfebd1",
+              "ciLower": 662.8658087,
+              "linearPrediction": 664.8658087,
+              "prediction": 664.0523327
+          },
+          {
+              "timestamp": "2023-01-23T03:09:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.6252145,
+              "target": 673,
+              "_id": "6469fec0eddc1c5c15bfebd2",
+              "ciLower": 671.6252145,
+              "linearPrediction": 673.6252145,
+              "prediction": 673.1342252
+          },
+          {
+              "timestamp": "2023-01-23T03:14:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 675.7512758,
+              "target": 672,
+              "_id": "6469fec0eddc1c5c15bfebd3",
+              "ciLower": 671.7512758,
+              "linearPrediction": 673.7512758,
+              "prediction": 672.881932
+          },
+          {
+              "timestamp": "2023-01-23T03:19:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 677.1776644,
+              "target": 674,
+              "_id": "6469fec0eddc1c5c15bfebd4",
+              "ciLower": 673.1776644,
+              "linearPrediction": 675.1776644,
+              "prediction": 674.8363477
+          },
+          {
+              "timestamp": "2023-01-23T03:24:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 670.7227838,
+              "target": 667,
+              "_id": "6469fec0eddc1c5c15bfebd5",
+              "ciLower": 666.7227838,
+              "linearPrediction": 668.7227838,
+              "prediction": 667.975995
+          },
+          {
+              "timestamp": "2023-01-23T03:29:59.000Z",
+              "sensor": "6469fdcdeddc1c5c15bfeaad",
+              "ciUpper": 671.4786011,
+              "target": 668,
+              "_id": "6469fec0eddc1c5c15bfebd6",
+              "ciLower": 667.4786011,
+              "linearPrediction": 669.4786011,
+              "prediction": 668.8130528
+          }
+      ],
+      "sensor": {
+          "_id": "6469fdcdeddc1c5c15bfeaad",
+          "name": "_015LB05A_L6",
+          "product": "Light Diesel",
+          "testType": "Density",
+          "upperThreshold": "677",
+          "lowerThreshold": "660"
+      }
+  }
+}

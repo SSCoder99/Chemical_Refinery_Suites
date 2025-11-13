@@ -1,0 +1,55 @@
+.nav-min {
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 25% 0% 0% 5%;
+
+    li {
+      width: 72px;
+      height: 56px;
+      margin: 0 0 32px 0;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      cursor: pointer;
+
+      &:active {
+        border-radius: 0px 26.5px 26.5px 0px;
+
+        img {
+          color: #fff;
+        }
+      }
+
+      .tooltip {
+        display: none;
+        width: auto;
+        white-space: nowrap;
+        font-family: "Regular400";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+      }
+      .tooltip-not-used {
+        position: absolute;
+        left: 73px;
+        padding: 10px 20px;
+        background: linear-gradient(180deg, #000000 0%, #00c543 100%);
+        border-radius: 0px 26.5px 26.5px 0px;
+        display: block;
+        color: #fff;
+        width: auto;
+      }
+    }
+    .active {
+      border-radius: 12.5px;
+      background: #0b3b2d;
+      padding: 0px;
+      width: 50px;
+      height: 50px;
+      margin-left: 7px;
+    }
+  }
+}

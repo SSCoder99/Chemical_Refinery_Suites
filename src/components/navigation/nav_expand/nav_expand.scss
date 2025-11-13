@@ -1,0 +1,52 @@
+.nav-max {
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+      width: auto;
+      height: 56px;
+      margin: 0 0 10px 0;
+      display: flex;
+      flex-direction: row;
+      justify-content: left;
+      align-items: center;
+      padding: 0;
+      cursor: pointer;
+      span {
+        display: inline-block;
+        color: #838496;
+        font-family: "Regular400";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        margin-left: 16px;
+      }
+      img {
+        margin-left: 32px;
+      }
+      &:hover,
+      &:active {
+        background: linear-gradient(180deg, #000000 0%, #20242b 100%);
+        border-radius: 0px 26.5px 26.5px 0px;
+
+        img {
+          color: #fff;
+        }
+        span {
+          color: #fff;
+        }
+      }
+    }
+    .active {
+      background: linear-gradient(180deg, #000000 0%, #20242b 100%);
+      border-radius: 0px 26.5px 26.5px 0px;
+      color: #fff;
+
+      span {
+        color: #fff;
+      }
+    }
+  }
+}

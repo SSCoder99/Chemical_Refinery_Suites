@@ -1,0 +1,170 @@
+.candle-infobar {
+  height: 55px;
+  width: 88%;
+  left: 72px;
+  top: 20px;
+  position: relative;
+  border: 1px solid lightgrey;
+  background: #f8f8f8;
+  border-radius: 12px;
+}
+
+.candle-infobar-dateicon {
+  position: absolute;
+  left: -42px;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+.candle-infobar-text {
+  position: absolute;
+  width: 300px;
+  height: 19px;
+  top: 17px;
+  left: -15px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.candle-infobar-pipe1 {
+  position: absolute;
+  left: 90%;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.candle-infobar-tagIcon {
+  position: absolute;
+  left: -55px;
+  top: 17px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.candle-infobar-pitext {
+  position: absolute;
+  width: 275px;
+  height: 19px;
+  top: 18px;
+  left: -22px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.candle-infobar-pipe2 {
+  position: absolute;
+  left: 82%;
+  top: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.candle-infobar-labIcon {
+  position: absolute;
+  left: -13%;
+  top: 16px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.candle-infobar-labtext {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  top: 17px;
+  left: 2px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.candle-infobar-pipe3 {
+  position: absolute;
+  left: 220px;
+  top: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.candle-infobar-gapIcon {
+  position: absolute;
+  left: -5px;
+  top: 17px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.candle-infobar-gaptext {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  /* right: 1274px; */
+  top: 18px;
+  left: 25px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+.candle-infobar-pipe4 {
+  position: absolute;
+  left: 235px;
+  top: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.candle-infobar-commentIcon {
+  position: absolute;
+  left: 9px;
+  top: 17px;
+  height: 21px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+}
+.candle-infobar-commenttext {
+  position: absolute;
+  width: 282px;
+  height: 19px;
+  top: 18px;
+  left: 45px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.candle-infobar-closeIcon {
+  position: absolute;
+  top: -14px;
+  right: -30%;
+  border-radius: 24px;
+  // background: #ffffff;
+}

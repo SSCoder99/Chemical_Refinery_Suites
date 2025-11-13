@@ -1,0 +1,17 @@
+.tabs-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-bottom: 2px solid #ffffff;
+  width: 100%;
+}
+
+.tab {
+  padding: 1.5%;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tab.active {
+  border-bottom: 0.2rem solid #45526d;
+}

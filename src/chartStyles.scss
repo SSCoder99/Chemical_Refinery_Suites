@@ -1,0 +1,445 @@
+.dashboardChart {
+  background: url("assets/images/reverse_mountain.svg") no-repeat 85% 0%;
+  background-color: #f5f5f5;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  margin-bottom: 2%;
+}
+.dashboardChart,
+.SChart {
+  .main_CS_Chart {
+    margin-top: 14%;
+  }
+
+  .main_CS_Chart,
+  .SC_CS_Chart {
+    background: #ffffff;
+    backdrop-filter: blur(4.5px);
+    border-style: solid;
+    border-width: 1px;
+    border-color: #ffffff;
+    border-radius: 60px;
+    margin-left: 4%;
+    margin-right: 4%;
+    border-top-color: #d3fe79;
+    box-shadow: 0 6px 16px 0 rgba(0, 0, 0, 0.08),
+      0 3px 6px -4px rgba(0, 0, 0, 0.12), 0 9px 28px 8px rgba(0, 0, 0, 0.05);
+    // margin-top: 16%;
+
+    .Area_CS_Chart {
+      color: #45526d;
+      margin: 0% 1% 0% 0%;
+    }
+    .CS_Chart {
+      color: #45526d;
+      margin: 0% 1% 1% 6%;
+    }
+    .CS_Area_Tabs {
+      cursor: pointer;
+      margin-left: -1%;
+    }
+    .CS_SuperChart_Tabs {
+      cursor: pointer;
+      margin-left: 4%;
+    }
+    .CS_Feedback {
+      font-size: 18px;
+      color: #1a1a1a;
+      font-weight: 500;
+      text-align: right;
+      cursor: pointer;
+      padding: 18px 10px;
+    }
+    .CS_tools {
+      font-size: 18px;
+      color: black;
+      font-weight: 500;
+      text-align: center;
+      cursor: pointer;
+      padding: 39px 40px;
+    }
+    .CS_view_dash_chart {
+      font-size: 18px;
+      color: black;
+      font-family: "Medium500";
+      text-align: center !important;
+      cursor: pointer;
+      padding: 39px 2px;
+    }
+    .CS_time_interval {
+      font-size: 18px;
+      color: black;
+      font-family: "Medium500";
+      text-align: center !important;
+      cursor: pointer;
+      padding: 36px 2px;
+    }
+    .copyright {
+      font-style: italic;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 18px;
+      display: flex;
+      align-items: center;
+      color: #000000;
+      margin-left: 12px;
+      margin-bottom: 30px;
+      // margin-top: -3%;
+    }
+    .copyrightSuperChart {
+      font-family: "Medium500";
+      font-size: 16px;
+      padding-top: 25px;
+      margin-left: 1%;
+      margin-top: -4%;
+    }
+    .copyrightSuperChartCandle {
+      font-family: "Medium500";
+      font-size: 16px;
+      float: right;
+      display: flex;
+      right: 65px;
+      position: absolute;
+    }
+    .thresholdButton {
+      cursor: pointer;
+      display: flex;
+      background: #f8f8f8;
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.02) !important;
+      border-radius: 10px;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 22px;
+      height: 60px;
+      width: 400px;
+      text-align: left;
+      margin-left: 40px;
+      margin-bottom: 20px;
+      padding-top: 8px;
+    }
+
+    .thresholdButton:hover {
+      border: 1px solid #d9d9d9 !important;
+    }
+
+    .bothThresholdButton {
+      cursor: pointer;
+      display: flex;
+      background: #f8f8f8;
+      border-radius: 8px;
+      font-style: normal;
+      font-weight: 600;
+      font-size: 22px;
+      height: 60px;
+      width: 450px;
+      text-align: left;
+      margin-left: 40px;
+      margin-bottom: 10px;
+      padding-top: 8px;
+    }
+
+    .bothThresholdButton:hover {
+      border: 1px solid #d9d9d9 !important;
+    }
+
+    .thresholdCount {
+      position: absolute;
+      right: calc(35% - 125px);
+      margin-left: 12%;
+      margin-top: -2px;
+      font-weight: 700;
+      font-size: 22px;
+      color: #e90000;
+      height: 70%;
+      background: #fefefe;
+      border-radius: 100px;
+      padding: 1% 4% 0% 4% !important;
+    }
+    .bothThresholdCount {
+      position: absolute;
+      right: calc(35% - 125px);
+      margin-left: 5%;
+      margin-top: -2px;
+      font-weight: 700;
+      font-size: 22px;
+      color: #e90000;
+      height: 70%;
+      background: #fefefe;
+      border-radius: 100px;
+      padding: 1% 4% 0% 4% !important;
+    }
+    .mt6 {
+      margin-top: 3px;
+      margin-left: 20px;
+    }
+    .ant-btn-default:not(:disabled):hover {
+      color: #1a1a1a !important;
+      border-color: #f8f8f8 !important;
+    }
+    .headText {
+      display: inline-flex;
+      padding: 10px;
+      text-align: left;
+      margin-left: -70px;
+    }
+    .pHead {
+      color: #3176a8;
+      font-weight: 600;
+      font-size: 24px;
+      padding-left: 10px;
+    }
+    .productType {
+      color: #3176a8;
+      font-size: 16px;
+      padding-top: 8px;
+      padding-left: 4px;
+    }
+    .iconColor {
+      height: 22px;
+      width: 15px;
+      padding-left: 7px;
+      padding-top: 4px;
+      padding-right: 6px;
+      background-color: #eeeeee;
+      border-radius: 15px;
+    }
+    .showScatteredChart,
+    .showLineChart,
+    .showFullScreen {
+      display: inline-flex;
+      padding-top: 20px;
+      cursor: pointer;
+      color: #45526d;
+      font-size: 16px;
+    }
+    .tools-icon {
+      display: flex;
+      flex-direction: row;
+      justify-content: right;
+      margin-top: -3px;
+
+      span {
+        font-size: 16px;
+        color: #1a1a1a;
+        font-weight: 500;
+        text-align: right;
+        cursor: pointer;
+        padding: 18px 0px;
+        left: -28px;
+        font-family: "Medium500";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 25px;
+        color: black;
+        mix-blend-mode: normal;
+        padding: 0px 10px;
+      }
+    }
+  }
+}
+
+// Below Legend Starts Here :::
+.apexcharts-legend.apx-legend-position-bottom .apexcharts-legend-series,
+.apexcharts-legend.apx-legend-position-top .apexcharts-legend-series {
+  display: flex !important;
+  padding: 0px 10px 0px 10px !important;
+}
+
+.apexcharts-legend-marker {
+  // margin-top: "5%" !important;
+}
+
+.apexcharts-legend-text {
+  position: relative;
+  color: #6f6c99 !important;
+  font-size: 14px !important;
+  font-family: "SemiBold600" !important;
+  margin-left: -8px !important;
+  // margin-top: "1%" !important;
+}
+
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-right,
+.apexcharts-legend.apx-legend-position-top.apexcharts-align-right {
+  justify-content: flex-end;
+  margin-right: 3%;
+}
+
+.apexcharts-text tspan {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+}
+.dashboard-main,
+.superchart-main {
+  position: relative;
+  z-index: 99;
+
+  // Dashboard Tabs CSS Starts Here :::
+  .ant-tabs-top > .ant-tabs-nav::before {
+    margin-left: 80px !important;
+    width: 142% !important;
+  }
+
+  .ant-tabs-tab:hover {
+    color: #0b3b2d !important;
+  }
+  .ant-tabs .ant-tabs-tab-btn:hover {
+    color: #0b3b2d !important;
+  }
+  .ant-tabs-nav-list {
+    font-family: "Bold700";
+    margin-left: 7%;
+    padding: 10px 10px;
+    color: #9d9b9b;
+  }
+  .ant-tabs-tab {
+    color: #9d9b9b !important;
+    font-size: 22px !important;
+    font-weight: 600;
+    line-height: 18px;
+    padding: 7% 1% 1% 0% !important;
+  }
+  .ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: #0b3b2d !important;
+    font-size: 22px !important;
+    font-weight: 600;
+    line-height: 18px;
+    text-shadow: 0 0 0.25px currentcolor;
+    padding: 0px 0px 10px 0px !important;
+  }
+  .ant-tabs .ant-tabs-tab-btn {
+    outline: none;
+    transition: all 0.3s;
+    padding: 0px 0px 10px 0px !important;
+  }
+
+  .ant-tabs-top > .ant-tabs-nav .ant-tabs-ink-bar,
+  :where(.css-dev-only-do-not-override-k7429z).ant-tabs-top
+    > div
+    > .ant-tabs-nav
+    .ant-tabs-ink-bar {
+    color: #0b3b2d !important;
+    border: 2px solid #0b3b2d;
+    border-radius: 10px;
+  }
+
+  .ant-switch .ant-switch-inner {
+    padding-inline-start: 0px !important;
+    padding-inline-end: 0px !important;
+    // transition: padding-inline-start 0.2s ease-in-out,padding-inline-end 0.2s ease-in-out;
+  }
+}
+
+// Zoom IN and Zoom Out CSS Starts Here :::
+.apexcharts-toolbar {
+  position: absolute;
+  top: -5% !important;
+  right: 4% !important;
+  text-align: right;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  // border-radius: 30px !important;
+  padding: 0px 6px 4px 4px !important;
+  // background-color: #f8f8f8 !important;
+}
+
+.apexcharts-zoomin-icon,
+.apexcharts-zoomout-icon {
+  transform: scale(1.2) !important;
+  padding: 7px !important;
+  color: #000000 !important;
+}
+
+.apexcharts-menu-icon,
+.apexcharts-reset-icon,
+.apexcharts-zoom-icon {
+  transform: scale(1.2) !important;
+  padding: 6px !important;
+  color: #000000 !important;
+}
+
+.apexcharts-pan-icon {
+  transform: scale(0.9) !important;
+  padding: 6px !important;
+  color: #000000 !important;
+  margin-left: -6px !important;
+  margin-right: 3px !important;
+}
+
+.apexcharts-reset-icon {
+  margin-left: -3px !important;
+}
+
+.apexcharts-tooltip {
+  background: #000000 !important;
+  color: #f3f3f3 !important;
+  padding: 10px !important;
+  margin: 2% !important;
+}
+
+.apexcharts-tooltip-rangebar * {
+  color: #f3f3f3 !important;
+}
+.apexcharts-yaxistooltip-text {
+  white-space: nowrap !important;
+}
+.ant-select .ant-select-arrow {
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  color: #0b3b2d;
+  font-style: normal;
+  line-height: 1;
+  text-align: center;
+  text-transform: none;
+  vertical-align: -0.125em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  position: absolute;
+  top: 50%;
+  inset-inline-start: auto;
+  inset-inline-end: 11px;
+  height: 12px;
+  margin-top: -6px;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.selected,
+.dashboardChart .main_CS_Chart .thresholdButton:hover.selected,
+.dashboardChart .main_CS_Chart .bothThresholdButton:hover.selected {
+  border: 2px solid #e90000 !important;
+}
+.bothThresholdButton .ant-card-bordered {
+  border: none !important;
+  border-radius: 60px !important;
+}
+
+.dashboard-loader-container {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999999;
+}
+
+#chart {
+  position: relative;
+  #sticky-mode {
+    width: 100%;
+    height: 100%;
+    background: #00000040;
+    position: absolute;
+    z-index: 999999;
+    display: block;
+    top: 0;
+    left: 0;
+  }
+}
+
+.ant-card-bordered {
+  border: none !important;
+}

@@ -1,0 +1,35 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin gradient-text($color-start, $color-end) {
+  background: linear-gradient(180deg, $color-start -8.82%, $color-end 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+@mixin font-style(
+  $font-family,
+  $font-style,
+  $font-size,
+  $font-weight,
+  $text-align: null,
+  $color: null
+) {
+  font-family: $font-family;
+  font-style: $font-style;
+  font-weight: $font-weight;
+  font-size: $font-size;
+  line-height: $font-size + 4px;
+  @if $text-align != null {
+    text-align: $text-align;
+  }
+
+  @if $color != null {
+    color: $color;
+  }
+}

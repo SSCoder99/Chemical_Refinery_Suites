@@ -1,0 +1,47 @@
+.zoom-buttons {
+  padding: 10px;
+  background: rgb(228, 228, 228);
+  border-radius: 30px;
+  left: 44%;
+  position: absolute;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 10px;
+  top: -19vh;
+}
+.apexcharts-tooltip,
+.apexcharts-tooltip.active,
+.apexcharts-xaxistooltip,
+.apexcharts-xaxistooltip.active,
+.apexcharts-marker {
+  transition: none;
+}
+.date-range-data {
+  float: right !important;
+}
+
+.chart-container {
+  flex: 1;
+  padding: 20px 20px 0px 20px;
+  border-radius: 4px;
+  margin-left: 6.5%;
+}
+.legend-container {
+  display: flex;
+}
+.legend {
+  font-weight: bold;
+}
+.date-range-data {
+  font-size: 16px;
+  font-weight: 600;
+  margin-left: 1%;
+  color: #777;
+}
+#chart1 .apexcharts-svg {
+  width: 1603px !important;
+}
+#chart2 .apexcharts-svg {
+  width: 1603px !important;
+}
